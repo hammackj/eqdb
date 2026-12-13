@@ -1,0 +1,9438 @@
+{
+ "note": "Item tooltips transcribed from screenshots. Values are as observed at the stated tier and are never converted to a base: a +10 weapon's numbers are not the item's base numbers. Every entry names the screenshot it was read from so a surprising figure can be checked. Weapons carry damage, delay and ratio, which over-determine each other and are verified at import. Every reading names the server it was taken on: an item's flags are not universal, and the same item is No Trade on a standard server, tradeable on Firiona Vie, and ALL/ALL where the ruleset says so. The top-level \"server\" is the default for every entry; an entry may override it.",
+ "source": "screenshots taken by hammackj. Each reading names its own game and server; the top-level server is only the default for entries that do not.",
+ "server": "freeport",
+ "items": [
+  {
+   "item": "Fangol +10",
+   "tier": 10,
+   "source": "screenshot",
+   "evidence": "EQ000098.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Placeable",
+    "Augmented"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "GIANT",
+   "weight": 0.8,
+   "skill": "2H Slashing",
+   "base_dmg": 58,
+   "delay": 35,
+   "dmg_bon": 24,
+   "ratio": 1.657,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 13
+    },
+    {
+     "name": "Stamina",
+     "value": 20
+    },
+    {
+     "name": "Dexterity",
+     "value": 20
+    },
+    {
+     "name": "SV Poison",
+     "value": 15
+    },
+    {
+     "name": "SV Void",
+     "value": 10
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: Selo's Drums of the March (Exaltation)",
+    "Click Exaltation: Golem Metal Wand (Exaltation)",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: Earthshaker (Exaltation)",
+    "Focus Effect: Percussion Resonance 14",
+    "Click Effect: Pillage Enchantment (Must Equip), cast 4.0s, cooldown 240s",
+    "Combat Effect: Earthquake (Req Level 45)"
+   ]
+  },
+  {
+   "item": "Selo's Drums of the March (Exaltation)",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000100.jpg",
+   "flags": [
+    "No Trade",
+    "Augmentation",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "effects": [
+    "Focus Effect: Percussion Resonance 14",
+    "Fits in slot types: (Focus Exaltation)",
+    "Placeable in yards, guild yards, houses and guild halls",
+    "This item cannot be upgraded."
+   ]
+  },
+  {
+   "item": "Void-Touched Potential",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000094.jpg",
+   "flags": [
+    "No Trade",
+    "No Destroy"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY"
+  },
+  {
+   "item": "Third Riddle for the Troll",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000102.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "None"
+   ],
+   "races": [
+    "None"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 0,
+   "note": "You have done well, you have done right, the potions are almost within your sight. In a place not too far, where the dead live again, is the place you must seek for a fellow named. . . *the remainder of the note appears to be torn*"
+  },
+  {
+   "item": "Cudgel of the Fool",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000108.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "GIANT",
+   "weight": 8.0,
+   "skill": "2H Blunt",
+   "base_dmg": 45,
+   "delay": 52,
+   "dmg_bon": 26,
+   "ratio": 0.865,
+   "stats": [
+    {
+     "name": "Endurance",
+     "value": 100
+    },
+    {
+     "name": "Intelligence",
+     "value": -10
+    }
+   ],
+   "effects": [
+    "Combat Effect: Fury of the Chosen"
+   ]
+  },
+  {
+   "item": "Espri",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000110.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Placeable",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "DRU"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 2.0,
+   "skill": "1H Slashing",
+   "base_dmg": 10,
+   "delay": 23,
+   "dmg_bon": 8,
+   "ratio": 0.435,
+   "stats": [
+    {
+     "name": "Mana",
+     "value": 50
+    },
+    {
+     "name": "Wisdom",
+     "value": 9
+    },
+    {
+     "name": "Dexterity",
+     "value": 9
+    }
+   ],
+   "effects": [
+    "Combat Effect: Combust (Req Level 45)",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Fishbone Earring",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000111.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 3429,
+   "stats": [
+    {
+     "name": "Dexterity",
+     "value": 3
+    }
+   ],
+   "effects": [
+    "Worn Effect: Enduring Breath"
+   ]
+  },
+  {
+   "item": "Insidious Gloves",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000112.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Hands",
+   "size": "SMALL",
+   "weight": 0.4,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    },
+    {
+     "name": "Mana",
+     "value": 5
+    },
+    {
+     "name": "Intelligence",
+     "value": 8
+    },
+    {
+     "name": "Dexterity",
+     "value": 10
+    },
+    {
+     "name": "Charisma",
+     "value": 2
+    },
+    {
+     "name": "SV Disease",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "item": "Shield of Rainbow Hues",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000113.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "MNK",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Secondary",
+   "size": "MEDIUM",
+   "weight": 0.5,
+   "skill": "Shield",
+   "value_copper": 25714,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 18
+    },
+    {
+     "name": "SV Magic",
+     "value": 20
+    },
+    {
+     "name": "SV Fire",
+     "value": 20
+    },
+    {
+     "name": "SV Cold",
+     "value": 20
+    },
+    {
+     "name": "SV Disease",
+     "value": 20
+    },
+    {
+     "name": "SV Poison",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "item": "Spear of Harmony",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000114.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Placeable",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "BRD"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 3.5,
+   "skill": "1H Piercing",
+   "base_dmg": 12,
+   "delay": 21,
+   "dmg_bon": 7,
+   "ratio": 0.571,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "Dexterity",
+     "value": 5
+    },
+    {
+     "name": "Charisma",
+     "value": 5
+    }
+   ],
+   "effects": [
+    "Combat Effect: Chant of Battle (Req Level 45)",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Thorny Vine Boots",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000115.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "RNG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Feet",
+   "size": "MEDIUM",
+   "weight": 4.9,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 14
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "Stamina",
+     "value": 5
+    },
+    {
+     "name": "Agility",
+     "value": 9
+    },
+    {
+     "name": "SV Poison",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "item": "Turmoil Warts",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000116.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "MNK",
+    "BRD",
+    "ROG",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Range Ammo",
+   "size": "SMALL",
+   "weight": 0.3,
+   "skill": "Throwing",
+   "base_dmg": 9,
+   "delay": 24,
+   "ratio": 0.375,
+   "value_copper": 857,
+   "stats": [
+    {
+     "name": "Range",
+     "value": 125
+    }
+   ]
+  },
+  {
+   "item": "Vermiculated Gloves",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000117.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "Can be upgraded"
+   ],
+   "classes": [
+    "DRU"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Hands",
+   "size": "SMALL",
+   "weight": 5.5,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    },
+    {
+     "name": "Intelligence",
+     "value": 5
+    },
+    {
+     "name": "Dexterity",
+     "value": 13
+    },
+    {
+     "name": "SV Disease",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "item": "Carved Ivory Mask (Exaltation)",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000118.jpg",
+   "flags": [
+    "No Trade",
+    "Augmentation",
+    "Cannot be upgraded"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Face",
+   "size": "TINY",
+   "effects": [
+    "Focus Effect: Reanimation Haste I",
+    "Fits in slot types: (Focus Exaltation)"
+   ]
+  },
+  {
+   "item": "Girdle of Faith",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000120.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "PAL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 10
+    },
+    {
+     "name": "Haste %",
+     "value": 41
+    },
+    {
+     "name": "Strength",
+     "value": 6
+    },
+    {
+     "name": "Wisdom",
+     "value": 6
+    },
+    {
+     "name": "Agility",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "item": "Fangol (Exaltation)",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000121.jpg",
+   "flags": [
+    "No Trade",
+    "Augmentation",
+    "Placeable",
+    "Cannot be upgraded"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "TINY",
+   "effects": [
+    "Combat Effect: Fangol's Breath (Req Level 50)",
+    "Fits in slot types: (Proc Exaltation)",
+    "Placeable in yards, guild yards, houses and guild halls",
+    "Spell Fangol's Breath (EQ000122.jpg): instant cast, 1.5s recovery, resist Poison, single target, range 200 — envelops your target in a fog of poison, causing 120 damage"
+   ]
+  },
+  {
+   "item": "Wind Rune Azia",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000123.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "DRU",
+    "BRD",
+    "NEC",
+    "MAG",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Beza",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000124.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "MNK",
+    "SHM",
+    "ENC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Ena",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000125.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "CLR",
+    "RNG",
+    "DRU",
+    "ROG",
+    "SHM",
+    "MAG",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Fana",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000126.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "BRD",
+    "NEC",
+    "WIZ",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Geza",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000127.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "PAL",
+    "MNK",
+    "ROG",
+    "SHM",
+    "WIZ",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Heda",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000128.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "RNG",
+    "SHD",
+    "BRD",
+    "SHM",
+    "MAG",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Izah",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000129.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "PAL",
+    "SHD",
+    "DRU",
+    "ROG",
+    "WIZ",
+    "ENC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Jaka",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000130.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR",
+    "MNK",
+    "ROG",
+    "WIZ",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Kala",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000131.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "CLR",
+    "RNG",
+    "SHD",
+    "DRU",
+    "BRD",
+    "SHM",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Lena",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000132.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "CLR",
+    "PAL",
+    "MNK",
+    "NEC",
+    "MAG",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Meda",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000133.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "CLR",
+    "RNG",
+    "DRU",
+    "BRD",
+    "SHM",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Neza",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000145.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "RNG",
+    "MNK",
+    "NEC",
+    "MAG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Wind Rune Ozah",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000146.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "PAL",
+    "SHD",
+    "ROG",
+    "NEC",
+    "ENC",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 1.0
+  },
+  {
+   "item": "Mote of Minor Potential",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000141.jpg + EQ000142.jpg (Lore tab)",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "lore": "Strengthens the potential of an item up to rank 2"
+  },
+  {
+   "item": "Mote of Lesser Potential",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000137.jpg + EQ000138.jpg (Lore tab)",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "lore": "Strengthens the potential of an item up to rank 3"
+  },
+  {
+   "item": "Mote of Potential",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000143.jpg + EQ000144.jpg (Lore tab)",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "lore": "Strengthens the potential of an item up to rank 4"
+  },
+  {
+   "item": "Mote of Major Potential",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000139.jpg + EQ000140.jpg (Lore tab)",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "lore": "Strengthens the potential of an item up to rank 5"
+  },
+  {
+   "item": "Mote of Greater Potential",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000134.jpg + EQ000136.jpg (Lore tab)",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "lore": "Strengthens the potential of an item up to rank 6"
+  },
+  {
+   "item": "SoulFire",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000147.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "QuestReward",
+    "Placeable"
+   ],
+   "classes": [
+    "PAL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 5.0,
+   "skill": "2H Slashing",
+   "base_dmg": 23,
+   "delay": 45,
+   "dmg_bon": 22,
+   "ratio": 0.511,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 7
+    },
+    {
+     "name": "Wisdom",
+     "value": 7
+    }
+   ],
+   "effects": [
+    "Click Effect: Promised Renewal (Must Equip), instant cast, required level 40, cooldown 900 seconds",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Rusty Broad Sword",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000164.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 7.5,
+   "skill": "1H Slashing",
+   "base_dmg": 5,
+   "delay": 36,
+   "dmg_bon": 13,
+   "ratio": 0.139,
+   "value_copper": 57
+  },
+  {
+   "item": "Lightstone",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000150.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 952
+  },
+  {
+   "item": "Burned Out Lightstone",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000157.jpg",
+   "flags": [
+    "No Trade",
+    "Temporary",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "weight": 0.1,
+   "effects": [
+    "Can be used in tradeskills",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Black Wolf Tooth",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000165.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.2,
+   "value_copper": 238
+  },
+  {
+   "item": "Lion Meat",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000148.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "value_copper": 10
+  },
+  {
+   "item": "High Quality Cat Pelt",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000149.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 3.5,
+   "value_copper": 190
+  },
+  {
+   "item": "Thick Grizzly Bear Skin",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000151.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 5.0,
+   "value_copper": 476
+  },
+  {
+   "item": "Bear Meat",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000152.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "value_copper": 10
+  },
+  {
+   "item": "Medium Quality Cat Pelt",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000153.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 3.5,
+   "value_copper": 95
+  },
+  {
+   "item": "Spider Silk",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000154.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 190
+  },
+  {
+   "item": "Spider Venom Sac",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000155.jpg + EQ000169.jpg (Lore tab)",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.2,
+   "value_copper": 476,
+   "lore": "A Spider Venom Sac"
+  },
+  {
+   "item": "Spider Legs",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000156.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.5,
+   "value_copper": 10
+  },
+  {
+   "item": "Chunk of Meat",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000158.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "value_copper": 13
+  },
+  {
+   "item": "Wolf Meat",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000159.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "value_copper": 10
+  },
+  {
+   "item": "Ruined Cat Pelt",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000160.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 3.5,
+   "value_copper": 10
+  },
+  {
+   "item": "Fire Beetle Leg",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000162.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 12
+  },
+  {
+   "item": "Bone Chips",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000163.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 14
+  },
+  {
+   "item": "Ruined Wolf Pelt",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000166.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 3.5,
+   "value_copper": 10
+  },
+  {
+   "item": "Rusty Bastard Sword +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000167.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 8.2,
+   "skill": "1H Slashing",
+   "base_dmg": 6,
+   "delay": 42,
+   "dmg_bon": 15,
+   "ratio": 0.143,
+   "value_copper": 229,
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Rusty Scimitar",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000186.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 7.5,
+   "skill": "1H Slashing",
+   "base_dmg": 5,
+   "delay": 35,
+   "dmg_bon": 12,
+   "ratio": 0.143,
+   "value_copper": 181
+  },
+  {
+   "item": "Rusty Short Sword",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000188.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "skill": "1H Slashing",
+   "base_dmg": 4,
+   "delay": 28,
+   "dmg_bon": 10,
+   "ratio": 0.143,
+   "value_copper": 29
+  },
+  {
+   "item": "Cracked Staff",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000181.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "LARGE",
+   "weight": 8.5,
+   "skill": "1H Blunt",
+   "base_dmg": 5,
+   "delay": 32,
+   "dmg_bon": 11,
+   "ratio": 0.156,
+   "value_copper": 1143
+  },
+  {
+   "item": "Small Cloth Shirt",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000179.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Chest",
+   "size": "MEDIUM",
+   "weight": 0.8,
+   "value_copper": 476,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "item": "Cutthroat Insignia Ring",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000187.jpg",
+   "flags": [
+    "Attunable",
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Fingers",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 205,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 1
+    },
+    {
+     "name": "Dexterity",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "item": "Shadowed Ball",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000184.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Temporary",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "None"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 0.5,
+   "value_copper": 0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "item": "Shadowed Book",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000185.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Temporary",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "None"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 1.5,
+   "value_copper": 0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "item": "Bixie Stinger",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000182.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "None"
+   ],
+   "races": [
+    "None"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 48
+  },
+  {
+   "item": "Giant Fire Beetle Leg",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000170.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 143
+  },
+  {
+   "item": "Low Quality Bear Skin",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000171.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 4.0,
+   "value_copper": 143
+  },
+  {
+   "item": "Snake Egg",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000173.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.2,
+   "value_copper": 5
+  },
+  {
+   "item": "Puma Skin",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000174.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 3.5,
+   "value_copper": 95
+  },
+  {
+   "item": "Bixie Parts",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000175.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "value_copper": 10
+  },
+  {
+   "item": "Bixie Wing",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000176.jpg + EQ000177.jpg (Lore tab)",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 10,
+   "lore": "Misty Bixie Wings"
+  },
+  {
+   "item": "Honeycomb",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000178.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 10
+  },
+  {
+   "item": "Snake Meat",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000183.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "value_copper": 10
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Raw-Hide Sleeves",
+   "evidence": "EQ000189.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Arms",
+   "size": "SMALL",
+   "weight": 2.2,
+   "value_copper": 762,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Deathfist Pawn Scalp",
+   "evidence": "EQ000190.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 10
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Orc Pawn Pick",
+   "evidence": "EQ000191.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 10.0,
+   "skill": "1H Slashing",
+   "base_dmg": 2,
+   "delay": 40,
+   "dmg_bon": 14,
+   "ratio": 0.05,
+   "value_copper": 6
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Zombie Skin",
+   "evidence": "EQ000192.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 90
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Raw-Hide Gorget +1",
+   "evidence": "EQ000193.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Neck",
+   "size": "SMALL",
+   "weight": 0.8,
+   "value_copper": 571,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Rusty Two Handed Sword",
+   "evidence": "EQ000194.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 12.0,
+   "skill": "2H Slashing",
+   "base_dmg": 9,
+   "delay": 50,
+   "dmg_bon": 25,
+   "ratio": 0.18,
+   "value_copper": 286
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "None"
+   ],
+   "item": "Shadowed Halberd",
+   "evidence": "EQ000195.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Temporary",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "slot": "Primary",
+   "size": "GIANT",
+   "weight": 14.0,
+   "skill": "2H Slashing",
+   "base_dmg": 14,
+   "delay": 50,
+   "dmg_bon": 25,
+   "ratio": 0.28,
+   "value_copper": 0
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "None"
+   ],
+   "item": "Shadowed Battle Axe",
+   "evidence": "EQ000196.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Temporary",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 8.5,
+   "skill": "1H Slashing",
+   "base_dmg": 7,
+   "delay": 35,
+   "dmg_bon": 12,
+   "ratio": 0.2,
+   "value_copper": 0
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "None"
+   ],
+   "item": "Shadowed Long Sword",
+   "evidence": "EQ000197.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Temporary",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 7.5,
+   "skill": "1H Slashing",
+   "base_dmg": 6,
+   "delay": 29,
+   "dmg_bon": 10,
+   "ratio": 0.207,
+   "value_copper": 0
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "None"
+   ],
+   "item": "Shadowed Spear",
+   "evidence": "EQ000198.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Temporary",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "slot": "Primary Secondary",
+   "size": "LARGE",
+   "weight": 7.0,
+   "skill": "1H Piercing",
+   "base_dmg": 6,
+   "delay": 29,
+   "dmg_bon": 10,
+   "ratio": 0.207,
+   "value_copper": 0
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Medium Quality Bear Skin",
+   "evidence": "EQ000199.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 4.0,
+   "value_copper": 190
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Bronze Dagger",
+   "evidence": "EQ000201.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 3.0,
+   "skill": "1H Piercing",
+   "base_dmg": 3,
+   "delay": 22,
+   "dmg_bon": 8,
+   "ratio": 0.136,
+   "value_copper": 267,
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Human Blood",
+   "evidence": "EQ000202.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 190
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Short Beer",
+   "evidence": "EQ000203.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.4,
+   "value_copper": 14
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Rusty Two Handed Hammer",
+   "evidence": "EQ000204.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 13.0,
+   "skill": "2H Blunt",
+   "base_dmg": 7,
+   "delay": 45,
+   "dmg_bon": 22,
+   "ratio": 0.156,
+   "value_copper": 286
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Silver Amulet",
+   "evidence": "EQ000205.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Neck",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 2381,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Bronze Main Gauche",
+   "evidence": "EQ000206.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 4.0,
+   "skill": "1H Piercing",
+   "base_dmg": 3,
+   "delay": 23,
+   "dmg_bon": 8,
+   "ratio": 0.13,
+   "value_copper": 1714,
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Skeletal Rod",
+   "evidence": "EQ000209.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "skill": "1H Blunt",
+   "base_dmg": 4,
+   "delay": 27,
+   "dmg_bon": 9,
+   "ratio": 0.148,
+   "value_copper": 0
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Ebon Scythe",
+   "evidence": "EQ000210.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 15.0,
+   "skill": "2H Slashing",
+   "base_dmg": 17,
+   "delay": 45,
+   "dmg_bon": 22,
+   "ratio": 0.378,
+   "value_copper": 952,
+   "stats": [
+    {
+     "name": "Mana",
+     "value": 5
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "Intelligence",
+     "value": 2
+    },
+    {
+     "name": "Charisma",
+     "value": -10
+    },
+    {
+     "name": "SV Disease",
+     "value": -5
+    },
+    {
+     "name": "SV Poison",
+     "value": -5
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Chipped Bone Rod",
+   "evidence": "EQ000212.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 0.8,
+   "value_copper": 952,
+   "effects": [
+    "Charge Effect: Locate Corpse, instant cast"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Splintered Wooden Key",
+   "evidence": "EQ000213.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 1
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Dark Elf Parts",
+   "evidence": "EQ000214.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "value_copper": 10
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Dagger of Marnek +1",
+   "evidence": "EQ000215.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "NEC"
+   ],
+   "slot": "Range Primary",
+   "size": "SMALL",
+   "weight": 1.9,
+   "skill": "1H Piercing",
+   "base_dmg": 3,
+   "delay": 30,
+   "dmg_bon": 11,
+   "ratio": 0.1,
+   "value_copper": 2857,
+   "stats": [
+    {
+     "name": "Mana",
+     "value": 16
+    },
+    {
+     "name": "Intelligence",
+     "value": 4
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Smoked Glass Key",
+   "evidence": "EQ000216.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 1
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Charred Bone Key",
+   "evidence": "EQ000217.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 1
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Barbed Armplates",
+   "evidence": "EQ000218.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Arms",
+   "size": "SMALL",
+   "weight": 4.0,
+   "value_copper": 1429,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 7
+    },
+    {
+     "name": "Endurance",
+     "value": 5
+    },
+    {
+     "name": "Dexterity",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Rusty Bastard Sword",
+   "evidence": "EQ000220.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 9.0,
+   "skill": "1H Slashing",
+   "base_dmg": 6,
+   "delay": 42,
+   "dmg_bon": 15,
+   "ratio": 0.143,
+   "value_copper": 229
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Platinum Ring",
+   "evidence": "EQ000222.jpg + EQ000223.jpg (Lore tab)",
+   "flags": [
+    "Lore Equipped",
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Fingers",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 667,
+   "lore": "Ring of Opolla",
+   "stats": [
+    {
+     "name": "Agility",
+     "value": 1
+    },
+    {
+     "name": "Charisma",
+     "value": -1
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Pristine Studded Leather Gloves",
+   "evidence": "EQ000224.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Hands",
+   "size": "TINY",
+   "weight": 0.2,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Mana",
+     "value": 5
+    },
+    {
+     "name": "Wisdom",
+     "value": 2
+    },
+    {
+     "name": "Dexterity",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Mallet Head",
+   "evidence": "EQ000225.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 4.5,
+   "value_copper": 0
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Backpack",
+   "evidence": "EQ000226.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 3.0,
+   "value_copper": 524,
+   "stats": [
+    {
+     "name": "Capacity",
+     "value": 8
+    }
+   ],
+   "effects": [
+    "Size Cap: LARGE",
+    "Container: CLOSED"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Thaumaturgist's Sash",
+   "evidence": "EQ000227.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "value_copper": 2381,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    },
+    {
+     "name": "Intelligence",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Blackened Wand",
+   "evidence": "EQ000228.jpg + EQ000229.jpg (Lore tab)",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 0.5,
+   "value_copper": 619,
+   "lore": "Marnek's Wand",
+   "stats": [
+    {
+     "name": "Stamina",
+     "value": 1
+    },
+    {
+     "name": "SV Magic",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Golem Metal Wand +1",
+   "evidence": "EQ000230.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 2667,
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Effect: Pillage Enchantment (Must Equip), cast 4.0s, cooldown 240s"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Rapier",
+   "evidence": "EQ000231.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "skill": "1H Piercing",
+   "base_dmg": 5,
+   "delay": 23,
+   "dmg_bon": 8,
+   "ratio": 0.217,
+   "value_copper": 5619,
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Enchanted Fine Steel Rapier +1",
+   "evidence": "EQ000232.jpg + EQ000233.jpg (Lore tab)",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 4.1,
+   "skill": "1H Piercing",
+   "base_dmg": 5,
+   "delay": 19,
+   "dmg_bon": 7,
+   "ratio": 0.263,
+   "value_copper": 4762,
+   "lore": "Used in the Battle of Bloody Kithicor",
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 5
+    },
+    {
+     "name": "Strength",
+     "value": 3
+    },
+    {
+     "name": "Agility",
+     "value": 6
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Pristine Studded Leather Sleeves +1",
+   "evidence": "EQ000234.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Arms",
+   "size": "MEDIUM",
+   "weight": 1.9,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 9
+    },
+    {
+     "name": "HP",
+     "value": 6
+    },
+    {
+     "name": "Strength",
+     "value": 4
+    },
+    {
+     "name": "Stamina",
+     "value": 3
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Pristine Studded Leather Tunic",
+   "evidence": "EQ000235.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Chest",
+   "size": "LARGE",
+   "weight": 5.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 14
+    },
+    {
+     "name": "Strength",
+     "value": 2
+    },
+    {
+     "name": "Agility",
+     "value": 2
+    },
+    {
+     "name": "Dexterity",
+     "value": 2
+    },
+    {
+     "name": "SV Poison",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Ringmail Gloves",
+   "evidence": "EQ000236.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Hands",
+   "size": "SMALL",
+   "weight": 5.3,
+   "value_copper": 2190,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Barbed Legplates",
+   "evidence": "EQ000237.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Legs",
+   "size": "MEDIUM",
+   "weight": 6.5,
+   "value_copper": 1619,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    },
+    {
+     "name": "Agility",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Enchanted Fine Steel Bastard Sword +1",
+   "evidence": "EQ000238.jpg + EQ000239.jpg (Lore tab)",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 7.8,
+   "skill": "2H Slashing",
+   "base_dmg": 22,
+   "delay": 42,
+   "dmg_bon": 21,
+   "ratio": 0.524,
+   "value_copper": 4762,
+   "lore": "Used in the Battle of Bloody Kithicor",
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 8
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Enchanted Fine Steel Great Staff",
+   "evidence": "EQ000252.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 7.5,
+   "skill": "2H Blunt",
+   "base_dmg": 15,
+   "delay": 42,
+   "dmg_bon": 21,
+   "ratio": 0.357,
+   "value_copper": 4762,
+   "stats": [
+    {
+     "name": "Intelligence",
+     "value": 4
+    },
+    {
+     "name": "Wisdom",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Enchanted Fine Steel Great Staff +1",
+   "evidence": "EQ000240.jpg + EQ000241.jpg (Lore tab)",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 6.9,
+   "skill": "2H Blunt",
+   "base_dmg": 16,
+   "delay": 42,
+   "dmg_bon": 21,
+   "ratio": 0.381,
+   "value_copper": 4762,
+   "lore": "Used in the Battle of Bloody Kithicor",
+   "stats": [
+    {
+     "name": "Intelligence",
+     "value": 5
+    },
+    {
+     "name": "Wisdom",
+     "value": 5
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Enchanted Fine Steel Rapier",
+   "evidence": "EQ000246.jpg + EQ000247.jpg (Lore tab)",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 4.5,
+   "skill": "1H Piercing",
+   "base_dmg": 5,
+   "delay": 19,
+   "dmg_bon": 7,
+   "ratio": 0.263,
+   "value_copper": 4762,
+   "lore": "Used in the Battle of Bloody Kithicor",
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 5
+    },
+    {
+     "name": "Strength",
+     "value": 2
+    },
+    {
+     "name": "Agility",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Enchanted Fine Steel Bastard Sword",
+   "evidence": "EQ000258.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 8.5,
+   "skill": "2H Slashing",
+   "base_dmg": 20,
+   "delay": 42,
+   "dmg_bon": 21,
+   "ratio": 0.476,
+   "value_copper": 4762,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Pristine Studded Leather Sleeves",
+   "evidence": "EQ000266.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Arms",
+   "size": "MEDIUM",
+   "weight": 2.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    },
+    {
+     "name": "HP",
+     "value": 5
+    },
+    {
+     "name": "Strength",
+     "value": 3
+    },
+    {
+     "name": "Stamina",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Ringmail Neckguard",
+   "evidence": "EQ000243.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Neck",
+   "size": "SMALL",
+   "weight": 2.7,
+   "value_copper": 1048,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Ringmail Neckguard +1",
+   "evidence": "EQ000255.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Neck",
+   "size": "SMALL",
+   "weight": 2.4,
+   "value_copper": 1048,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Two Handed Sword",
+   "evidence": "EQ000242.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 10.0,
+   "skill": "2H Slashing",
+   "base_dmg": 12,
+   "delay": 43,
+   "dmg_bon": 21,
+   "ratio": 0.279,
+   "value_copper": 6667
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Ringmail Cape",
+   "evidence": "EQ000245.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Back",
+   "size": "LARGE",
+   "weight": 5.3,
+   "value_copper": 3429,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "The Baron's Blade",
+   "evidence": "EQ000248.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "skill": "1H Slashing",
+   "base_dmg": 10,
+   "delay": 30,
+   "dmg_bon": 11,
+   "ratio": 0.333,
+   "value_copper": 0,
+   "stats": [
+    {
+     "name": "HP",
+     "value": 5
+    },
+    {
+     "name": "Stamina",
+     "value": 5
+    },
+    {
+     "name": "Dexterity",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Enchanted Fine Steel Long Sword",
+   "evidence": "EQ000249.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 7.5,
+   "skill": "1H Slashing",
+   "base_dmg": 7,
+   "delay": 28,
+   "dmg_bon": 10,
+   "ratio": 0.25,
+   "value_copper": 4762,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "Agility",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Morning Star +1",
+   "evidence": "EQ000250.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 9.1,
+   "skill": "1H Blunt",
+   "base_dmg": 8,
+   "delay": 38,
+   "dmg_bon": 14,
+   "ratio": 0.211,
+   "value_copper": 5905,
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Iron Visor",
+   "evidence": "EQ000253.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Face",
+   "size": "SMALL",
+   "weight": 1.3,
+   "value_copper": 2286,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Weighted Gloves +1",
+   "evidence": "EQ000254.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "MNK",
+    "BST"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 4.6,
+   "skill": "Hand to Hand",
+   "base_dmg": 4,
+   "delay": 27,
+   "dmg_bon": 9,
+   "ratio": 0.148,
+   "value_copper": 1905,
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Pristine Studded Leather Leggings",
+   "evidence": "EQ000257.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Legs",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 12
+    },
+    {
+     "name": "Stamina",
+     "value": 5
+    },
+    {
+     "name": "Dexterity",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Dagger",
+   "evidence": "EQ000259.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 2.4,
+   "skill": "1H Piercing",
+   "base_dmg": 3,
+   "delay": 19,
+   "dmg_bon": 7,
+   "ratio": 0.158,
+   "value_copper": 4286,
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Jade Earring +1",
+   "evidence": "EQ000260.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 4286,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Ringmail Boots",
+   "evidence": "EQ000263.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Feet",
+   "size": "MEDIUM",
+   "weight": 6.7,
+   "value_copper": 2571,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Short Sword +1",
+   "evidence": "EQ000264.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 3.7,
+   "skill": "1H Slashing",
+   "base_dmg": 4,
+   "delay": 23,
+   "dmg_bon": 8,
+   "ratio": 0.174,
+   "value_copper": 5238,
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Raw-Hide Skullcap",
+   "evidence": "EQ000269.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Head",
+   "size": "SMALL",
+   "weight": 0.9,
+   "value_copper": 762,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Earthshaker (Exaltation)",
+   "evidence": "EQ000270.jpg",
+   "flags": [
+    "No Trade",
+    "Augmentation",
+    "Placeable",
+    "Cannot be upgraded"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "TINY",
+   "effects": [
+    "Combat Effect: Earthquake (Req Level 45)",
+    "Fits in slot types: (Proc Exaltation)"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Golem Metal Wand (Exaltation)",
+   "evidence": "EQ000272.jpg + EQ000273.jpg (spell)",
+   "flags": [
+    "No Trade",
+    "Augmentation",
+    "Cannot be upgraded"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "effects": [
+    "Click Effect: Pillage Enchantment (Must Equip), cast 4.0s, cooldown 240s",
+    "Spell Pillage Enchantment: instant, mana 70, cast 3.5s, recovery 1.5s, reuse 5s, single target, range 200, not reflectable — tears the magic from your target, causing their enchantments to fade"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Idol of the Underking (Exaltation)",
+   "evidence": "EQ000274.jpg + EQ000275.jpg (spell)",
+   "flags": [
+    "No Trade",
+    "Augmentation",
+    "Placeable",
+    "Cannot be upgraded"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Range Primary Secondary",
+   "size": "TINY",
+   "effects": [
+    "Focus Effect: Improved Healing III",
+    "Fits in slot types: (Focus Exaltation)",
+    "Spell Improved Healing III: duration 2:09:00, instant cast, self, range 100 — increases the potency of healing spells by up to 20%, decaying on spells over level 60"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Shimmering Ruby Stiletto",
+   "evidence": "EQ000276.jpg",
+   "flags": [
+    "No Trade",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 0.8,
+   "skill": "1H Piercing",
+   "base_dmg": 10,
+   "delay": 30,
+   "dmg_bon": 11,
+   "ratio": 0.333,
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 10
+    },
+    {
+     "name": "Dexterity",
+     "value": 2
+    },
+    {
+     "name": "SV Poison",
+     "value": 10
+    }
+   ],
+   "effects": [
+    "Combat Effect: Ignite",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "tier": 3,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Shimmering Ruby Stiletto +3",
+   "evidence": "EQ000277.jpg",
+   "flags": [
+    "No Trade",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 0.6,
+   "skill": "1H Piercing",
+   "base_dmg": 13,
+   "delay": 30,
+   "dmg_bon": 11,
+   "ratio": 0.433,
+   "stats": [
+    {
+     "name": "Backstab Damage",
+     "value": 10
+    },
+    {
+     "name": "Dexterity",
+     "value": 5
+    },
+    {
+     "name": "SV Poison",
+     "value": 13
+    },
+    {
+     "name": "SV Void",
+     "value": 3
+    }
+   ],
+   "effects": [
+    "Combat Effect: Ignite",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Morning Star",
+   "evidence": "EQ000280.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 10.0,
+   "skill": "1H Blunt",
+   "base_dmg": 8,
+   "delay": 38,
+   "dmg_bon": 14,
+   "ratio": 0.211,
+   "value_copper": 5905
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Ringmail Bracelet",
+   "evidence": "EQ000279.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Wrist",
+   "size": "SMALL",
+   "weight": 2.7,
+   "value_copper": 1333,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Staff of Writhing",
+   "evidence": "EQ000282.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "BRD",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 6.5,
+   "skill": "1H Blunt",
+   "base_dmg": 9,
+   "delay": 33,
+   "dmg_bon": 12,
+   "ratio": 0.273,
+   "value_copper": 95238,
+   "stats": [
+    {
+     "name": "Charisma",
+     "value": -9
+    }
+   ],
+   "effects": [
+    "Combat Effect: Chaotic Feedback (Rate +75%, Req Level 28)"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Shield of the Slain Unicorn",
+   "evidence": "EQ000284.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "slot": "Secondary",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "skill": "1H Piercing",
+   "base_dmg": 10,
+   "delay": 40,
+   "dmg_bon": 14,
+   "ratio": 0.25,
+   "value_copper": 9048,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 9
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Splinted Bronze Cloak",
+   "evidence": "EQ000285.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "BRD"
+   ],
+   "slot": "Back",
+   "size": "LARGE",
+   "weight": 6.7,
+   "value_copper": 3429,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Bronze Pauldron",
+   "evidence": "EQ000287.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "BRD"
+   ],
+   "slot": "Shoulders",
+   "size": "SMALL",
+   "weight": 5.6,
+   "value_copper": 3048,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Carnal Pauldrons",
+   "evidence": "EQ000288.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "BRD"
+   ],
+   "slot": "Shoulders",
+   "size": "SMALL",
+   "weight": 4.5,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 9
+    },
+    {
+     "name": "Mana",
+     "value": 15
+    },
+    {
+     "name": "Dexterity",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Runed Mithril Bracer",
+   "evidence": "EQ000293.jpg + EQ000294.jpg (spell)",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "SMALL",
+   "weight": 2.3,
+   "value_copper": 166667,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    },
+    {
+     "name": "Strength",
+     "value": 3
+    },
+    {
+     "name": "Wisdom",
+     "value": 5
+    }
+   ],
+   "effects": [
+    "Focus Effect: Reagent Conservation III",
+    "Spell Reagent Conservation III: duration 2:09:00, instant cast, self, range 100"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Green Silken Drape",
+   "evidence": "EQ000297.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "slot": "Chest",
+   "size": "MEDIUM",
+   "weight": 3.5,
+   "value_copper": 23810,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    },
+    {
+     "name": "Stamina",
+     "value": 9
+    },
+    {
+     "name": "Intelligence",
+     "value": 3
+    },
+    {
+     "name": "Dexterity",
+     "value": 9
+    },
+    {
+     "name": "SV Poison",
+     "value": 15
+    }
+   ],
+   "effects": [
+    "Focus Effect: Affliction Haste II"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Black Chitin Leggings",
+   "evidence": "EQ000299.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Legs",
+   "size": "LARGE",
+   "weight": 7.5,
+   "value_copper": 38095,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 7
+    },
+    {
+     "name": "HP",
+     "value": 10
+    },
+    {
+     "name": "Mana",
+     "value": 10
+    },
+    {
+     "name": "Endurance",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Golden Efreeti Boots",
+   "evidence": "EQ000310.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Feet",
+   "size": "MEDIUM",
+   "weight": 2.5,
+   "value_copper": 20000,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Intelligence",
+     "value": 9
+    },
+    {
+     "name": "Wisdom",
+     "value": 9
+    },
+    {
+     "name": "SV Poison",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Focus Effect: Enhancement Haste II"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Crystalline Orb",
+   "evidence": "EQ000303.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 4762,
+   "effects": [
+    "Charge Effect: Eye of Zomm, instant cast"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Code of Zan Fi",
+   "evidence": "EQ000291.jpg + EQ000292.jpg (Lore tab)",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "weight": 1.0,
+   "lore": "Code of the Whistling Fist",
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Mote of Infinitesimal Potential",
+   "evidence": "EQ000295.jpg + EQ000296.jpg (Lore tab)",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "lore": "Strengthens the potential of an item up to rank 1"
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Large Soiled Bag",
+   "evidence": "EQ000300.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 1.0,
+   "value_copper": 13333,
+   "stats": [
+    {
+     "name": "Weight Reduction",
+     "value": 100
+    },
+    {
+     "name": "Capacity",
+     "value": 10
+    }
+   ],
+   "effects": [
+    "Size Cap: SMALL",
+    "Container: CLOSED"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Giant Bat Fur",
+   "evidence": "EQ000301.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 0.5,
+   "value_copper": 29
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Giant Bat Wing",
+   "evidence": "EQ000302.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.3,
+   "value_copper": 19
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Stone Silk",
+   "evidence": "EQ000304.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.4,
+   "effects": [
+    "Can be used in tradeskills"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Crystallized Sulfur",
+   "evidence": "EQ000305.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 157
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Flawless Aquamarine",
+   "evidence": "EQ000306.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 11429
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "None"
+   ],
+   "item": "Burnt Sash",
+   "evidence": "EQ000307.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "None"
+   ],
+   "size": "TINY",
+   "weight": 0.5
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Imp Blood",
+   "evidence": "EQ000308.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 405
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Essence of Fire",
+   "evidence": "EQ000309.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "value_copper": 405
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Black Henbane",
+   "evidence": "EQ000286.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 1429
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Death Cap",
+   "evidence": "EQ000289.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 1429
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Warhammer",
+   "evidence": "EQ000313.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BST"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 7.3,
+   "skill": "1H Blunt",
+   "base_dmg": 6,
+   "delay": 30,
+   "dmg_bon": 11,
+   "ratio": 0.2,
+   "value_copper": 5333
+  },
+  {
+   "tier": 2,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Bronze Vambraces +2",
+   "evidence": "EQ000314.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "BRD"
+   ],
+   "slot": "Arms",
+   "size": "SMALL",
+   "weight": 6.5,
+   "value_copper": 2476,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 10
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Bronze Girdle +1",
+   "evidence": "EQ000315.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "BRD"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 4.6,
+   "value_copper": 2667,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Bronze Helm",
+   "evidence": "EQ000316.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "BRD"
+   ],
+   "slot": "Head",
+   "size": "SMALL",
+   "weight": 7.5,
+   "value_copper": 2571,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "tier": 2,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Lustrous Russet Breastplate +2",
+   "evidence": "EQ000318.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Chest",
+   "size": "LARGE",
+   "weight": 6.2,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 31
+    },
+    {
+     "name": "Strength",
+     "value": 18
+    },
+    {
+     "name": "Stamina",
+     "value": 18
+    },
+    {
+     "name": "Dexterity",
+     "value": 18
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Tier 2, 0 of 4 experience toward +3",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Lustrous Russet Greaves +1",
+   "evidence": "EQ000321.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "SHM",
+    "BER"
+   ],
+   "slot": "Legs",
+   "size": "LARGE",
+   "weight": 5.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 15
+    },
+    {
+     "name": "Strength",
+     "value": 6
+    },
+    {
+     "name": "Stamina",
+     "value": 6
+    },
+    {
+     "name": "Agility",
+     "value": 6
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Tier 1, 0 of 2 experience toward +2",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Runed Bolster Belt",
+   "evidence": "EQ000319.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Strength",
+     "value": 10
+    },
+    {
+     "name": "Stamina",
+     "value": 10
+    },
+    {
+     "name": "Dexterity",
+     "value": 10
+    },
+    {
+     "name": "Haste %",
+     "value": 31
+    }
+   ],
+   "effects": [
+    "Tier 0, 0 of 1 experience toward +1"
+   ]
+  },
+  {
+   "tier": 4,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "The Baron's Blade +4",
+   "evidence": "EQ000320.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 2.9,
+   "skill": "1H Slashing",
+   "base_dmg": 14,
+   "delay": 30,
+   "dmg_bon": 11,
+   "ratio": 0.467,
+   "stats": [
+    {
+     "name": "HP",
+     "value": 9
+    },
+    {
+     "name": "Stamina",
+     "value": 9
+    },
+    {
+     "name": "Dexterity",
+     "value": 9
+    },
+    {
+     "name": "SV Void",
+     "value": 4
+    }
+   ],
+   "effects": [
+    "Tier 4, 10 of 16 experience toward +5 — a part-filled tier",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Essence of Rathe",
+   "evidence": "EQ000322.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 1714
+  },
+  {
+   "tier": 2,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Golden Chitin Bracer +2",
+   "evidence": "EQ000323.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "SMALL",
+   "weight": 2.5,
+   "value_copper": 22857,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 7
+    },
+    {
+     "name": "Intelligence",
+     "value": 7
+    },
+    {
+     "name": "Agility",
+     "value": 7
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 1,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Petrified Erudite Heart Amulet +1",
+   "evidence": "EQ000324.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "BRD",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "slot": "Neck",
+   "size": "SMALL",
+   "weight": 0.2,
+   "value_copper": 3619,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 3
+    },
+    {
+     "name": "Mana",
+     "value": 16
+    },
+    {
+     "name": "Intelligence",
+     "value": 6
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Amber",
+   "evidence": "EQ000325.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "value_copper": 2381
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Golden Chitin Bracer",
+   "evidence": "EQ000326.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "SMALL",
+   "weight": 3.0,
+   "value_copper": 22857,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Intelligence",
+     "value": 5
+    },
+    {
+     "name": "Agility",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Fine Steel Great Staff",
+   "evidence": "EQ000327.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST",
+    "BER"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 10.0,
+   "skill": "2H Blunt",
+   "base_dmg": 9,
+   "delay": 36,
+   "dmg_bon": 19,
+   "ratio": 0.25,
+   "value_copper": 6190
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Weighted Gloves",
+   "evidence": "EQ000328.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "MNK",
+    "BST"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "skill": "Hand to Hand",
+   "base_dmg": 4,
+   "delay": 27,
+   "dmg_bon": 10,
+   "ratio": 0.148,
+   "value_copper": 1905
+  },
+  {
+   "tier": 2,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Runed Mithril Bracer +2",
+   "evidence": "EQ000331.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "SMALL",
+   "weight": 1.9,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "Wisdom",
+     "value": 7
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: Runed Mithril Bracer (Exaltation)",
+    "Ornamentation: empty",
+    "Click Exaltation: empty",
+    "Focus Effect: Reagent Conservation III"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Runed Mithril Bracer (Exaltation)",
+   "evidence": "EQ000332.jpg",
+   "flags": [
+    "Attunable",
+    "Augmentation"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "TINY",
+   "value_copper": 0,
+   "effects": [
+    "Focus Effect: Reagent Conservation III"
+   ]
+  },
+  {
+   "tier": 0,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Brown Chitin Protector",
+   "evidence": "EQ000333.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "DRU"
+   ],
+   "slot": "Chest",
+   "size": "LARGE",
+   "weight": 10.0,
+   "value_copper": 30476,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 12
+    },
+    {
+     "name": "Stamina",
+     "value": 9
+    },
+    {
+     "name": "Agility",
+     "value": 9
+    },
+    {
+     "name": "Dexterity",
+     "value": 9
+    }
+   ],
+   "effects": [
+    "Tier 0, 0 of 1 experience toward +1",
+    "Ornamentation: empty"
+   ]
+  },
+  {
+   "tier": 5,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Diamondine Earring +5",
+   "evidence": "EQ000334.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 7
+    },
+    {
+     "name": "HP",
+     "value": 18
+    },
+    {
+     "name": "Strength",
+     "value": 8
+    },
+    {
+     "name": "SV Void",
+     "value": 5
+    }
+   ],
+   "effects": [
+    "Tier 5, 0 of 32 experience toward +6",
+    "Focus Exaltation: Diamondine Earring (Exaltation)",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty",
+    "Focus Effect: Affliction Efficiency I"
+   ]
+  },
+  {
+   "tier": 5,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Earring of Bashing +5",
+   "evidence": "EQ000335.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 10
+    },
+    {
+     "name": "Strength",
+     "value": 13
+    },
+    {
+     "name": "Wisdom",
+     "value": 13
+    },
+    {
+     "name": "SV Magic",
+     "value": 10
+    },
+    {
+     "name": "SV Fire",
+     "value": 10
+    },
+    {
+     "name": "SV Cold",
+     "value": 10
+    },
+    {
+     "name": "SV Disease",
+     "value": 10
+    },
+    {
+     "name": "SV Poison",
+     "value": 10
+    },
+    {
+     "name": "SV Void",
+     "value": 5
+    }
+   ],
+   "effects": [
+    "Tier 5, 3 of 32 experience toward +6",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 4,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Indicolite Gauntlets +4",
+   "evidence": "EQ000336.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "slot": "Hands",
+   "size": "SMALL",
+   "weight": 2.2,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 23
+    },
+    {
+     "name": "HP",
+     "value": 74
+    },
+    {
+     "name": "Stamina",
+     "value": 9
+    },
+    {
+     "name": "Dexterity",
+     "value": 9
+    },
+    {
+     "name": "SV Void",
+     "value": 4
+    }
+   ],
+   "effects": [
+    "Tier 4, 12 of 16 experience toward +5",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty"
+   ]
+  },
+  {
+   "tier": 3,
+   "source": "screenshot",
+   "races": [
+    "ALL"
+   ],
+   "item": "Djarn's Amethyst Ring +3",
+   "evidence": "EQ000337.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "slot": "Fingers",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "HP",
+     "value": 108
+    },
+    {
+     "name": "Agility",
+     "value": 12
+    },
+    {
+     "name": "SV Void",
+     "value": 3
+    }
+   ],
+   "effects": [
+    "Tier 3, 4 of 8 experience toward +4",
+    "Focus Exaltation: Djarn's Amethyst Ring (Exaltation)",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Focus Effect: Spell Haste II"
+   ]
+  },
+  {
+   "item": "Petrified Erudite Heart Amulet",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000338.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "BRD",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Neck",
+   "size": "SMALL",
+   "weight": 0.2,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 2
+    },
+    {
+     "name": "Mana",
+     "value": 15
+    },
+    {
+     "name": "Intelligence",
+     "value": 5
+    }
+   ],
+   "effects": [
+    "Tier 0, 0 of 1 experience toward +1"
+   ],
+   "value_copper": 3619
+  },
+  {
+   "item": "Runed Mithril Bracer +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000341.jpg",
+   "flags": [
+    "Attunable",
+    "Augmented"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "SMALL",
+   "weight": 2.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Strength",
+     "value": 4
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    },
+    {
+     "name": "Wisdom",
+     "value": 6
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: Runed Mithril Bracer (Exaltation)",
+    "Focus Effect: Reagent Conservation III"
+   ],
+   "value_copper": 166667
+  },
+  {
+   "item": "Brown Chitin Protector +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000344.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "DRU"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Chest",
+   "size": "LARGE",
+   "weight": 9.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 13
+    },
+    {
+     "name": "Stamina",
+     "value": 10
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    },
+    {
+     "name": "Agility",
+     "value": 10
+    },
+    {
+     "name": "Dexterity",
+     "value": 10
+    }
+   ],
+   "effects": [
+    "Tier 1, 0 of 2 experience toward +2",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ],
+   "value_copper": 30476
+  },
+  {
+   "item": "Green Silken Drape +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000346.jpg",
+   "flags": [
+    "Attunable",
+    "Augmented"
+   ],
+   "classes": [
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Chest",
+   "size": "MEDIUM",
+   "weight": 3.2,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 9
+    },
+    {
+     "name": "Stamina",
+     "value": 10
+    },
+    {
+     "name": "SV Poison",
+     "value": 16
+    },
+    {
+     "name": "Intelligence",
+     "value": 4
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    },
+    {
+     "name": "Dexterity",
+     "value": 10
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: Green Silken Drape (Exaltation)",
+    "Focus Effect: Affliction Haste II"
+   ],
+   "value_copper": 23810
+  },
+  {
+   "item": "Green Silken Drape (Exaltation)",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000347.jpg",
+   "flags": [
+    "Attunable",
+    "Augmentation"
+   ],
+   "classes": [
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Chest",
+   "size": "TINY",
+   "stats": [],
+   "effects": [
+    "Focus Effect: Affliction Haste II"
+   ],
+   "value_copper": 0
+  },
+  {
+   "item": "Death Scarab Gland",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000348.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Charge Effect: Burrowing Scarab, Cast Time: Instant"
+   ],
+   "value_copper": 7619
+  },
+  {
+   "item": "Gold Ring",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000350.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Fingers",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 1
+    }
+   ],
+   "effects": [],
+   "value_copper": 1143
+  },
+  {
+   "item": "Charcoal",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000351.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [],
+   "value_copper": 10
+  },
+  {
+   "item": "Black Pearl",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000352.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [],
+   "value_copper": 19048
+  },
+  {
+   "item": "Ashroot",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000354.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [],
+   "value_copper": 286
+  },
+  {
+   "item": "Bat Meat",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000355.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "None"
+   ],
+   "races": [
+    "None"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [],
+   "effects": []
+  },
+  {
+   "item": "Painbringer",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000356.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 2.0,
+   "skill": "1H Slashing",
+   "base_dmg": 7,
+   "delay": 23,
+   "dmg_bon": 9,
+   "ratio": 0.304,
+   "stats": [],
+   "effects": [
+    "Ornamentation: empty",
+    "Combat Effect: Word of Pain (Req Level 35)",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Jade",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000357.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [],
+   "value_copper": 3333
+  },
+  {
+   "item": "Bronze Mask +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000359.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "BRD"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Face",
+   "size": "SMALL",
+   "weight": 1.8,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ],
+   "value_copper": 2286
+  },
+  {
+   "item": "Fine Steel Scimitar +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000360.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 4.6,
+   "skill": "1H Slashing",
+   "base_dmg": 5,
+   "delay": 24,
+   "dmg_bon": 9,
+   "ratio": 0.208,
+   "stats": [],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty"
+   ],
+   "value_copper": 5619
+  },
+  {
+   "item": "Fine Steel Great Staff +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000361.jpg",
+   "flags": [
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "DRU",
+    "MNK",
+    "SHM",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 8.2,
+   "skill": "2H Blunt",
+   "base_dmg": 10,
+   "delay": 36,
+   "dmg_bon": 20,
+   "ratio": 0.278,
+   "stats": [],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ],
+   "value_copper": 6190
+  },
+  {
+   "item": "Fleshripper",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000364.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "LARGE",
+   "weight": 11.0,
+   "skill": "2H Slashing",
+   "base_dmg": 20,
+   "delay": 42,
+   "dmg_bon": 23,
+   "ratio": 0.476,
+   "stats": [],
+   "effects": [
+    "Ornamentation: empty",
+    "Combat Effect: Word of Shadow (Req Level 35)",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Mithril Earring",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000365.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 1
+    }
+   ],
+   "effects": [],
+   "value_copper": 3333
+  },
+  {
+   "item": "Armadillo Meat",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000369.jpg",
+   "flags": [],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [],
+   "effects": [],
+   "value_copper": 10
+  },
+  {
+   "item": "Belt of Iniquity +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000371.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "SHD"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 9
+    },
+    {
+     "name": "Haste",
+     "value": 17
+    },
+    {
+     "name": "Strength",
+     "value": 6
+    },
+    {
+     "name": "SV Magic",
+     "value": 6
+    },
+    {
+     "name": "Intelligence",
+     "value": 6
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Belt of Iniquity",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000372.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "SHD"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    },
+    {
+     "name": "Haste",
+     "value": 16
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "SV Magic",
+     "value": 5
+    },
+    {
+     "name": "Intelligence",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Key of Swords",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000373.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [],
+   "effects": [],
+   "note": "Has a Lore tab; its text was not captured in this screenshot."
+  },
+  {
+   "item": "Key of the Misplaced",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000374.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [],
+   "effects": [],
+   "note": "Has a Lore tab; its text was not captured in this screenshot."
+  },
+  {
+   "item": "Belt of Tranquility",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000375.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "MNK"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    },
+    {
+     "name": "Haste",
+     "value": 21
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "SV Cold",
+     "value": 5
+    },
+    {
+     "name": "Dexterity",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Key of Misfortune",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000376.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [],
+   "effects": [],
+   "note": "Has a Lore tab; its text was not captured in this screenshot."
+  },
+  {
+   "item": "Belt of Contention",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000377.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 10
+    },
+    {
+     "name": "Haste",
+     "value": 21
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "SV Fire",
+     "value": 5
+    },
+    {
+     "name": "Stamina",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Blade of Abrogation",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000378.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "SHD"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 7.5,
+   "skill": "1H Slashing",
+   "base_dmg": 20,
+   "delay": 39,
+   "dmg_bon": 16,
+   "ratio": 0.513,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 7
+    },
+    {
+     "name": "Intelligence",
+     "value": 3
+    }
+   ],
+   "effects": [
+    "Tier 0, 0 of 1 experience toward +1",
+    "Ornamentation: empty",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Grey Damask Cloak +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000379.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WIZ"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Back",
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Intelligence",
+     "value": 2
+    },
+    {
+     "name": "SV Fire",
+     "value": 4
+    },
+    {
+     "name": "SV Disease",
+     "value": 4
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Tier 1, 0 of 2 experience toward +2",
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Stein of Flowing Ichor",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000380.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Placeable"
+   ],
+   "classes": [
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Secondary",
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    },
+    {
+     "name": "Mana",
+     "value": 50
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "Wisdom",
+     "value": 5
+    }
+   ],
+   "effects": [
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Belt of Transience",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000381.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    },
+    {
+     "name": "Haste",
+     "value": 21
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "SV Poison",
+     "value": 10
+    },
+    {
+     "name": "Dexterity",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Jester's Mask",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000383.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "ROG",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Face",
+   "size": "LARGE",
+   "weight": 15.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Agility",
+     "value": 2
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Whitened Treant Fists",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000384.jpg",
+   "flags": [
+    "No Trade",
+    "Placeable"
+   ],
+   "classes": [
+    "MNK"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "weight": 0.1,
+   "skill": "Hand to Hand",
+   "base_dmg": 14,
+   "delay": 28,
+   "dmg_bon": 11,
+   "ratio": 0.5,
+   "stats": [],
+   "effects": [
+    "Ornamentation: empty",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "White Satin Gloves",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000385.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Hands",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    },
+    {
+     "name": "HP",
+     "value": 25
+    },
+    {
+     "name": "Mana",
+     "value": 25
+    },
+    {
+     "name": "End",
+     "value": 25
+    },
+    {
+     "name": "SV Magic",
+     "value": -5
+    },
+    {
+     "name": "SV Fire",
+     "value": 30
+    },
+    {
+     "name": "SV Cold",
+     "value": -5
+    },
+    {
+     "name": "SV Disease",
+     "value": -5
+    },
+    {
+     "name": "SV Poison",
+     "value": -5
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty"
+   ]
+  },
+  {
+   "item": "Mantle of Woven Grass",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000386.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "DRU"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Shoulders",
+   "size": "MEDIUM",
+   "weight": 2.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 4
+    },
+    {
+     "name": "Intelligence",
+     "value": 2
+    },
+    {
+     "name": "Wisdom",
+     "value": 4
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Ceramic Mask +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000387.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "MAG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Face",
+   "size": "MEDIUM",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "Intelligence",
+     "value": 3
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Stone Amulet",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000388.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Neck",
+   "size": "MEDIUM",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 4
+    },
+    {
+     "name": "Dexterity",
+     "value": 4
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Symbol of Marr",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000389.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "PAL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Neck",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 15
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "Wisdom",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Weight of the Gods",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000390.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "CLR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Shoulders",
+   "size": "MEDIUM",
+   "weight": 3.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 12
+    },
+    {
+     "name": "Mana",
+     "value": 50
+    },
+    {
+     "name": "Wisdom",
+     "value": 5
+    },
+    {
+     "name": "SV Magic",
+     "value": 25
+    },
+    {
+     "name": "Agility",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Weight of the Gods +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000391.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "CLR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Shoulders",
+   "size": "MEDIUM",
+   "weight": 2.8,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 13
+    },
+    {
+     "name": "Mana",
+     "value": 55
+    },
+    {
+     "name": "Wisdom",
+     "value": 6
+    },
+    {
+     "name": "SV Magic",
+     "value": 27
+    },
+    {
+     "name": "Agility",
+     "value": 6
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Bracelet of Quiescence",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000392.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "Mana",
+     "value": 20
+    },
+    {
+     "name": "Intelligence",
+     "value": 7
+    },
+    {
+     "name": "Charisma",
+     "value": 7
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty"
+   ]
+  },
+  {
+   "item": "Bixie Essence",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000393.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "stats": [],
+   "effects": []
+  },
+  {
+   "item": "Belt of Virtue",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000394.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "PAL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    },
+    {
+     "name": "Haste",
+     "value": 16
+    },
+    {
+     "name": "Strength",
+     "value": 5
+    },
+    {
+     "name": "SV Magic",
+     "value": 5
+    },
+    {
+     "name": "Wisdom",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Adamantium Earring",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000395.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "MEDIUM",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "Mana",
+     "value": 5
+    },
+    {
+     "name": "SV Fire",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Treant Tear",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000396.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "DRU"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 2
+    },
+    {
+     "name": "Mana",
+     "value": 40
+    },
+    {
+     "name": "SV Magic",
+     "value": 5
+    },
+    {
+     "name": "SV Fire",
+     "value": 5
+    },
+    {
+     "name": "SV Cold",
+     "value": 5
+    },
+    {
+     "name": "SV Disease",
+     "value": 5
+    },
+    {
+     "name": "SV Poison",
+     "value": 5
+    }
+   ],
+   "effects": []
+  },
+  {
+   "item": "Key of Scale",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000397.jpg",
+   "flags": [
+    "No Trade"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [],
+   "effects": [],
+   "note": "Has a Lore tab; its text was not captured in this screenshot."
+  },
+  {
+   "item": "Blood Sky Ruby",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000398.jpg",
+   "flags": [
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "SHD"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 10.0,
+   "stats": [],
+   "effects": []
+  },
+  {
+   "item": "Desert Tarantula Chitin",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000399.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "LARGE",
+   "weight": 3.5,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": -2
+    },
+    {
+     "name": "Dexterity",
+     "value": -2
+    }
+   ],
+   "effects": [],
+   "value_copper": 30,
+   "note": "Has a Lore tab; its text was not captured in this screenshot."
+  },
+  {
+   "item": "Giant Snake Fang",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000400.jpg",
+   "flags": [
+    "Attunable",
+    "Quest",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 5.0,
+   "skill": "1H Piercing",
+   "base_dmg": 5,
+   "delay": 27,
+   "dmg_bon": 11,
+   "ratio": 0.185,
+   "stats": [
+    {
+     "name": "Backstab Dmg",
+     "value": 5
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty"
+   ],
+   "value_copper": 476
+  },
+  {
+   "item": "Spell: Assiduous Vision",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000402.jpg",
+   "flags": [],
+   "classes": [
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: SHM(36)"
+   ],
+   "value_copper": 6325,
+   "note": "Shifts your vision to your target's eyes, as well as increasing vision range and offering vastly improved night vision."
+  },
+  {
+   "item": "Spell: Blinding Luminance",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000403.jpg",
+   "flags": [],
+   "classes": [
+    "CLR",
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: CLR(34) SHM(39)"
+   ],
+   "value_copper": 5150,
+   "note": "Creates a bright flash of light, temporarily blinding your target."
+  },
+  {
+   "item": "Spell: Creeping Vision",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000404.jpg",
+   "flags": [],
+   "classes": [
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: SHM(20)"
+   ],
+   "value_copper": 736,
+   "note": "Improves your visual range, allowing you to see farther for 0:01:00."
+  },
+  {
+   "item": "Spell: Cure Blindness",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000405.jpg",
+   "flags": [],
+   "classes": [
+    "CLR",
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: CLR(3) SHM(7)"
+   ],
+   "value_copper": 21,
+   "note": "Cleanses the eyes of your target, removing some blindness effects."
+  },
+  {
+   "item": "Spell: Flash of Light",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000406.jpg",
+   "flags": [],
+   "classes": [
+    "CLR",
+    "PAL",
+    "SHM",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: CLR(1) PAL(2) SHM(1) BST(5)"
+   ],
+   "value_copper": 19,
+   "note": "Creates a bright flash of light, temporarily blinding your target."
+  },
+  {
+   "item": "Spell: Invisibility",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000407.jpg",
+   "flags": [],
+   "classes": [
+    "SHM",
+    "WIZ",
+    "MAG",
+    "ENC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: SHM(27) WIZ(16) MAG(8) ENC(4) BST(43)"
+   ],
+   "value_copper": 23,
+   "note": "Cloaks your target in a mystic veil, making them invisible to many creatures."
+  },
+  {
+   "item": "Spell: Invisibility vs. Animals",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000408.jpg",
+   "flags": [],
+   "classes": [
+    "DRU",
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: DRU(8) SHM(10)"
+   ],
+   "value_copper": 52,
+   "note": "Covers your skin in a light veil that renders you invisible to most animals."
+  },
+  {
+   "item": "Spell: Sense Animals",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000409.jpg",
+   "flags": [],
+   "classes": [
+    "DRU",
+    "SHM",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: DRU(1) SHM(7) BST(2)"
+   ],
+   "value_copper": 19,
+   "note": "Provides you with a mystical sense, pointing you towards the nearest animal."
+  },
+  {
+   "item": "Spell: Serpent Sight",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000410.jpg",
+   "flags": [],
+   "classes": [
+    "SHM",
+    "ENC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: SHM(6) ENC(10) BST(16)"
+   ],
+   "value_copper": 32,
+   "note": "Fills your target's eyes with the sight of the serpent, granting them improved night vision."
+  },
+  {
+   "item": "Spell: Spirit Sight",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000411.jpg",
+   "flags": [],
+   "classes": [
+    "SHM",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: SHM(7) BST(29)"
+   ],
+   "value_copper": 40,
+   "note": "Allows your target to perceive the spirit realm, causing normally invisible creatures to become visible to their eyes."
+  },
+  {
+   "item": "Spell: Ultravision",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000412.jpg",
+   "flags": [],
+   "classes": [
+    "SHM",
+    "ENC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: SHM(26) ENC(27) BST(51)"
+   ],
+   "value_copper": 1858,
+   "note": "Provides vastly improved night vision."
+  },
+  {
+   "item": "Spell: Vision",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000413.jpg",
+   "flags": [],
+   "classes": [
+    "SHM"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [
+    "Level Needed: SHM(17)"
+   ],
+   "value_copper": 430,
+   "note": "Shifts your vision to your target's eyes, as well as increasing vision range and offering vastly improved night vision."
+  },
+  {
+   "item": "Kelin's Seven Stringed Lute",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000415.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Placeable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 0.6,
+   "stats": [
+    {
+     "name": "Agility",
+     "value": 9
+    },
+    {
+     "name": "Dexterity",
+     "value": 9
+    },
+    {
+     "name": "Charisma",
+     "value": 15
+    }
+   ],
+   "effects": [
+    "Focus Effect: String Resonance 14",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Hotof's Bracer",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000416.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "RNG",
+    "DRU",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Wrist",
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 10
+    },
+    {
+     "name": "Strength",
+     "value": 10
+    },
+    {
+     "name": "SV Fire",
+     "value": 15
+    },
+    {
+     "name": "Wisdom",
+     "value": 10
+    },
+    {
+     "name": "SV Cold",
+     "value": 15
+    },
+    {
+     "name": "Charisma",
+     "value": 10
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty"
+   ],
+   "note": "Seen on Innoruuk, the Prince of Hate in the same screenshot's loot window."
+  },
+  {
+   "item": "Triumphant Mask",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000417.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "DRU",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Face",
+   "size": "SMALL",
+   "weight": 0.5,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 10
+    },
+    {
+     "name": "Strength",
+     "value": 7
+    },
+    {
+     "name": "SV Magic",
+     "value": 20
+    },
+    {
+     "name": "Wisdom",
+     "value": 7
+    },
+    {
+     "name": "Agility",
+     "value": 7
+    },
+    {
+     "name": "Charisma",
+     "value": 7
+    }
+   ],
+   "effects": [],
+   "note": "Has a Lore tab, not captured. Seen on Innoruuk, the Prince of Hate in the same screenshot's loot window."
+  },
+  {
+   "item": "Skinner's Belt +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000418.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Waist",
+   "size": "SMALL",
+   "weight": 0.9,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 14
+    },
+    {
+     "name": "HP",
+     "value": 24
+    },
+    {
+     "name": "Mana",
+     "value": 24
+    },
+    {
+     "name": "End",
+     "value": 24
+    },
+    {
+     "name": "Strength",
+     "value": 18
+    },
+    {
+     "name": "SV Disease",
+     "value": 24
+    },
+    {
+     "name": "Wisdom",
+     "value": 18
+    },
+    {
+     "name": "SV Poison",
+     "value": 24
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Cloak of Scales",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000419.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "MNK",
+    "SHM",
+    "NEC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Back",
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 15
+    },
+    {
+     "name": "HP",
+     "value": 50
+    },
+    {
+     "name": "Mana",
+     "value": 50
+    },
+    {
+     "name": "End",
+     "value": 50
+    },
+    {
+     "name": "Strength",
+     "value": 10
+    },
+    {
+     "name": "Intelligence",
+     "value": 10
+    },
+    {
+     "name": "Wisdom",
+     "value": 10
+    }
+   ],
+   "effects": [],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Kelin's Seven Stringed Lute +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000420.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Placeable",
+    "Augmented"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 0.6,
+   "stats": [
+    {
+     "name": "Agility",
+     "value": 10
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    },
+    {
+     "name": "Dexterity",
+     "value": 10
+    },
+    {
+     "name": "Charisma",
+     "value": 16
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: Kelin's Seven Stringed Lute (Exaltation)",
+    "Focus Effect: String Resonance 14",
+    "Placeable in yards, guild yards, houses and guild halls"
+   ]
+  },
+  {
+   "item": "Shield of the Stalwart Seas +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000421.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "PAL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Secondary",
+   "size": "MEDIUM",
+   "weight": 6.7,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 38
+    },
+    {
+     "name": "Strength",
+     "value": 22
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    },
+    {
+     "name": "Stamina",
+     "value": 22
+    }
+   ],
+   "effects": [
+    "Type: Shield",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Worn Effect: Ultravision"
+   ],
+   "value_copper": 8571
+  },
+  {
+   "item": "Shield of the Stalwart Seas +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000422.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Placeable"
+   ],
+   "classes": [
+    "PAL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Secondary",
+   "size": "MEDIUM",
+   "weight": 5.5,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 44
+    },
+    {
+     "name": "Strength",
+     "value": 25
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    },
+    {
+     "name": "Stamina",
+     "value": 25
+    }
+   ],
+   "effects": [
+    "Type: Shield",
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Effect: Ultravision"
+   ],
+   "value_copper": 8571
+  },
+  {
+   "item": "Star Ruby Earring +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000423.jpg",
+   "flags": [
+    "Attunable"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ],
+   "value_copper": 119048
+  },
+  {
+   "item": "Engineer's Ring +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000424.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "SHD",
+    "ROG",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Fingers",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 22
+    },
+    {
+     "name": "HP",
+     "value": 6
+    },
+    {
+     "name": "Mana",
+     "value": 22
+    },
+    {
+     "name": "End",
+     "value": 22
+    },
+    {
+     "name": "Strength",
+     "value": 6
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    },
+    {
+     "name": "Stamina",
+     "value": 6
+    },
+    {
+     "name": "Intelligence",
+     "value": 6
+    },
+    {
+     "name": "Wisdom",
+     "value": 6
+    },
+    {
+     "name": "Agility",
+     "value": 6
+    },
+    {
+     "name": "Dexterity",
+     "value": 6
+    },
+    {
+     "name": "Charisma",
+     "value": 6
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Earring of Bashing +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000425.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "SHM",
+    "BST",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Ear",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    },
+    {
+     "name": "Strength",
+     "value": 9
+    },
+    {
+     "name": "SV Magic",
+     "value": 6
+    },
+    {
+     "name": "Wisdom",
+     "value": 9
+    },
+    {
+     "name": "SV Fire",
+     "value": 6
+    },
+    {
+     "name": "SV Cold",
+     "value": 6
+    },
+    {
+     "name": "SV Disease",
+     "value": 6
+    },
+    {
+     "name": "SV Poison",
+     "value": 6
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Cloak of Scales +1",
+   "tier": 1,
+   "source": "screenshot",
+   "evidence": "EQ000427.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "MNK",
+    "SHM",
+    "NEC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Back",
+   "size": "SMALL",
+   "weight": 1.0,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 16
+    },
+    {
+     "name": "HP",
+     "value": 55
+    },
+    {
+     "name": "Mana",
+     "value": 55
+    },
+    {
+     "name": "End",
+     "value": 55
+    },
+    {
+     "name": "Strength",
+     "value": 11
+    },
+    {
+     "name": "SV Void",
+     "value": 1
+    },
+    {
+     "name": "Intelligence",
+     "value": 11
+    },
+    {
+     "name": "Wisdom",
+     "value": 11
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Cloak of Scales +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000428.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "SHD",
+    "MNK",
+    "SHM",
+    "NEC",
+    "BST"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Back",
+   "size": "SMALL",
+   "weight": 0.8,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 18
+    },
+    {
+     "name": "HP",
+     "value": 61
+    },
+    {
+     "name": "Mana",
+     "value": 61
+    },
+    {
+     "name": "End",
+     "value": 61
+    },
+    {
+     "name": "Strength",
+     "value": 12
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    },
+    {
+     "name": "Intelligence",
+     "value": 12
+    },
+    {
+     "name": "Wisdom",
+     "value": 12
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Mempo of Likato +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000429.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "MNK"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Face",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 8
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Effect: Ultravision"
+   ],
+   "note": "A +2 with no SV Void line, unlike every other graded item read so far."
+  },
+  {
+   "item": "Mempo of Likato +3",
+   "tier": 3,
+   "source": "screenshot",
+   "evidence": "EQ000430.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Augmented"
+   ],
+   "classes": [
+    "MNK"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Face",
+   "size": "SMALL",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 9
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: Mempo of Likato (Exaltation)",
+    "Worn Effect: Ultravision"
+   ],
+   "note": "A +3 with no SV Void line."
+  },
+  {
+   "item": "Indicolite Helm +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000431.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Head",
+   "size": "SMALL",
+   "weight": 3.7,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 24
+    },
+    {
+     "name": "End",
+     "value": 18
+    },
+    {
+     "name": "Intelligence",
+     "value": 7
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    },
+    {
+     "name": "Charisma",
+     "value": 7
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Indicolite Helm +4",
+   "tier": 4,
+   "source": "screenshot",
+   "evidence": "EQ000432.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Quest"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Head",
+   "size": "SMALL",
+   "weight": 2.7,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 28
+    },
+    {
+     "name": "End",
+     "value": 21
+    },
+    {
+     "name": "Intelligence",
+     "value": 9
+    },
+    {
+     "name": "SV Void",
+     "value": 4
+    },
+    {
+     "name": "Charisma",
+     "value": 9
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Diamond",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000433.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "classes": [
+    "ALL"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [],
+   "effects": [],
+   "value_copper": 190476
+  },
+  {
+   "item": "Eye of Innoruuk +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000436.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Quest",
+    "Placeable",
+    "Augmented"
+   ],
+   "classes": [
+    "WIZ"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 1.3,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 7
+    },
+    {
+     "name": "Mana",
+     "value": 66
+    },
+    {
+     "name": "Intelligence",
+     "value": 7
+    },
+    {
+     "name": "SV Magic",
+     "value": 12
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: Eye of Innoruuk (Exaltation)",
+    "Click Effect: Chill Sight (Can Equip), Cast Time: Instant"
+   ],
+   "value_copper": 238095
+  },
+  {
+   "item": "Eye of Innoruuk +6",
+   "tier": 6,
+   "source": "screenshot",
+   "evidence": "EQ000437.jpg",
+   "flags": [
+    "Lore Equipped",
+    "Attunable",
+    "Quest",
+    "Placeable",
+    "Augmented"
+   ],
+   "classes": [
+    "WIZ"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary Secondary",
+   "size": "SMALL",
+   "weight": 0.7,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 11
+    },
+    {
+     "name": "Mana",
+     "value": 91
+    },
+    {
+     "name": "Intelligence",
+     "value": 11
+    },
+    {
+     "name": "SV Magic",
+     "value": 16
+    },
+    {
+     "name": "SV Void",
+     "value": 6
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: Eye of Innoruuk (Exaltation)",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty",
+    "Click Effect: Chill Sight (Can Equip), Cast Time: Instant"
+   ],
+   "value_copper": 238095
+  },
+  {
+   "item": "Brewer's Mesh Cloak +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000438.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "ROG",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Back",
+   "size": "SMALL",
+   "weight": 0.9,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 15
+    },
+    {
+     "name": "HP",
+     "value": 60
+    },
+    {
+     "name": "Mana",
+     "value": 60
+    },
+    {
+     "name": "End",
+     "value": 60
+    },
+    {
+     "name": "Strength",
+     "value": 14
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    },
+    {
+     "name": "Wisdom",
+     "value": 14
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Brewer's Mesh Cloak +5",
+   "tier": 5,
+   "source": "screenshot",
+   "evidence": "EQ000439.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "ROG",
+    "BER"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Back",
+   "size": "SMALL",
+   "weight": 0.6,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 20
+    },
+    {
+     "name": "HP",
+     "value": 77
+    },
+    {
+     "name": "Mana",
+     "value": 77
+    },
+    {
+     "name": "End",
+     "value": 77
+    },
+    {
+     "name": "Strength",
+     "value": 18
+    },
+    {
+     "name": "SV Void",
+     "value": 5
+    },
+    {
+     "name": "Wisdom",
+     "value": 18
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Leatherfoot Sandals +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000440.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "DRU",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Feet",
+   "size": "SMALL",
+   "weight": 0.5,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 13
+    },
+    {
+     "name": "Mana",
+     "value": 36
+    },
+    {
+     "name": "Strength",
+     "value": 12
+    },
+    {
+     "name": "SV Magic",
+     "value": 24
+    },
+    {
+     "name": "Wisdom",
+     "value": 12
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    },
+    {
+     "name": "Agility",
+     "value": 12
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Leatherfoot Sandals +4",
+   "tier": 4,
+   "source": "screenshot",
+   "evidence": "EQ000441.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade",
+    "Augmented"
+   ],
+   "classes": [
+    "WAR",
+    "CLR",
+    "PAL",
+    "RNG",
+    "DRU",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Feet",
+   "size": "SMALL",
+   "weight": 0.3,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 15
+    },
+    {
+     "name": "Mana",
+     "value": 43
+    },
+    {
+     "name": "Strength",
+     "value": 14
+    },
+    {
+     "name": "SV Magic",
+     "value": 28
+    },
+    {
+     "name": "Wisdom",
+     "value": 14
+    },
+    {
+     "name": "SV Void",
+     "value": 4
+    },
+    {
+     "name": "Agility",
+     "value": 14
+    }
+   ],
+   "effects": [
+    "Ornamentation: empty",
+    "Focus Exaltation: Golden Efreeti Boots (Exaltation)",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty",
+    "Focus Effect: Enhancement Haste II"
+   ],
+   "note": "The slotted exaltation came from a different item (Golden Efreeti Boots), which is direct evidence that exaltations transfer."
+  },
+  {
+   "item": "Pauldrons of Power +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000442.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "CLR",
+    "PAL",
+    "SHD",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Shoulders",
+   "size": "SMALL",
+   "weight": 1.7,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 12
+    },
+    {
+     "name": "HP",
+     "value": 36
+    },
+    {
+     "name": "Mana",
+     "value": 36
+    },
+    {
+     "name": "Strength",
+     "value": 11
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    },
+    {
+     "name": "Intelligence",
+     "value": 11
+    },
+    {
+     "name": "Wisdom",
+     "value": 11
+    },
+    {
+     "name": "Charisma",
+     "value": 11
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Pauldrons of Power +4",
+   "tier": 4,
+   "source": "screenshot",
+   "evidence": "EQ000443.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "CLR",
+    "PAL",
+    "SHD",
+    "NEC",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Shoulders",
+   "size": "SMALL",
+   "weight": 1.3,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 14
+    },
+    {
+     "name": "HP",
+     "value": 42
+    },
+    {
+     "name": "Mana",
+     "value": 42
+    },
+    {
+     "name": "Strength",
+     "value": 13
+    },
+    {
+     "name": "SV Void",
+     "value": 4
+    },
+    {
+     "name": "Intelligence",
+     "value": 13
+    },
+    {
+     "name": "Wisdom",
+     "value": 13
+    },
+    {
+     "name": "Charisma",
+     "value": 13
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty",
+    "Proc Exaltation: empty"
+   ]
+  },
+  {
+   "item": "Ring of Pureblood +2",
+   "tier": 2,
+   "source": "screenshot",
+   "evidence": "EQ000444.jpg",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "CLR",
+    "PAL",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Fingers",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 5
+    },
+    {
+     "name": "HP",
+     "value": 36
+    },
+    {
+     "name": "Mana",
+     "value": 36
+    },
+    {
+     "name": "Strength",
+     "value": 7
+    },
+    {
+     "name": "SV Void",
+     "value": 2
+    },
+    {
+     "name": "Intelligence",
+     "value": 7
+    },
+    {
+     "name": "Wisdom",
+     "value": 7
+    },
+    {
+     "name": "Charisma",
+     "value": 7
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty"
+   ],
+   "note": "Has a Lore tab, not captured."
+  },
+  {
+   "item": "Ring of Pureblood +3",
+   "tier": 3,
+   "source": "screenshot",
+   "evidence": "EQ000445.jpg + EQ000446.jpg (lore)",
+   "flags": [
+    "Lore Equipped",
+    "No Trade"
+   ],
+   "classes": [
+    "CLR",
+    "PAL",
+    "WIZ",
+    "MAG",
+    "ENC"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Fingers",
+   "size": "TINY",
+   "weight": 0.1,
+   "stats": [
+    {
+     "name": "AC",
+     "value": 6
+    },
+    {
+     "name": "HP",
+     "value": 41
+    },
+    {
+     "name": "Mana",
+     "value": 41
+    },
+    {
+     "name": "Strength",
+     "value": 8
+    },
+    {
+     "name": "SV Void",
+     "value": 3
+    },
+    {
+     "name": "Intelligence",
+     "value": 8
+    },
+    {
+     "name": "Wisdom",
+     "value": 8
+    },
+    {
+     "name": "Charisma",
+     "value": 8
+    }
+   ],
+   "effects": [
+    "Focus Exaltation: empty",
+    "Click Exaltation: empty",
+    "Worn Exaltation: empty"
+   ],
+   "lore": "Ring of an ancient bloodline"
+  },
+  {
+   "item": "Jann's Veil",
+   "game": "everquest",
+   "server": "firiona",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000006.jpg",
+   "flags": [
+    "Lore",
+    "No Trade"
+   ],
+   "slot": "Ammo",
+   "size": "SMALL",
+   "weight": 0.3,
+   "effects": [
+    "Effect: Illusion: Greater Jann (Can Equip. Casting Time: 1.5)",
+    "Blessing: Illusion Benefit Greater Jann"
+   ],
+   "note": "Illusion: Greater Jann — Cloaks you in a shimmering illusion that makes you appear to be an elemental Jann.",
+   "unmodified": false
+  },
+  {
+   "item": "Silvril Ore",
+   "game": "everquest",
+   "server": "firiona",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000007.jpg",
+   "flags": [],
+   "size": "SMALL",
+   "weight": 5.0,
+   "note": "This item can be used in tradeskills. Tribute 1, Rec Level 19, Req Level 10.",
+   "unmodified": false
+  },
+  {
+   "item": "Lixt Wing Stalk",
+   "game": "everquest",
+   "server": "firiona",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000008.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "size": "TINY",
+   "weight": 0.1,
+   "note": "This item can be used in tradeskills.",
+   "unmodified": false
+  },
+  {
+   "item": "Honed Wurmslayer",
+   "game": "everquest",
+   "server": "firiona",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000009.jpg",
+   "flags": [
+    "Lore",
+    "Prestige",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 4.5,
+   "skill": "1H Slashing",
+   "base_dmg": 294,
+   "delay": 40,
+   "dmg_bon": 176,
+   "ratio": 7.35,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 42,
+     "heroic": 19
+    },
+    {
+     "name": "Stamina",
+     "value": 42,
+     "heroic": 20
+    },
+    {
+     "name": "Intelligence",
+     "value": 21,
+     "heroic": 19
+    },
+    {
+     "name": "Wisdom",
+     "value": 34,
+     "heroic": 19
+    },
+    {
+     "name": "Agility",
+     "value": 42,
+     "heroic": 19
+    },
+    {
+     "name": "Dexterity",
+     "value": 42,
+     "heroic": 19
+    },
+    {
+     "name": "Charisma",
+     "value": 38,
+     "heroic": 19
+    },
+    {
+     "name": "AC",
+     "value": 209
+    },
+    {
+     "name": "HP",
+     "value": 4310
+    },
+    {
+     "name": "Mana",
+     "value": 4120
+    },
+    {
+     "name": "Endurance",
+     "value": 4120
+    },
+    {
+     "name": "Magic",
+     "value": 54
+    },
+    {
+     "name": "Fire",
+     "value": 54
+    },
+    {
+     "name": "Cold",
+     "value": 54
+    },
+    {
+     "name": "Disease",
+     "value": 54
+    },
+    {
+     "name": "Poison",
+     "value": 54
+    },
+    {
+     "name": "Corrupt",
+     "value": 1
+    },
+    {
+     "name": "Attack",
+     "value": 31
+    },
+    {
+     "name": "HP Regen",
+     "value": 5
+    },
+    {
+     "name": "Mana Regen",
+     "value": 5
+    },
+    {
+     "name": "Heal Amount",
+     "value": 36
+    },
+    {
+     "name": "Spell Dmg",
+     "value": 45
+    },
+    {
+     "name": "Clairvoyance",
+     "value": 59
+    }
+   ],
+   "effects": [
+    "Effect: Wurmslayer's Guard (Worn)"
+   ],
+   "note": "Wurmslayer's Guard — Wielding the Wurmslayer protects you against 100% of incoming melee damage up to 1750 points of damage per hit. Lore Group: Honed Wurmslayer. Evolving: Level 1/1 0%. Bane Dmg: Dragon +56. Tribute 14006, Req Level 105. Ratio shown as 7.35 (8.75). Two empty sockets: slot 1 type 4 (Weapon: General), slot 2 type 20 (Weapon Ornamentation). Placeable in yards, guild yards, houses and guild halls.",
+   "unmodified": false
+  },
+  {
+   "game": "everquest",
+   "server": "drinal",
+   "tier": 0,
+   "source": "screenshot",
+   "item": "Sword Breaker of Unraveling Order",
+   "evidence": "EQ000010.jpg",
+   "flags": [
+    "Lore",
+    "No Trade",
+    "Prestige",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR"
+   ],
+   "races": [
+    "HUM",
+    "BAR",
+    "ELF",
+    "DEF",
+    "HEF",
+    "DWF",
+    "TRL",
+    "OGR",
+    "HFL",
+    "GNM",
+    "IKS",
+    "VAH",
+    "FRG",
+    "DRK"
+   ],
+   "slot": "Primary Secondary",
+   "size": "MEDIUM",
+   "weight": 3.5,
+   "skill": "1H Slashing",
+   "base_dmg": 1163,
+   "delay": 35,
+   "dmg_bon": 1058,
+   "ratio": 33.23,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 76,
+     "heroic": 32
+    },
+    {
+     "name": "Stamina",
+     "value": 48,
+     "heroic": 33
+    },
+    {
+     "name": "Intelligence",
+     "value": 32
+    },
+    {
+     "name": "Wisdom",
+     "value": 29,
+     "heroic": 25
+    },
+    {
+     "name": "Agility",
+     "value": 69,
+     "heroic": 36
+    },
+    {
+     "name": "Dexterity",
+     "value": 61,
+     "heroic": 33
+    },
+    {
+     "name": "Charisma",
+     "value": 46,
+     "heroic": 33
+    },
+    {
+     "name": "AC",
+     "value": 414
+    },
+    {
+     "name": "HP",
+     "value": 17726
+    },
+    {
+     "name": "Endurance",
+     "value": 15846
+    },
+    {
+     "name": "Magic Dmg",
+     "value": 12
+    },
+    {
+     "name": "Magic",
+     "value": 82
+    },
+    {
+     "name": "Fire",
+     "value": 72
+    },
+    {
+     "name": "Cold",
+     "value": 84
+    },
+    {
+     "name": "Disease",
+     "value": 93
+    },
+    {
+     "name": "Poison",
+     "value": 81
+    },
+    {
+     "name": "Corrupt",
+     "value": 1
+    },
+    {
+     "name": "Attack",
+     "value": 68
+    },
+    {
+     "name": "HP Regen",
+     "value": 12
+    },
+    {
+     "name": "Heal Amount",
+     "value": 52
+    },
+    {
+     "name": "Spell Dmg",
+     "value": 59
+    }
+   ],
+   "effects": [
+    "Effect: Spike of Anger (Combat)"
+   ],
+   "note": "Spike of Anger (as level 59) — Strikes your target dealing, up to 3600 damage and angering them. Tribute 35765, Req Level 130. Ratio shown as 33.23 (33.57). Two empty sockets: slot 1 type 4 (Weapon: General), slot 2 type 20 (Weapon Ornamentation). Placeable in yards, guild yards, houses and guild halls. The client's checkbox on this window read \"Modified\" rather than \"Unmodified\"; it was unticked either way.",
+   "unmodified": false
+  },
+  {
+   "game": "everquest",
+   "server": "drinal",
+   "tier": 0,
+   "source": "screenshot",
+   "item": "Reactive Honed Gem of Uprising",
+   "evidence": "EQ000011.jpg",
+   "flags": [
+    "Lore",
+    "No Trade",
+    "Augmentation",
+    "Prestige"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "base_dmg": 24,
+   "stats": [
+    {
+     "name": "Backstab Dmg",
+     "value": 19
+    }
+   ],
+   "effects": [
+    "Effect: Spike of Ice (Combat)"
+   ],
+   "note": "Spike of Ice (as level 26) — Strikes your target dealing, up to, 2700 damage. Fits slot types 4 (Weapon: General) and 8 (General: Raid). Restrictions - 1h Weapons Only. Converts to Harmonious Honed Gem of Uprising. Tribute 902, Req Level 125. Removing it safely needs a Class XVI Augmentation Distiller or higher, or a Perfected Augmentation Distiller.",
+   "unmodified": false
+  },
+  {
+   "game": "everquest",
+   "server": "drinal",
+   "tier": 0,
+   "source": "screenshot",
+   "item": "Shattered Falcata Ornament",
+   "evidence": "EQ000012.jpg",
+   "flags": [
+    "No Trade",
+    "Augmentation",
+    "Heirloom"
+   ],
+   "slot": "Primary Secondary",
+   "size": "TINY",
+   "weight": 0.1,
+   "note": "Fits slot type 20 (Weapon Ornamentation). Restrictions - 1h or Hand to Hand Only. Placing this augment into one-handed or hand-to-hand weapons will change the look of the weapon into that of the augment. Claim Reward: Shattered Longsword Ornament.",
+   "unmodified": false
+  },
+  {
+   "game": "everquest",
+   "server": "drinal",
+   "tier": 0,
+   "source": "screenshot",
+   "unmodified": false,
+   "item": "Dull Drake Scale",
+   "evidence": "EQ000013.jpg",
+   "flags": [
+    "CASH LOOT"
+   ],
+   "size": "TINY",
+   "note": "The tooltip carries nothing but the name, the CASH LOOT line and a size."
+  },
+  {
+   "game": "everquest",
+   "server": "drinal",
+   "tier": 0,
+   "source": "screenshot",
+   "unmodified": false,
+   "item": "Spiderling Silk",
+   "evidence": "EQ000015.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "size": "SMALL",
+   "weight": 0.1,
+   "note": "This item can be used in tradeskills."
+  },
+  {
+   "game": "everquest",
+   "server": "drinal",
+   "tier": 0,
+   "source": "screenshot",
+   "unmodified": false,
+   "item": "Snake Egg",
+   "evidence": "EQ000014.jpg",
+   "flags": [
+    "Quest"
+   ],
+   "size": "TINY",
+   "weight": 0.2,
+   "note": "This item can be used in tradeskills. This is a snack. The client's checkbox on this window read \"Modified\" rather than \"Unmodified\"; it was unticked either way."
+  },
+  {
+   "item": "Honed Wurmslayer",
+   "game": "everquest",
+   "server": "mischief",
+   "tier": 0,
+   "source": "screenshot",
+   "evidence": "EQ000016.jpg",
+   "unmodified": false,
+   "flags": [
+    "Lore",
+    "Prestige",
+    "Placeable"
+   ],
+   "classes": [
+    "WAR",
+    "PAL",
+    "RNG",
+    "SHD",
+    "BRD",
+    "ROG"
+   ],
+   "races": [
+    "ALL"
+   ],
+   "slot": "Primary",
+   "size": "MEDIUM",
+   "weight": 4.5,
+   "skill": "1H Slashing",
+   "base_dmg": 294,
+   "delay": 40,
+   "ratio": 7.35,
+   "stats": [
+    {
+     "name": "Strength",
+     "value": 42,
+     "heroic": 19
+    },
+    {
+     "name": "Stamina",
+     "value": 42,
+     "heroic": 20
+    },
+    {
+     "name": "Intelligence",
+     "value": 21,
+     "heroic": 19
+    },
+    {
+     "name": "Wisdom",
+     "value": 34,
+     "heroic": 19
+    },
+    {
+     "name": "Agility",
+     "value": 42,
+     "heroic": 19
+    },
+    {
+     "name": "Dexterity",
+     "value": 42,
+     "heroic": 19
+    },
+    {
+     "name": "Charisma",
+     "value": 38,
+     "heroic": 19
+    },
+    {
+     "name": "AC",
+     "value": 209
+    },
+    {
+     "name": "HP",
+     "value": 4310
+    },
+    {
+     "name": "Mana",
+     "value": 4120
+    },
+    {
+     "name": "Endurance",
+     "value": 4120
+    },
+    {
+     "name": "Magic",
+     "value": 54
+    },
+    {
+     "name": "Fire",
+     "value": 54
+    },
+    {
+     "name": "Cold",
+     "value": 54
+    },
+    {
+     "name": "Disease",
+     "value": 54
+    },
+    {
+     "name": "Poison",
+     "value": 54
+    },
+    {
+     "name": "Corrupt",
+     "value": 1
+    },
+    {
+     "name": "Attack",
+     "value": 31
+    },
+    {
+     "name": "HP Regen",
+     "value": 5
+    },
+    {
+     "name": "Mana Regen",
+     "value": 5
+    },
+    {
+     "name": "Heal Amount",
+     "value": 36
+    },
+    {
+     "name": "Spell Dmg",
+     "value": 45
+    },
+    {
+     "name": "Clairvoyance",
+     "value": 59
+    }
+   ],
+   "effects": [
+    "Effect: Wurmslayer's Guard (Worn)"
+   ],
+   "note": "Wurmslayer's Guard — Wielding the Wurmslayer protects you against 100% of incoming melee damage up to 1750 points of damage per hit. Lore Group: Honed Wurmslayer. Evolving: Level 1/1 0%. Bane Dmg: Dragon +56. Tribute 14006, Req Level 105. Ratio shown as 7.35 (8.75). Dmg Bon not shown on this window. Two empty sockets: slot 1 type 4 (Weapon: General), slot 2 type 20 (Weapon Ornamentation)."
+  }
+ ]
+}

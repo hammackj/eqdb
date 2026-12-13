@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/eqdb-core",
+    "crates/eqdb-export",
+    "crates/eqdb-ingest",
+    "crates/eqdb-web",
+]
+
+[workspace.package]
+version = "0.3.0"
+edition = "2021"
+license = "MIT"
+authors = ["Jacob Hammack <jacob.hammack@hammackj.com>"]
+
+[workspace.dependencies]
+# The domain model is not redeclared here: a recipe, a creature profile and a
+# game tag are the same Rust types the parser emits, so the two sides cannot
+# drift into disagreeing about what a fact is. Pinned to the norrlog-engine
+# commit this archive was last built against.
+norrlog-core = { git = "https://github.com/hammackj/norrlog-engine", rev = "d67b8237d0f6420a421ff5a325bda76758f4488e" }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+time = { version = "0.3", features = ["formatting", "macros", "serde"] }
+rusqlite = { version = "0.41.1", features = ["bundled"] }
+sha2 = "0.11"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

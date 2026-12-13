@@ -1,0 +1,1728 @@
+{
+ "note": [
+  "Which expansion each zone belongs to.",
+  "",
+  "Not observed: the zone-to-expansion mapping is somebody's catalogue,",
+  "taken from the eqrng.com project's own migrations, where it was built and",
+  "corrected by hand. It travels as an asset for the same reason the AA",
+  "catalogue does — there is nothing here for two contributors to disagree",
+  "about, and nobody to attribute it to.",
+  "",
+  "The expansion ids in that project are AUTOINCREMENT positions rather than",
+  "anything the game states, so they were resolved to names and then checked:",
+  "Ak'Anon and Befallen land in Classic, Chardok in Kunark, Crescent Reach in",
+  "The Serpent's Spine, Laurion Inn in Laurion's Song, and the newest six in",
+  "Shattering of Ro. All 33 ids agreed with the zones underneath them.",
+  "",
+  "The expansion names themselves are the client's, from dbstr_us.txt type",
+  "20, which lists all 33 in release order. They used to be this",
+  "catalogue's spellings and four of them disagreed with the game:",
+  "Classic against EverQuest, Kunark against Ruins of Kunark, Velious",
+  "against Scars of Velious, and The Legacy of Ykesha against Legacy of",
+  "Ykesha. The AA window prints the client's spelling in its Category",
+  "column, so a screenshot of it could never have matched those four.",
+  "Matched on release order rather than on name, since the names were the",
+  "thing that differed.",
+  "",
+  "Zone names are eqrng's. They do not always match the names a log writes —",
+  "'Commonlands' here is 'East Commonlands' and 'West Commonlands' in a log —",
+  "so the site matches what it can and says how much it could not."
+ ],
+ "source": "eqrng.com migrations 0003 and 0007, via Nox",
+ "expansions": [
+  {
+   "name": "EverQuest",
+   "sort_order": 1
+  },
+  {
+   "name": "Ruins of Kunark",
+   "sort_order": 2
+  },
+  {
+   "name": "Scars of Velious",
+   "sort_order": 3
+  },
+  {
+   "name": "Shadows of Luclin",
+   "sort_order": 4
+  },
+  {
+   "name": "Planes of Power",
+   "sort_order": 5
+  },
+  {
+   "name": "Legacy of Ykesha",
+   "sort_order": 6
+  },
+  {
+   "name": "Lost Dungeons of Norrath",
+   "sort_order": 7
+  },
+  {
+   "name": "Gates of Discord",
+   "sort_order": 8
+  },
+  {
+   "name": "Omens of War",
+   "sort_order": 9
+  },
+  {
+   "name": "Dragons of Norrath",
+   "sort_order": 10
+  },
+  {
+   "name": "Depths of Darkhollow",
+   "sort_order": 11
+  },
+  {
+   "name": "Prophecy of Ro",
+   "sort_order": 12
+  },
+  {
+   "name": "The Serpent's Spine",
+   "sort_order": 13
+  },
+  {
+   "name": "The Buried Sea",
+   "sort_order": 14
+  },
+  {
+   "name": "Secrets of Faydwer",
+   "sort_order": 15
+  },
+  {
+   "name": "Seeds of Destruction",
+   "sort_order": 16
+  },
+  {
+   "name": "Underfoot",
+   "sort_order": 17
+  },
+  {
+   "name": "House of Thule",
+   "sort_order": 18
+  },
+  {
+   "name": "Veil of Alaris",
+   "sort_order": 19
+  },
+  {
+   "name": "Rain of Fear",
+   "sort_order": 20
+  },
+  {
+   "name": "Call of the Forsaken",
+   "sort_order": 21
+  },
+  {
+   "name": "The Darkened Sea",
+   "sort_order": 22
+  },
+  {
+   "name": "The Broken Mirror",
+   "sort_order": 23
+  },
+  {
+   "name": "Empires of Kunark",
+   "sort_order": 24
+  },
+  {
+   "name": "Ring of Scale",
+   "sort_order": 25
+  },
+  {
+   "name": "The Burning Lands",
+   "sort_order": 26
+  },
+  {
+   "name": "Torment of Velious",
+   "sort_order": 27
+  },
+  {
+   "name": "Claws of Veeshan",
+   "sort_order": 28
+  },
+  {
+   "name": "Terror of Luclin",
+   "sort_order": 29
+  },
+  {
+   "name": "Night of Shadows",
+   "sort_order": 30
+  },
+  {
+   "name": "Laurion's Song",
+   "sort_order": 31
+  },
+  {
+   "name": "The Outer Brood",
+   "sort_order": 32
+  },
+  {
+   "name": "Shattering of Ro",
+   "sort_order": 33
+  }
+ ],
+ "zones": [
+  {
+   "zone": "Ak'Anon",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Befallen",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Blackburrow",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Castle Mistmoore",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Clan Runnyeye",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Commonlands",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Crushbone",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Dagnor's Cauldron",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "East Karana",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Erud's Crossing",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Erudin",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Erudin Palace",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Estate of Unrest",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Everfrost Peaks",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Felwithe",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Freeport",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Freeport Sewers",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Gorge of King Xorbb",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Greater Faydark",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Grobb",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Halas",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "High Keep",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Highpass Hold",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Infected Paw",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Innothule Swamp",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Kaladim",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Kedge Keep",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Kithicor Forest",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Lake Rathetear",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Lavastorm Mountains",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Lesser Faydark",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Lower Guk",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Misty Thicket",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Nagafen's Lair",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Najena",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Nektulos Forest",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Neriak",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "North Karana",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "North Ro",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Ocean of Tears",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Oggok",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Paineel",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Permafrost Keep",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Plane of Fear",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Plane of Hate",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Plane of Sky",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Qeynos",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Qeynos Catacombs",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Qeynos Hills",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Rivervale",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Ruins of Old Paineel (The Hole)",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Solusek's Eye",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "South Karana",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "South Ro",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Steamfont Mountains",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Surefall Glade",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Temple of Cazic-Thule",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Temple of Solusek Ro",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "The Feerrott",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "The Rathe Mountains",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Toxxulia Forest",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Upper Guk",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "West Karana",
+   "expansion": "EverQuest"
+  },
+  {
+   "zone": "Burning Woods",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Chardok",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "City of Mist",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Crypt of Dalnir",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Dreadlands",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "East Cabilis",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Field of Bone",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Firiona Vie",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Frontier Mountains",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Howling Stones",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Kaesora",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Karnor's Castle",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Kurn's Tower",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Lake of Ill Omen",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Mines of Nurga",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Old Sebilis",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Skyfire Mountains",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Swamp of No Hope",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Temple of Droga",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "The Emerald Jungle",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "The Overthere",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Trakanon's Teeth",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Veeshan's Peak",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Veksar",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Warsliks Wood",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "West Cabilis",
+   "expansion": "Ruins of Kunark"
+  },
+  {
+   "zone": "Cobalt Scar",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Crystal Caverns",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Dragon Necropolis",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Eastern Wastes",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Great Divide",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Iceclad Ocean",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Icewell Keep",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Kael Drakkal",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Plane of Growth",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Plane of Mischief",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Siren's Grotto",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Skyshrine",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Sleeper's Tomb",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Stonebrunt Mountains",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Temple of Veeshan",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "The Warrens",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Thurgadin",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Tower of Frozen Shadow",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Velketor's Labyrinth",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Wakening Land",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Western Wastes",
+   "expansion": "Scars of Velious"
+  },
+  {
+   "zone": "Acrylia Caverns",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Akheva Ruins",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Dawnshroud Peaks",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Echo Caverns",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Fungus Grove",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Grieg's End",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Grimling Forest",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Hollowshade Moor",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Katta Castellum",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Maiden's Eye",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Marus Seru",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Mons Letalis",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Netherbian Lair",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Paludal Caverns",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Sanctus Seru",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Scarlet Desert",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Shadeweaver's Thicket",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Shadow Haven",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Shar Vahl",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Ssraeshza Temple",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Tenebrous Mountains",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "The Deep",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "The Grey",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "The Nexus",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Twilight Sea",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Umbral Plains",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Vex Thal",
+   "expansion": "Shadows of Luclin"
+  },
+  {
+   "zone": "Doomfire, the Burning Lands (Plane of Fire)",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Drunder, Fortress of Zek (Plane of Tactics)",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Eryslai, the Kingdom of Wind (Plane of Air)",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Halls of Honor",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Lair of Terris Thule",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Disease",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Innovation",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Justice",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Knowledge",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Nightmare",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Storms",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Time A",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Time B",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Torment",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Tranquility",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Plane of Valor",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Ragrax, Stronghold of the Twelve",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Reef of Coirnav (Plane of Water)",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Ruins of Lxanvom (Crypt of Decay)",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Solusek Ro's Tower",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Temple of Marr",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Torden, the Bastion of Thunder",
+   "expansion": "Planes of Power"
+  },
+  {
+   "zone": "Caverns of Exile (Solusek C)",
+   "expansion": "Legacy of Ykesha"
+  },
+  {
+   "zone": "Crypt of Nadox",
+   "expansion": "Legacy of Ykesha"
+  },
+  {
+   "zone": "Dulak's Harbor",
+   "expansion": "Legacy of Ykesha"
+  },
+  {
+   "zone": "Gulf of Gunthak",
+   "expansion": "Legacy of Ykesha"
+  },
+  {
+   "zone": "Hate's Fury, The Scorned Maiden",
+   "expansion": "Legacy of Ykesha"
+  },
+  {
+   "zone": "Torgiran Mines",
+   "expansion": "Legacy of Ykesha"
+  },
+  {
+   "zone": "Abysmal Sea",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Barindu, Hanging Gardens",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Ferubi, Forgotten Temple of Taelosia",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Kod'Taz, Broken Trial Grounds",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Natimbi, The Broken Shores",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Nedaria's Landing",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Qinimi, Court of Nihilia",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Qvic, Prayer Grounds of Calling",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Riwwi, Coliseum of Games",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Tipt, Treacherous Crags",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Yxtta, Pulpit of Exiles",
+   "expansion": "Gates of Discord"
+  },
+  {
+   "zone": "Dranik's Scar",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Harbinger's Spire",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Muramite Proving Grounds",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Nobles' Causeway",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Plane of Hate: Innoruuk's Realm",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Riftseeker's Sanctum",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Ruined City of Dranik",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "The Bloodfields",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Wall of Slaughter",
+   "expansion": "Omens of War"
+  },
+  {
+   "zone": "Guild Hall",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "Guild Lobby",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "Lavaspinner's Lair",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "Stillmoon Temple",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "The Accursed Nest",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "The Ascent",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "The Broodlands",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "Thundercrest Isles",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "Tirranun's Delve",
+   "expansion": "Dragons of Norrath"
+  },
+  {
+   "zone": "Corathus Creep",
+   "expansion": "Depths of Darkhollow"
+  },
+  {
+   "zone": "Dreadspire Keep",
+   "expansion": "Depths of Darkhollow"
+  },
+  {
+   "zone": "Ruins of Illsalin",
+   "expansion": "Depths of Darkhollow"
+  },
+  {
+   "zone": "Shadow Spine",
+   "expansion": "Depths of Darkhollow"
+  },
+  {
+   "zone": "Stoneroot Falls",
+   "expansion": "Depths of Darkhollow"
+  },
+  {
+   "zone": "The Hive",
+   "expansion": "Depths of Darkhollow"
+  },
+  {
+   "zone": "Undershore",
+   "expansion": "Depths of Darkhollow"
+  },
+  {
+   "zone": "Arcstone, Isle of Spirits",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "Freeport Sewers",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "Relic, the Artifact City",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "Ruins of Takish-Hiz",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "Sverag, Stronghold of Rage",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "The Devastation",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "The Elddar Forest",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "Theater of Blood",
+   "expansion": "Prophecy of Ro"
+  },
+  {
+   "zone": "Ashengate, Reliquary of the Scale",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Blackfeather Roost",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Blightfire Moors",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Crescent Reach",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Direwind Cliffs",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Frostcrypt, Throne of the Shade King",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Goru'kar Mesa",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Highpass (revamp)",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Icefall Glacier",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Stone Hive",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Sunderock Springs",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "The Mines of Gloomingdeep",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "The Steppes",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Valdeholm",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Vergalid Mines",
+   "expansion": "The Serpent's Spine"
+  },
+  {
+   "zone": "Barren Coast",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "Jewel of Atiiki",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "Katta Castrum",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "Silyssar, New Chelsith",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "Solteris, the Throne of Ro",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "Thalassius, the Coral Keep",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "The Buried Sea",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "Zhisza, the Shissar Sanctuary",
+   "expansion": "The Buried Sea"
+  },
+  {
+   "zone": "Bloodmoon Keep",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Crypt of Shade",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Crystallos, Lair of the Awakened",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Dragonscale Hills",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Fortress Mechanotus",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Gyrospire Beza",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Gyrospire Zeka",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Hills of Shade",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Loping Plains",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Meldrath's Majestic Mansion",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "S.H.I.P Workshop",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "The Steam Factory",
+   "expansion": "Secrets of Faydwer"
+  },
+  {
+   "zone": "Bloody Kithicor",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Citadel of the Worldslayer",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "City of Dranik",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Field of Scale",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Kaesora Hatchery",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Kaesora Library",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Korafax, Home of the Riders",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Korascian Warrens",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Oceangreen Hills",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Oceangreen Village",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Old Blackburrow",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Old Bloodfields",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Old Commonlands",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Old Kurn's Tower",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Rathe Council Chambers",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Temple of Bertoxxulous",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "The Precipice of War",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Toskirakk",
+   "expansion": "Seeds of Destruction"
+  },
+  {
+   "zone": "Arthicrex",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Brell's Rest",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Brell's Temple",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Convorteum",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Cooling Chamber",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Fungal Forest",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Lichen Creep",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Pellucid Grotto",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "The Foundation",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "The Underquarry",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Volska's Husk",
+   "expansion": "Underfoot"
+  },
+  {
+   "zone": "Al'Kabor's Nightmare",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Erudin Burning",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Fear Itself",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Feerrott, the Dream",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "House of Thule, Lower Floors",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "House of Thule, Upper Floors",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Miragul's Nightmare",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Morell's Castle",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Sanctum Somnium",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Sunrise Hills",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "The Grounds",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "The Library",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "The Well",
+   "expansion": "House of Thule"
+  },
+  {
+   "zone": "Argath, Bastion of Illdaera",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Beasts' Domain",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "City of Bronze",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Pillars of Alra",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Rubak Oseka, Temple of the Sea",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Sarith, City of Tides",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Sepulcher of Order",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "The Resplendent Temple",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Valley of Lunanyn",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Windsong Sanctuary",
+   "expansion": "Veil of Alaris"
+  },
+  {
+   "zone": "Breeding Grounds",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Chapterhouse of the Fallen",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Chelsith Reborn",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Evantil, the Vile Oak",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Grelleth's Palace, the Chateau of Filth",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Heart of Fear",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Kael Drakkel: The King's Madness",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Shard's Landing",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "The Crystal Caverns: Fragment of Fear",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "The Plane of Shadow",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Xorbb's Cursed Caverns",
+   "expansion": "Rain of Fear"
+  },
+  {
+   "zone": "Argin-Hiz",
+   "expansion": "Call of the Forsaken"
+  },
+  {
+   "zone": "Bixie Warfront",
+   "expansion": "Call of the Forsaken"
+  },
+  {
+   "zone": "Dead Hills",
+   "expansion": "Call of the Forsaken"
+  },
+  {
+   "zone": "Ethernere Tainted West Karana",
+   "expansion": "Call of the Forsaken"
+  },
+  {
+   "zone": "Neriak - Fourth Gate",
+   "expansion": "Call of the Forsaken"
+  },
+  {
+   "zone": "Plane of War",
+   "expansion": "Call of the Forsaken"
+  },
+  {
+   "zone": "Tower of Rot",
+   "expansion": "Call of the Forsaken"
+  },
+  {
+   "zone": "Arx Mentis",
+   "expansion": "The Darkened Sea"
+  },
+  {
+   "zone": "Brother Island",
+   "expansion": "The Darkened Sea"
+  },
+  {
+   "zone": "Caverns of Endless Song",
+   "expansion": "The Darkened Sea"
+  },
+  {
+   "zone": "Degmar, the Lost Castle",
+   "expansion": "The Darkened Sea"
+  },
+  {
+   "zone": "Katta Castrum: Deluge",
+   "expansion": "The Darkened Sea"
+  },
+  {
+   "zone": "Tempest Temple",
+   "expansion": "The Darkened Sea"
+  },
+  {
+   "zone": "Thuliasaur Island",
+   "expansion": "The Darkened Sea"
+  },
+  {
+   "zone": "Crypt of Decay",
+   "expansion": "The Broken Mirror"
+  },
+  {
+   "zone": "Demiplane of Decay",
+   "expansion": "The Broken Mirror"
+  },
+  {
+   "zone": "Demiplane of Life",
+   "expansion": "The Broken Mirror"
+  },
+  {
+   "zone": "Plane of Fear: Revisited",
+   "expansion": "The Broken Mirror"
+  },
+  {
+   "zone": "Plane of Hate: Revisited",
+   "expansion": "The Broken Mirror"
+  },
+  {
+   "zone": "Plane of Health",
+   "expansion": "The Broken Mirror"
+  },
+  {
+   "zone": "Chardok",
+   "expansion": "Empires of Kunark"
+  },
+  {
+   "zone": "Droga",
+   "expansion": "Empires of Kunark"
+  },
+  {
+   "zone": "Frontier Mountains",
+   "expansion": "Empires of Kunark"
+  },
+  {
+   "zone": "Kor-Sha Laboratory",
+   "expansion": "Empires of Kunark"
+  },
+  {
+   "zone": "Lceanium",
+   "expansion": "Empires of Kunark"
+  },
+  {
+   "zone": "Scorched Woods",
+   "expansion": "Empires of Kunark"
+  },
+  {
+   "zone": "Gorowyn",
+   "expansion": "Ring of Scale"
+  },
+  {
+   "zone": "Howling Stones [RoS]",
+   "expansion": "Ring of Scale"
+  },
+  {
+   "zone": "Sathir's Tomb",
+   "expansion": "Ring of Scale"
+  },
+  {
+   "zone": "Skyfire Mountains (RoS)",
+   "expansion": "Ring of Scale"
+  },
+  {
+   "zone": "The Overthere (RoS)",
+   "expansion": "Ring of Scale"
+  },
+  {
+   "zone": "Veeshan's Peak",
+   "expansion": "Ring of Scale"
+  },
+  {
+   "zone": "Aalishai: Palace of Embers",
+   "expansion": "The Burning Lands"
+  },
+  {
+   "zone": "Empyr: Realms of Ash",
+   "expansion": "The Burning Lands"
+  },
+  {
+   "zone": "Esianti: Palace of the Winds",
+   "expansion": "The Burning Lands"
+  },
+  {
+   "zone": "Mearatas: The Stone Demesne",
+   "expansion": "The Burning Lands"
+  },
+  {
+   "zone": "Stratos: Zephyr's Flight",
+   "expansion": "The Burning Lands"
+  },
+  {
+   "zone": "Crystal Caverns (ToV)",
+   "expansion": "Torment of Velious"
+  },
+  {
+   "zone": "Kael Drakkel (ToV)",
+   "expansion": "Torment of Velious"
+  },
+  {
+   "zone": "Ry`Gorr Mines (ToV)",
+   "expansion": "Torment of Velious"
+  },
+  {
+   "zone": "The Eastern Wastes (ToV)",
+   "expansion": "Torment of Velious"
+  },
+  {
+   "zone": "The Great Divide (ToV)",
+   "expansion": "Torment of Velious"
+  },
+  {
+   "zone": "The Tower of Frozen Shadow (ToV)",
+   "expansion": "Torment of Velious"
+  },
+  {
+   "zone": "Velketor's Labyrinth (ToV)",
+   "expansion": "Torment of Velious"
+  },
+  {
+   "zone": "Cobalt Scar (CoV)",
+   "expansion": "Claws of Veeshan"
+  },
+  {
+   "zone": "Dragon Necropolis (CoV)",
+   "expansion": "Claws of Veeshan"
+  },
+  {
+   "zone": "Skyshrine (CoV)",
+   "expansion": "Claws of Veeshan"
+  },
+  {
+   "zone": "Sleeper's Tomb (CoV)",
+   "expansion": "Claws of Veeshan"
+  },
+  {
+   "zone": "Temple of Veeshan (CoV)",
+   "expansion": "Claws of Veeshan"
+  },
+  {
+   "zone": "Western Wastes (CoV)",
+   "expansion": "Claws of Veeshan"
+  },
+  {
+   "zone": "Basilica of Adumbration",
+   "expansion": "Terror of Luclin"
+  },
+  {
+   "zone": "Bloodfalls",
+   "expansion": "Terror of Luclin"
+  },
+  {
+   "zone": "Ka Vethan",
+   "expansion": "Terror of Luclin"
+  },
+  {
+   "zone": "Maiden's Eye (TOL)",
+   "expansion": "Terror of Luclin"
+  },
+  {
+   "zone": "Shadow Valley",
+   "expansion": "Terror of Luclin"
+  },
+  {
+   "zone": "Umbral Plains (TOL)",
+   "expansion": "Terror of Luclin"
+  },
+  {
+   "zone": "Vex Thal (TOL)",
+   "expansion": "Terror of Luclin"
+  },
+  {
+   "zone": "Darklight Caverns",
+   "expansion": "Night of Shadows"
+  },
+  {
+   "zone": "Deepshade",
+   "expansion": "Night of Shadows"
+  },
+  {
+   "zone": "Firefall Pass",
+   "expansion": "Night of Shadows"
+  },
+  {
+   "zone": "Paludal Depths",
+   "expansion": "Night of Shadows"
+  },
+  {
+   "zone": "Ruins of Shadow Haven",
+   "expansion": "Night of Shadows"
+  },
+  {
+   "zone": "Shadeweaver's Tangle",
+   "expansion": "Night of Shadows"
+  },
+  {
+   "zone": "Shar Vahl, Divided",
+   "expansion": "Night of Shadows"
+  },
+  {
+   "zone": "Ankexfen Keep",
+   "expansion": "Laurion's Song"
+  },
+  {
+   "zone": "Laurion Inn",
+   "expansion": "Laurion's Song"
+  },
+  {
+   "zone": "Moors of Nokk",
+   "expansion": "Laurion's Song"
+  },
+  {
+   "zone": "Pal'Lomen",
+   "expansion": "Laurion's Song"
+  },
+  {
+   "zone": "The Hero's Forge",
+   "expansion": "Laurion's Song"
+  },
+  {
+   "zone": "Timorous Falls",
+   "expansion": "Laurion's Song"
+  },
+  {
+   "zone": "Unkempt Woods",
+   "expansion": "Laurion's Song"
+  },
+  {
+   "zone": "Aureate Covert",
+   "expansion": "The Outer Brood"
+  },
+  {
+   "zone": "Hodstock Hills",
+   "expansion": "The Outer Brood"
+  },
+  {
+   "zone": "The Chambers of Puissance",
+   "expansion": "The Outer Brood"
+  },
+  {
+   "zone": "The Gilded Spire",
+   "expansion": "The Outer Brood"
+  },
+  {
+   "zone": "The Harbinger's Cradle",
+   "expansion": "The Outer Brood"
+  },
+  {
+   "zone": "The Theater of Eternity",
+   "expansion": "The Outer Brood"
+  },
+  {
+   "zone": "Arcstone, Shattered Isles",
+   "expansion": "Shattering of Ro"
+  },
+  {
+   "zone": "Candlemaker's Workshop",
+   "expansion": "Shattering of Ro"
+  },
+  {
+   "zone": "Labyrinth of Spite",
+   "expansion": "Shattering of Ro"
+  },
+  {
+   "zone": "Ruined Relic",
+   "expansion": "Shattering of Ro"
+  },
+  {
+   "zone": "Scarred Grove",
+   "expansion": "Shattering of Ro"
+  },
+  {
+   "zone": "The Vortex",
+   "expansion": "Shattering of Ro"
+  }
+ ]
+}

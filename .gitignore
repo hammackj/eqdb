@@ -1,0 +1,26 @@
+/target
+*.sqlite
+*.sqlite.backup-*
+*.sqlite-wal
+*.sqlite-shm
+eqdb-bundle.json
+*.bundle.json
+build/
+assets/spells/
+# Item icon sheets, re-containered from a local client installation by
+# tools/extract-item-icons.py. Same rule as the spell sheets: Daybreak's
+# artwork, extracted locally and served, not redistributed through here.
+assets/items/
+assets/maps/
+__pycache__/
+
+# Names a host.
+deploy/deploy.env
+
+# Names local client and log paths, and differs per machine.
+# tools/refresh.sh reads it; eqdb.example.json is the committed template.
+eqdb.json
+
+# Not part of the archive: Daybreak client files and renders made from them.
+snapshots/
+assets/patch-media/

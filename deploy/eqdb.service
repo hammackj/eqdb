@@ -1,0 +1,39 @@
+[Unit]
+Description=eqdb
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=@DIR@
+ExecStart=@DIR@/bin/eqdb-web --db @DIR@/data/eqdb.sqlite --listen 127.0.0.1:@PORT@
+Environment=EQDB_ASSETS=@DIR@/assets
+Environment="EQDB_SECTIONS=@SECTIONS@"
+Restart=on-failure
+RestartSec=5
+
+# The process reads a database and some png files and answers HTTP on
+# localhost. It has no business doing anything else, so it is not allowed to.
+# The other services on this box do not do this; that is not a reason to skip
+# it, and none of it costs anything at runtime.
+#
+# ProtectKernelModules is deliberately absent. This runs as a systemd --user
+# unit, and that one is enforced by dropping a capability the user manager
+# does not hold, so the service dies at 218/CAPABILITIES before it runs a
+# line. Every other directive here was tested against this box rather than
+# assumed: only that one fails, alone or in company.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=@DIR@/data
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,17 @@
+[package]
+name = "eqdb-ingest"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "eqdb-ingest"
+path = "src/main.rs"
+
+[dependencies]
+eqdb-core = { path = "../eqdb-core" }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+time = { workspace = true }
+sha2 = { workspace = true }

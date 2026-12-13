@@ -1,0 +1,8363 @@
+{
+ "game": "everquest",
+ "note": "What each patch changed, as established by comparing two client snapshots. Written down rather than recomputed: a diff is only possible while both snapshots exist, and the answer is a few hundred bytes where a snapshot is megabytes. Each row names the two it came from. Nothing here is ever removed — a patch that happened stays happened.",
+ "patches": [
+  {
+   "label": "2026-08-20-post-patch",
+   "date": "2026-08-20",
+   "previous": "2026-08-20-baseline",
+   "files_changed": 34,
+   "files_added": 24,
+   "files_removed": 0,
+   "spells_added": [],
+   "spells_removed": [],
+   "spells_changed": [
+    {
+     "id": 10449,
+     "name": "Beckon of the Tuffein",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 15"
+      }
+     ]
+    },
+    {
+     "id": 10450,
+     "name": "Beckon of the Tuffein Rk. II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 15"
+      }
+     ]
+    },
+    {
+     "id": 10451,
+     "name": "Beckon of the Tuffein Rk. III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 15"
+      }
+     ]
+    },
+    {
+     "id": 14321,
+     "name": "Hallowed Ground Effect",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base2 0 → 603"
+      }
+     ]
+    },
+    {
+     "id": 14322,
+     "name": "Hallowed Ground Effect II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base2 0 → 603"
+      },
+      {
+       "field": "name",
+       "said": "Hallowed Ground Effect → Hallowed Ground Effect II"
+      }
+     ]
+    },
+    {
+     "id": 14323,
+     "name": "Hallowed Ground Effect III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base2 0 → 603"
+      },
+      {
+       "field": "name",
+       "said": "Hallowed Ground Effect → Hallowed Ground Effect III"
+      }
+     ]
+    },
+    {
+     "id": 25149,
+     "name": "Sanctified Ground Effect",
+     "changes": [
+      {
+       "field": "line",
+       "said": "202 → 100020340"
+      }
+     ]
+    },
+    {
+     "id": 25150,
+     "name": "Sanctified Ground Effect II",
+     "changes": [
+      {
+       "field": "line",
+       "said": "202 → 100020340"
+      }
+     ]
+    },
+    {
+     "id": 25151,
+     "name": "Sanctified Ground Effect III",
+     "changes": [
+      {
+       "field": "line",
+       "said": "202 → 100020340"
+      }
+     ]
+    },
+    {
+     "id": 25357,
+     "name": "Penitence",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 7454 → 3314"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 7454 → 3314"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 6212 → 4142"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 6212 → 4142"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 4142 → 6212"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 4142 → 6212"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 3314 → 7454"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 3314 → 7454"
+      }
+     ]
+    },
+    {
+     "id": 25358,
+     "name": "Penitence Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 8208 → 3648"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 8208 → 3648"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 6840 → 4560"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 6840 → 4560"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 4560 → 6840"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 4560 → 6840"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 3648 → 8208"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 3648 → 8208"
+      }
+     ]
+    },
+    {
+     "id": 25359,
+     "name": "Penitence Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 8707 → 3870"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 8707 → 3870"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 7256 → 4838"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 7256 → 4838"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 4838 → 7256"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 4838 → 7256"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 3870 → 8707"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 3870 → 8707"
+      }
+     ]
+    },
+    {
+     "id": 28175,
+     "name": "Anointed Ground Effect",
+     "changes": [
+      {
+       "field": "line",
+       "said": "202 → 100020340"
+      }
+     ]
+    },
+    {
+     "id": 28176,
+     "name": "Anointed Ground Effect II",
+     "changes": [
+      {
+       "field": "line",
+       "said": "202 → 100020340"
+      }
+     ]
+    },
+    {
+     "id": 28177,
+     "name": "Anointed Ground Effect III",
+     "changes": [
+      {
+       "field": "line",
+       "said": "202 → 100020340"
+      }
+     ]
+    },
+    {
+     "id": 28419,
+     "name": "Contrition",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 10014 → 4450"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 10014 → 4450"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 8345 → 5563"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 8345 → 5563"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 5563 → 8345"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 5563 → 8345"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 4450 → 10014"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 4450 → 10014"
+      }
+     ]
+    },
+    {
+     "id": 28420,
+     "name": "Contrition Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 10514 → 4674"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 10514 → 4674"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 8762 → 5842"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 8762 → 5842"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 5842 → 8762"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 5842 → 8762"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 4674 → 10514"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 4674 → 10514"
+      }
+     ]
+    },
+    {
+     "id": 28421,
+     "name": "Contrition Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 11040 → 4907"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 11040 → 4907"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 9200 → 6134"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 9200 → 6134"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 6134 → 9200"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 6134 → 9200"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 4907 → 11040"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 4907 → 11040"
+      }
+     ]
+    },
+    {
+     "id": 34425,
+     "name": "Sorrow",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 12221 → 5432"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 12221 → 5432"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 10184 → 6790"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 10184 → 6790"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 6790 → 10184"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 6790 → 10184"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 5432 → 12221"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 5432 → 12221"
+      }
+     ]
+    },
+    {
+     "id": 34426,
+     "name": "Sorrow Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 12832 → 5703"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 12832 → 5703"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 10693 → 7129"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 10693 → 7129"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 7129 → 10693"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 7129 → 10693"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 5703 → 12832"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 5703 → 12832"
+      }
+     ]
+    },
+    {
+     "id": 34427,
+     "name": "Sorrow Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 13474 → 5989"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 13474 → 5989"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 11228 → 7486"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 11228 → 7486"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 7486 → 11228"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 7486 → 11228"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 5989 → 13474"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 5989 → 13474"
+      }
+     ]
+    },
+    {
+     "id": 43385,
+     "name": "Grief",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 14148 → 6288"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 14148 → 6288"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 11790 → 7860"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 11790 → 7860"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 7860 → 11790"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 7860 → 11790"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 6288 → 14148"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 6288 → 14148"
+      }
+     ]
+    },
+    {
+     "id": 43386,
+     "name": "Grief Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 14855 → 6602"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 14855 → 6602"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 12379 → 8253"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 12379 → 8253"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 8253 → 12379"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 8253 → 12379"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 6602 → 14855"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 6602 → 14855"
+      }
+     ]
+    },
+    {
+     "id": 43387,
+     "name": "Grief Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are under 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 15598 → 6933"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 15598 → 6933"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 12998 → 8666"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 12998 → 8666"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 8666 → 12998"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 8666 → 12998"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 6933 → 15598"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 6933 → 15598"
+      }
+     ]
+    },
+    {
+     "id": 50192,
+     "name": "Silisia's Demand",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 21"
+      }
+     ]
+    },
+    {
+     "id": 50193,
+     "name": "Silisia's Demand Rk. II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 21"
+      }
+     ]
+    },
+    {
+     "id": 50194,
+     "name": "Silisia's Demand Rk. III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 21"
+      }
+     ]
+    },
+    {
+     "id": 55443,
+     "name": "Expiation",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 17158 → 7626"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 17158 → 7626"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 14298 → 9533"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 14298 → 9533"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 9533 → 14298"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 9533 → 14298"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 7626 → 17158"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 7626 → 17158"
+      }
+     ]
+    },
+    {
+     "id": 55444,
+     "name": "Expiation Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 18016 → 8007"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 18016 → 8007"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 15013 → 10010"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 15013 → 10010"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 10010 → 15013"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 10010 → 15013"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 8007 → 18016"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 8007 → 18016"
+      }
+     ]
+    },
+    {
+     "id": 55445,
+     "name": "Expiation Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 18917 → 8407"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 18917 → 8407"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 15764 → 10511"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 15764 → 10511"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 10511 → 15764"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 10511 → 15764"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 8407 → 18917"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 8407 → 18917"
+      }
+     ]
+    },
+    {
+     "id": 58061,
+     "name": "Dawnbreeze's Demand",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 22"
+      }
+     ]
+    },
+    {
+     "id": 58062,
+     "name": "Dawnbreeze's Demand Rk. II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 22"
+      }
+     ]
+    },
+    {
+     "id": 58063,
+     "name": "Dawnbreeze's Demand Rk. III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 22"
+      }
+     ]
+    },
+    {
+     "id": 58883,
+     "name": "Propitiation",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 20809 → 9248"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 20809 → 9248"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 17340 → 11562"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 17340 → 11562"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 11562 → 17340"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 11562 → 17340"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 9248 → 20809"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 9248 → 20809"
+      }
+     ]
+    },
+    {
+     "id": 58884,
+     "name": "Propitiation Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 21849 → 9710"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 21849 → 9710"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 18207 → 12140"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 18207 → 12140"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 12140 → 18207"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 12140 → 18207"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 9710 → 21849"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 9710 → 21849"
+      }
+     ]
+    },
+    {
+     "id": 58885,
+     "name": "Propitiation Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 22941 → 10196"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 22941 → 10196"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 19117 → 12747"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 19117 → 12747"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 12747 → 19117"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 12747 → 19117"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 10196 → 22941"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 10196 → 22941"
+      }
+     ]
+    },
+    {
+     "id": 61345,
+     "name": "Desirae's Demand",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 23"
+      }
+     ]
+    },
+    {
+     "id": 61346,
+     "name": "Desirae's Demand Rk. II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 23"
+      }
+     ]
+    },
+    {
+     "id": 61347,
+     "name": "Desirae's Demand Rk. III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 23"
+      }
+     ]
+    },
+    {
+     "id": 62398,
+     "name": "Culpability",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 25235 → 11216"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 25235 → 11216"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 21029 → 14022"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 21029 → 14022"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 14022 → 21029"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 14022 → 21029"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 11216 → 25235"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 11216 → 25235"
+      }
+     ]
+    },
+    {
+     "id": 62399,
+     "name": "Culpability Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 26497 → 11777"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 26497 → 11777"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 22080 → 14723"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 22080 → 14723"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 14723 → 22080"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 14723 → 22080"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 11777 → 26497"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 11777 → 26497"
+      }
+     ]
+    },
+    {
+     "id": 62400,
+     "name": "Culpability Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 27822 → 12366"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 27822 → 12366"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 23184 → 15459"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 23184 → 15459"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 15459 → 23184"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 15459 → 23184"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 12366 → 27822"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 12366 → 27822"
+      }
+     ]
+    },
+    {
+     "id": 65323,
+     "name": "Omiyad's Demand",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 24"
+      }
+     ]
+    },
+    {
+     "id": 65324,
+     "name": "Omiyad's Demand Rk. II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 24"
+      }
+     ]
+    },
+    {
+     "id": 65325,
+     "name": "Omiyad's Demand Rk. III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 24"
+      }
+     ]
+    },
+    {
+     "id": 66386,
+     "name": "Angst",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 30604 → 13603"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 30604 → 13603"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 25502 → 17005"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 25502 → 17005"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 17005 → 25502"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 17005 → 25502"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 13603 → 30604"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 13603 → 30604"
+      }
+     ]
+    },
+    {
+     "id": 66387,
+     "name": "Angst Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 32134 → 14283"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 32134 → 14283"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 26777 → 17855"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 26777 → 17855"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 17855 → 26777"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 17855 → 26777"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 14283 → 32134"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 14283 → 32134"
+      }
+     ]
+    },
+    {
+     "id": 66388,
+     "name": "Angst Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 33741 → 14997"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 33741 → 14997"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 28116 → 18748"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 28116 → 18748"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 18748 → 28116"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 18748 → 28116"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 14997 → 33741"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 14997 → 33741"
+      }
+     ]
+    },
+    {
+     "id": 70355,
+     "name": "Yaran's Demand",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 25"
+      }
+     ]
+    },
+    {
+     "id": 70356,
+     "name": "Yaran's Demand Rk. II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 25"
+      }
+     ]
+    },
+    {
+     "id": 70357,
+     "name": "Yaran's Demand Rk. III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base 1 → 25"
+      }
+     ]
+    },
+    {
+     "id": 71357,
+     "name": "Penitence IX",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 65795 → 29608"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 65795 → 29608"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 55926 → 36187"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 55926 → 36187"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 36187 → 55926"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 36187 → 55926"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 29608 → 65795"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 29608 → 65795"
+      }
+     ]
+    },
+    {
+     "id": 71358,
+     "name": "Penitence IX Rk. II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 69085 → 31088"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 69085 → 31088"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 58722 → 37996"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 58722 → 37996"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 37996 → 58722"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 37996 → 58722"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 31088 → 69085"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 31088 → 69085"
+      }
+     ]
+    },
+    {
+     "id": 71359,
+     "name": "Penitence IX Rk. III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @5 hit points if you are under 45% of your maximum health to @1 hit points if you are below 15% of your maximum health. → Heals yourself of severe wounds.  This spell will provide more healing the lower your health is when cast, from @1 hit points if you are at or above 45% of your maximum health to @5 hit points if you are below 15% of your maximum health."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base 72539 → 32642"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 503 → 408"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: max 72539 → 32642"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base 61658 → 39896"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: base2 399 → 402"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2: max 61658 → 39896"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base 39896 → 61658"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: base2 402 → 399"
+      },
+      {
+       "field": "effects",
+       "said": "slot 4: max 39896 → 61658"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base 32642 → 72539"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: base2 408 → 503"
+      },
+      {
+       "field": "effects",
+       "said": "slot 5: max 32642 → 72539"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "2026-12-01-post-patch",
+   "date": "2026-12-01",
+   "previous": "2026-12-01-baseline",
+   "files_changed": 56,
+   "files_added": 14,
+   "files_removed": 0,
+   "spells_added": [
+    {
+     "id": 49346,
+     "name": "Enhanced Minion XXXIX"
+    },
+    {
+     "id": 49347,
+     "name": "Enhanced Minion XL"
+    },
+    {
+     "id": 49448,
+     "name": "Mount Blessing Rena"
+    },
+    {
+     "id": 68290,
+     "name": "Teleport: Plane of Love"
+    },
+    {
+     "id": 68291,
+     "name": "Summon Familiar: Wagerling"
+    },
+    {
+     "id": 68292,
+     "name": "Pet Illusion: Wagerling"
+    },
+    {
+     "id": 68293,
+     "name": "Summon Golden Goose"
+    },
+    {
+     "id": 68294,
+     "name": "Illusion: Lucksworn"
+    },
+    {
+     "id": 68295,
+     "name": "Illusion: Lucksworn"
+    },
+    {
+     "id": 68296,
+     "name": "Summon Gilded Whirlwind"
+    },
+    {
+     "id": 68297,
+     "name": "Summon Familiar: Monstrous Mirror"
+    },
+    {
+     "id": 68298,
+     "name": "Pet Illusion: Monstrous Mirror"
+    },
+    {
+     "id": 73227,
+     "name": "Enchant Refined Fossilized Kismet (x1)"
+    },
+    {
+     "id": 73228,
+     "name": "Enchant Refined Fossilized Kismet (x10)"
+    },
+    {
+     "id": 73232,
+     "name": "Form of Defense XXXVI"
+    },
+    {
+     "id": 73233,
+     "name": "Form of Endurance XXXV"
+    },
+    {
+     "id": 73234,
+     "name": "Myrmidon's Skill XXI"
+    },
+    {
+     "id": 73235,
+     "name": "Prismatic Ward XXXIII"
+    },
+    {
+     "id": 73236,
+     "name": "Illusionary Spikes XXXII"
+    },
+    {
+     "id": 73237,
+     "name": "Might of Stone XXI"
+    },
+    {
+     "id": 73238,
+     "name": "Soothing Breath XXX"
+    },
+    {
+     "id": 73239,
+     "name": "Knowledge of the Past XXXIII"
+    },
+    {
+     "id": 73240,
+     "name": "Expanding Mind XXX"
+    },
+    {
+     "id": 73241,
+     "name": "Geomantra XXXI"
+    },
+    {
+     "id": 73242,
+     "name": "Heal 145-165 L135"
+    },
+    {
+     "id": 73243,
+     "name": "Heal 160-180 L135"
+    },
+    {
+     "id": 73244,
+     "name": "Heal 195-220 L135"
+    },
+    {
+     "id": 73245,
+     "name": "Magic Damage 145-165 L135"
+    },
+    {
+     "id": 73246,
+     "name": "Magic Damage 160-180 L135"
+    },
+    {
+     "id": 73247,
+     "name": "Magic Damage 195-220 L135"
+    },
+    {
+     "id": 73248,
+     "name": "Fire Damage 145-165 L135"
+    },
+    {
+     "id": 73249,
+     "name": "Fire Damage 160-180 L135"
+    },
+    {
+     "id": 73250,
+     "name": "Fire Damage 195-220 L135"
+    },
+    {
+     "id": 73251,
+     "name": "Cold Damage 145-165 L135"
+    },
+    {
+     "id": 73252,
+     "name": "Cold Damage 160-180 L135"
+    },
+    {
+     "id": 73253,
+     "name": "Cold Damage 195-220 L135"
+    },
+    {
+     "id": 73254,
+     "name": "Poison/Chromatic Damage 145-165 L135"
+    },
+    {
+     "id": 73255,
+     "name": "Poison/Chromatic Damage 160-180 L135"
+    },
+    {
+     "id": 73256,
+     "name": "Poison/Chromatic Damage 195-220 L135"
+    },
+    {
+     "id": 73257,
+     "name": "Disease/Corrupt Damage 145-165 L135"
+    },
+    {
+     "id": 73258,
+     "name": "Disease/Corrupt Damage 160-180 L135"
+    },
+    {
+     "id": 73259,
+     "name": "Disease/Corrupt Damage 195-220 L135"
+    },
+    {
+     "id": 73260,
+     "name": "Alleviating Burst XXIV"
+    },
+    {
+     "id": 73261,
+     "name": "Sympathetic Alleviating Burst XXIV"
+    },
+    {
+     "id": 73262,
+     "name": "Sympathetic Invigorating Burst XXIV"
+    },
+    {
+     "id": 73263,
+     "name": "Hand of Holy Wrath XIV"
+    },
+    {
+     "id": 73264,
+     "name": "Arms of Holy Wrath XIV"
+    },
+    {
+     "id": 73265,
+     "name": "Sympathetic Hand of Holy Wrath XIV"
+    },
+    {
+     "id": 73266,
+     "name": "Sympathetic Arms of Holy Wrath XIV"
+    },
+    {
+     "id": 73267,
+     "name": "Strike of the Archer XVI"
+    },
+    {
+     "id": 73268,
+     "name": "Sympathetic Hand of Remedy XIV"
+    },
+    {
+     "id": 73269,
+     "name": "Hand of Holy Wrath XIV Recourse"
+    },
+    {
+     "id": 73270,
+     "name": "Arms of Holy Wrath XIV Recourse"
+    },
+    {
+     "id": 73271,
+     "name": "Alleviating Hand XXI"
+    },
+    {
+     "id": 73272,
+     "name": "Sympathetic Invigorating Hand XXI"
+    },
+    {
+     "id": 73275,
+     "name": "Killing Spree XIX"
+    },
+    {
+     "id": 73276,
+     "name": "Killing Spree XX"
+    },
+    {
+     "id": 73277,
+     "name": "Illusionary Spikes XXXIII"
+    },
+    {
+     "id": 73278,
+     "name": "Potion - Elixir of Regeneration"
+    },
+    {
+     "id": 73279,
+     "name": "Potion - Phial of Rejuvenation"
+    },
+    {
+     "id": 73280,
+     "name": "Potion - Tincture of Remedy"
+    },
+    {
+     "id": 73281,
+     "name": "Potion - Draught of Evocations"
+    },
+    {
+     "id": 73282,
+     "name": "Blast of Evocations"
+    },
+    {
+     "id": 73283,
+     "name": "Potion - Tonic of Mana Enrichment"
+    },
+    {
+     "id": 73284,
+     "name": "Potion - Flask of Bolstering"
+    },
+    {
+     "id": 73285,
+     "name": "Potion - Ampoule of Restoration"
+    },
+    {
+     "id": 73993,
+     "name": "Bestial Bloodrage XIX"
+    },
+    {
+     "id": 73994,
+     "name": "Bestial Bloodrage XX"
+    },
+    {
+     "id": 73995,
+     "name": "Bestial Bloodrage XXI"
+    },
+    {
+     "id": 73996,
+     "name": "Ferocious Kick XX"
+    },
+    {
+     "id": 73997,
+     "name": "Hunter's Fury XXVIII"
+    },
+    {
+     "id": 73998,
+     "name": "Hunter's Fury XXIX"
+    },
+    {
+     "id": 74000,
+     "name": "Shield Topple IX"
+    },
+    {
+     "id": 74001,
+     "name": "Shield Topple IX Rk. II"
+    },
+    {
+     "id": 74002,
+     "name": "Shield Topple IX Rk. III"
+    },
+    {
+     "id": 74003,
+     "name": "Bracing Stance IX"
+    },
+    {
+     "id": 74004,
+     "name": "Diametric Shield"
+    },
+    {
+     "id": 74005,
+     "name": "Diametric Shielding Trigger 1"
+    },
+    {
+     "id": 74006,
+     "name": "Diametric Shielding Trigger 2"
+    },
+    {
+     "id": 74007,
+     "name": "Diametric Shielding Trigger 3"
+    },
+    {
+     "id": 74008,
+     "name": "Diametric Shielding Trigger 4"
+    },
+    {
+     "id": 74009,
+     "name": "Diametric Shielding Trigger 5"
+    },
+    {
+     "id": 74010,
+     "name": "Diametric Shielding Trigger 6"
+    },
+    {
+     "id": 74011,
+     "name": "Diametric Shielding 1"
+    },
+    {
+     "id": 74012,
+     "name": "Diametric Shielding 2"
+    },
+    {
+     "id": 74013,
+     "name": "Diametric Shielding 3"
+    },
+    {
+     "id": 74014,
+     "name": "Diametric Shielding 4"
+    },
+    {
+     "id": 74015,
+     "name": "Diametric Shielding 5"
+    },
+    {
+     "id": 74016,
+     "name": "Diametric Shielding 6"
+    },
+    {
+     "id": 74017,
+     "name": "Enigmatic Expanse"
+    },
+    {
+     "id": 74018,
+     "name": "Enigmatic Expanse Rk. II"
+    },
+    {
+     "id": 74019,
+     "name": "Enigmatic Expanse Rk. III"
+    },
+    {
+     "id": 74020,
+     "name": "Enigmatic Expanse Effect"
+    },
+    {
+     "id": 74021,
+     "name": "Enigmatic Expanse Effect II"
+    },
+    {
+     "id": 74022,
+     "name": "Enigmatic Expanse Effect III"
+    },
+    {
+     "id": 74023,
+     "name": "Expansive Discord VI Azia"
+    },
+    {
+     "id": 74024,
+     "name": "Expansive Discord VI Beza"
+    },
+    {
+     "id": 74025,
+     "name": "Expansive Discord VI Caza"
+    },
+    {
+     "id": 74026,
+     "name": "Enigmatic Precision"
+    },
+    {
+     "id": 74027,
+     "name": "Enigmatic Precision Rk. II"
+    },
+    {
+     "id": 74028,
+     "name": "Enigmatic Precision Rk. III"
+    },
+    {
+     "id": 74029,
+     "name": "Enigmatic Precision Effect"
+    },
+    {
+     "id": 74030,
+     "name": "Enigmatic Precision Effect II"
+    },
+    {
+     "id": 74031,
+     "name": "Enigmatic Precision Effect III"
+    },
+    {
+     "id": 74032,
+     "name": "Precise Discord VI Azia"
+    },
+    {
+     "id": 74033,
+     "name": "Precise Discord VI Beza"
+    },
+    {
+     "id": 74034,
+     "name": "Precise Discord VI Caza"
+    },
+    {
+     "id": 74035,
+     "name": "Enigmatic Vigor VI Azia"
+    },
+    {
+     "id": 74036,
+     "name": "Enigmatic Vigor VI Beza"
+    },
+    {
+     "id": 74037,
+     "name": "Enigmatic Vigor VI Caza"
+    },
+    {
+     "id": 74038,
+     "name": "Erud's Retort X"
+    },
+    {
+     "id": 74039,
+     "name": "Erud's Retort X Rk. II"
+    },
+    {
+     "id": 74040,
+     "name": "Erud's Retort X Rk. III"
+    },
+    {
+     "id": 74041,
+     "name": "Erud's Channeled Mark X Azia"
+    },
+    {
+     "id": 74042,
+     "name": "Erud's Channeled Mark X Beza"
+    },
+    {
+     "id": 74043,
+     "name": "Erud's Channeled Mark X Caza"
+    },
+    {
+     "id": 74044,
+     "name": "Erud's Retort Effect X Azia"
+    },
+    {
+     "id": 74045,
+     "name": "Erud's Retort Effect X Beza"
+    },
+    {
+     "id": 74046,
+     "name": "Erud's Retort Effect X Caza"
+    },
+    {
+     "id": 74047,
+     "name": "Anticipated Interposition VII"
+    },
+    {
+     "id": 74048,
+     "name": "Anticipated Interposition VII Rk. II"
+    },
+    {
+     "id": 74049,
+     "name": "Anticipated Interposition VII Rk. III"
+    },
+    {
+     "id": 74050,
+     "name": "Anticipated Healing VII Azia"
+    },
+    {
+     "id": 74051,
+     "name": "Anticipated Healing VII Beza"
+    },
+    {
+     "id": 74052,
+     "name": "Anticipated Healing VII Caza"
+    },
+    {
+     "id": 74053,
+     "name": "Diametric Blessing"
+    },
+    {
+     "id": 74054,
+     "name": "Diametric Blessing 1"
+    },
+    {
+     "id": 74055,
+     "name": "Diametric Blessing 2"
+    },
+    {
+     "id": 74056,
+     "name": "Diametric Blessing 3"
+    },
+    {
+     "id": 74057,
+     "name": "Diametric Blessing 4"
+    },
+    {
+     "id": 74058,
+     "name": "Diametric Blessing 5"
+    },
+    {
+     "id": 74059,
+     "name": "Diametric Blessing 6"
+    },
+    {
+     "id": 74060,
+     "name": "Diametric Lifespring 1"
+    },
+    {
+     "id": 74061,
+     "name": "Diametric Lifespring 2"
+    },
+    {
+     "id": 74062,
+     "name": "Diametric Lifespring 3"
+    },
+    {
+     "id": 74063,
+     "name": "Diametric Lifespring 4"
+    },
+    {
+     "id": 74064,
+     "name": "Diametric Lifespring 5"
+    },
+    {
+     "id": 74065,
+     "name": "Diametric Lifespring 6"
+    },
+    {
+     "id": 74066,
+     "name": "Divine Response VI"
+    },
+    {
+     "id": 74067,
+     "name": "Divine Response VI Rk. II"
+    },
+    {
+     "id": 74068,
+     "name": "Divine Response VI Rk. III"
+    },
+    {
+     "id": 74069,
+     "name": "Responsive Light VI Azia"
+    },
+    {
+     "id": 74070,
+     "name": "Responsive Light VI Beza"
+    },
+    {
+     "id": 74071,
+     "name": "Responsive Light VI Caza"
+    },
+    {
+     "id": 74084,
+     "name": "Valiant Deflection VII"
+    },
+    {
+     "id": 74085,
+     "name": "Valiant Deflection VII Rk. II"
+    },
+    {
+     "id": 74086,
+     "name": "Valiant Deflection VII Rk. III"
+    },
+    {
+     "id": 74087,
+     "name": "Valiant Healing VII Azia"
+    },
+    {
+     "id": 74088,
+     "name": "Valiant Healing VII Beza"
+    },
+    {
+     "id": 74089,
+     "name": "Valiant Healing VII Caza"
+    },
+    {
+     "id": 74090,
+     "name": "Reverent Penitence VII"
+    },
+    {
+     "id": 74091,
+     "name": "Reverent Penitence VII Rk. II"
+    },
+    {
+     "id": 74092,
+     "name": "Reverent Penitence VII Rk. III"
+    },
+    {
+     "id": 74093,
+     "name": "Penitent Mending VII Azia"
+    },
+    {
+     "id": 74094,
+     "name": "Penitent Mending VII Beza"
+    },
+    {
+     "id": 74095,
+     "name": "Penitent Mending VII Caza"
+    },
+    {
+     "id": 74096,
+     "name": "Penitent Reward VII Azia"
+    },
+    {
+     "id": 74097,
+     "name": "Penitent Reward VII Beza"
+    },
+    {
+     "id": 74098,
+     "name": "Penitent Reward VII Caza"
+    },
+    {
+     "id": 74099,
+     "name": "Diametric Force"
+    },
+    {
+     "id": 74100,
+     "name": "Diametric Force Stun 1"
+    },
+    {
+     "id": 74101,
+     "name": "Diametric Force Stun 2"
+    },
+    {
+     "id": 74102,
+     "name": "Diametric Force Stun 3"
+    },
+    {
+     "id": 74103,
+     "name": "Diametric Force Stun 4"
+    },
+    {
+     "id": 74104,
+     "name": "Diametric Force Stun 5"
+    },
+    {
+     "id": 74105,
+     "name": "Diametric Force Stun 6"
+    },
+    {
+     "id": 74106,
+     "name": "Diametric Force Healing 1"
+    },
+    {
+     "id": 74107,
+     "name": "Diametric Force Healing 2"
+    },
+    {
+     "id": 74108,
+     "name": "Diametric Force Healing 3"
+    },
+    {
+     "id": 74109,
+     "name": "Diametric Force Healing 4"
+    },
+    {
+     "id": 74110,
+     "name": "Diametric Force Healing 5"
+    },
+    {
+     "id": 74111,
+     "name": "Diametric Force Healing 6"
+    },
+    {
+     "id": 74112,
+     "name": "Harmonious Blessing VI"
+    },
+    {
+     "id": 74113,
+     "name": "Harmonious Blessing VI Rk. II"
+    },
+    {
+     "id": 74114,
+     "name": "Harmonious Blessing VI Rk. III"
+    },
+    {
+     "id": 74115,
+     "name": "Harmonious Illumination VI Azia"
+    },
+    {
+     "id": 74116,
+     "name": "Harmonious Illumination VI Beza"
+    },
+    {
+     "id": 74117,
+     "name": "Harmonious Illumination VI Caza"
+    },
+    {
+     "id": 74118,
+     "name": "Harmonious Light VI Azia"
+    },
+    {
+     "id": 74119,
+     "name": "Harmonious Light VI Beza"
+    },
+    {
+     "id": 74120,
+     "name": "Harmonious Light VI Caza"
+    },
+    {
+     "id": 74121,
+     "name": "Storm of Arrows X"
+    },
+    {
+     "id": 74122,
+     "name": "Storm of Arrows X Rk. II"
+    },
+    {
+     "id": 74123,
+     "name": "Storm of Arrows X Rk. III"
+    },
+    {
+     "id": 74124,
+     "name": "Focused Storm of Blades VII"
+    },
+    {
+     "id": 74125,
+     "name": "Focused Storm of Blades VII Rk. II"
+    },
+    {
+     "id": 74126,
+     "name": "Focused Storm of Blades VII Rk. III"
+    },
+    {
+     "id": 74127,
+     "name": "Diametric Fusillade"
+    },
+    {
+     "id": 74128,
+     "name": "Diametric Fusillade Strike 1"
+    },
+    {
+     "id": 74129,
+     "name": "Diametric Fusillade Strike 2"
+    },
+    {
+     "id": 74130,
+     "name": "Diametric Fusillade Strike 3"
+    },
+    {
+     "id": 74131,
+     "name": "Diametric Fusillade Strike 4"
+    },
+    {
+     "id": 74132,
+     "name": "Diametric Fusillade Strike 5"
+    },
+    {
+     "id": 74133,
+     "name": "Diametric Fusillade Strike 6"
+    },
+    {
+     "id": 74134,
+     "name": "Grovestalker's Covariance"
+    },
+    {
+     "id": 74135,
+     "name": "Grovestalker's Covariance Rk. II"
+    },
+    {
+     "id": 74136,
+     "name": "Grovestalker's Covariance Rk. III"
+    },
+    {
+     "id": 74137,
+     "name": "Convergence of Flame VI Azia"
+    },
+    {
+     "id": 74138,
+     "name": "Convergence of Flame VI Beza"
+    },
+    {
+     "id": 74139,
+     "name": "Convergence of Flame VI Caza"
+    },
+    {
+     "id": 74140,
+     "name": "Convergence of Ice VI Azia"
+    },
+    {
+     "id": 74141,
+     "name": "Convergence of Ice VI Beza"
+    },
+    {
+     "id": 74142,
+     "name": "Convergence of Ice VI Caza"
+    },
+    {
+     "id": 74143,
+     "name": "Grovestalker's Demeanor"
+    },
+    {
+     "id": 74144,
+     "name": "Grovestalker's Demeanor Rk. II"
+    },
+    {
+     "id": 74145,
+     "name": "Grovestalker's Demeanor Rk. III"
+    },
+    {
+     "id": 74146,
+     "name": "Grovestalker's Demeanor Effect"
+    },
+    {
+     "id": 74147,
+     "name": "Grovestalker's Demeanor Effect II"
+    },
+    {
+     "id": 74148,
+     "name": "Grovestalker's Demeanor Effect III"
+    },
+    {
+     "id": 74161,
+     "name": "Insolent Influence VII"
+    },
+    {
+     "id": 74162,
+     "name": "Insolent Influence VII Rk. II"
+    },
+    {
+     "id": 74163,
+     "name": "Insolent Influence VII Rk. III"
+    },
+    {
+     "id": 74164,
+     "name": "Insolent Reward VII Azia"
+    },
+    {
+     "id": 74165,
+     "name": "Insolent Reward VII Beza"
+    },
+    {
+     "id": 74166,
+     "name": "Insolent Reward VII Caza"
+    },
+    {
+     "id": 74167,
+     "name": "Insolent Agitation VII Azia"
+    },
+    {
+     "id": 74168,
+     "name": "Insolent Agitation VII Beza"
+    },
+    {
+     "id": 74169,
+     "name": "Insolent Agitation VII Caza"
+    },
+    {
+     "id": 74170,
+     "name": "Insolent Influence Heal VII Azia"
+    },
+    {
+     "id": 74171,
+     "name": "Insolent Influence Heal VII Beza"
+    },
+    {
+     "id": 74172,
+     "name": "Insolent Influence Heal VII Caza"
+    },
+    {
+     "id": 74173,
+     "name": "Diametric Fang"
+    },
+    {
+     "id": 74174,
+     "name": "Diametric Bite 1"
+    },
+    {
+     "id": 74175,
+     "name": "Diametric Bite 2"
+    },
+    {
+     "id": 74176,
+     "name": "Diametric Bite 3"
+    },
+    {
+     "id": 74177,
+     "name": "Diametric Bite 4"
+    },
+    {
+     "id": 74178,
+     "name": "Diametric Bite 5"
+    },
+    {
+     "id": 74179,
+     "name": "Diametric Bite 6"
+    },
+    {
+     "id": 74180,
+     "name": "Harmonious Disruption VI"
+    },
+    {
+     "id": 74181,
+     "name": "Harmonious Disruption VI Rk. II"
+    },
+    {
+     "id": 74182,
+     "name": "Harmonious Disruption VI Rk. III"
+    },
+    {
+     "id": 74183,
+     "name": "Precise Disruption VI Azia"
+    },
+    {
+     "id": 74184,
+     "name": "Precise Disruption VI Beza"
+    },
+    {
+     "id": 74185,
+     "name": "Precise Disruption VI Caza"
+    },
+    {
+     "id": 74186,
+     "name": "Disruptive Recourse VI Azia"
+    },
+    {
+     "id": 74187,
+     "name": "Disruptive Recourse VI Beza"
+    },
+    {
+     "id": 74188,
+     "name": "Disruptive Recourse VI Caza"
+    },
+    {
+     "id": 74189,
+     "name": "Expansive Distraction VI Azia"
+    },
+    {
+     "id": 74190,
+     "name": "Expansive Distraction VI Beza"
+    },
+    {
+     "id": 74191,
+     "name": "Expansive Distraction VI Caza"
+    },
+    {
+     "id": 74192,
+     "name": "Bloodletting Pact"
+    },
+    {
+     "id": 74193,
+     "name": "Bloodletting Pact Rk. II"
+    },
+    {
+     "id": 74194,
+     "name": "Bloodletting Pact Rk. III"
+    },
+    {
+     "id": 74195,
+     "name": "Bloodletting Fulmination VI Azia"
+    },
+    {
+     "id": 74196,
+     "name": "Bloodletting Fulmination VI Beza"
+    },
+    {
+     "id": 74197,
+     "name": "Bloodletting Fulmination VI Caza"
+    },
+    {
+     "id": 74198,
+     "name": "Arboreal Absolution III"
+    },
+    {
+     "id": 74199,
+     "name": "Arboreal Absolution III Rk. II"
+    },
+    {
+     "id": 74200,
+     "name": "Arboreal Absolution III Rk. III"
+    },
+    {
+     "id": 74201,
+     "name": "Arboreal Infusion III Azia"
+    },
+    {
+     "id": 74202,
+     "name": "Arboreal Infusion III Beza"
+    },
+    {
+     "id": 74203,
+     "name": "Arboreal Infusion III Caza"
+    },
+    {
+     "id": 74204,
+     "name": "Arboreal Absolution III Illusion"
+    },
+    {
+     "id": 74205,
+     "name": "Mysterious Ways VII"
+    },
+    {
+     "id": 74206,
+     "name": "Mysterious Ways VII Rk. II"
+    },
+    {
+     "id": 74207,
+     "name": "Mysterious Ways VII Rk. III"
+    },
+    {
+     "id": 74208,
+     "name": "Mending Mystery VII Azia"
+    },
+    {
+     "id": 74209,
+     "name": "Mending Mystery VII Beza"
+    },
+    {
+     "id": 74210,
+     "name": "Mending Mystery VII Caza"
+    },
+    {
+     "id": 74211,
+     "name": "Diametric Winds"
+    },
+    {
+     "id": 74212,
+     "name": "Diametric North Wind 1"
+    },
+    {
+     "id": 74213,
+     "name": "Diametric North Wind 2"
+    },
+    {
+     "id": 74214,
+     "name": "Diametric North Wind 3"
+    },
+    {
+     "id": 74215,
+     "name": "Diametric North Wind 4"
+    },
+    {
+     "id": 74216,
+     "name": "Diametric North Wind 5"
+    },
+    {
+     "id": 74217,
+     "name": "Diametric North Wind 6"
+    },
+    {
+     "id": 74218,
+     "name": "Diametric South Wind 1"
+    },
+    {
+     "id": 74219,
+     "name": "Diametric South Wind 2"
+    },
+    {
+     "id": 74220,
+     "name": "Diametric South Wind 3"
+    },
+    {
+     "id": 74221,
+     "name": "Diametric South Wind 4"
+    },
+    {
+     "id": 74222,
+     "name": "Diametric South Wind 5"
+    },
+    {
+     "id": 74223,
+     "name": "Diametric South Wind 6"
+    },
+    {
+     "id": 74224,
+     "name": "Ring of Plane of Greed"
+    },
+    {
+     "id": 74225,
+     "name": "Circle of Plane of Greed"
+    },
+    {
+     "id": 74226,
+     "name": "Zephyr: Plane of Greed"
+    },
+    {
+     "id": 74227,
+     "name": "Ring of Plane of Luck"
+    },
+    {
+     "id": 74228,
+     "name": "Circle of Plane of Luck"
+    },
+    {
+     "id": 74229,
+     "name": "Zephyr: Plane of Luck"
+    },
+    {
+     "id": 74242,
+     "name": "Diametric Form"
+    },
+    {
+     "id": 74243,
+     "name": "Diametric Form Trigger 1"
+    },
+    {
+     "id": 74244,
+     "name": "Diametric Form Trigger 2"
+    },
+    {
+     "id": 74245,
+     "name": "Diametric Form Trigger 3"
+    },
+    {
+     "id": 74246,
+     "name": "Diametric Form Trigger 4"
+    },
+    {
+     "id": 74247,
+     "name": "Diametric Form Trigger 5"
+    },
+    {
+     "id": 74248,
+     "name": "Diametric Form Trigger 6"
+    },
+    {
+     "id": 74249,
+     "name": "Diametric Form 1"
+    },
+    {
+     "id": 74250,
+     "name": "Diametric Form 2"
+    },
+    {
+     "id": 74251,
+     "name": "Diametric Form 3"
+    },
+    {
+     "id": 74252,
+     "name": "Diametric Form 4"
+    },
+    {
+     "id": 74253,
+     "name": "Diametric Form 5"
+    },
+    {
+     "id": 74254,
+     "name": "Diametric Form 6"
+    },
+    {
+     "id": 74255,
+     "name": "Curse of Eighteen Desires"
+    },
+    {
+     "id": 74256,
+     "name": "Curse of Eighteen Desires Rk. II"
+    },
+    {
+     "id": 74257,
+     "name": "Curse of Eighteen Desires Rk. III"
+    },
+    {
+     "id": 74258,
+     "name": "Curse of Eighteen Desires I"
+    },
+    {
+     "id": 74259,
+     "name": "Curse of Eighteen Desires II"
+    },
+    {
+     "id": 74260,
+     "name": "Curse of Eighteen Desires III"
+    },
+    {
+     "id": 74261,
+     "name": "Doom of Eighteen Desires I"
+    },
+    {
+     "id": 74262,
+     "name": "Doom of Eighteen Desires II"
+    },
+    {
+     "id": 74263,
+     "name": "Doom of Eighteen Desires III"
+    },
+    {
+     "id": 74264,
+     "name": "Lifewalker's Pact"
+    },
+    {
+     "id": 74265,
+     "name": "Lifewalker's Pact Rk. II"
+    },
+    {
+     "id": 74266,
+     "name": "Lifewalker's Pact Rk. III"
+    },
+    {
+     "id": 74267,
+     "name": "Lifewalker's Pact Trigger VI Azia"
+    },
+    {
+     "id": 74268,
+     "name": "Lifewalker's Pact Trigger VI Beza"
+    },
+    {
+     "id": 74269,
+     "name": "Lifewalker's Pact Trigger VI Caza"
+    },
+    {
+     "id": 74270,
+     "name": "Lifewalker's Pact Selection VI Azia"
+    },
+    {
+     "id": 74271,
+     "name": "Lifewalker's Pact Selection VI Beza"
+    },
+    {
+     "id": 74272,
+     "name": "Lifewalker's Pact Selection VI Caza"
+    },
+    {
+     "id": 74273,
+     "name": "Lifewalker's Pact Effect VI Azia"
+    },
+    {
+     "id": 74274,
+     "name": "Lifewalker's Pact Effect VI Beza"
+    },
+    {
+     "id": 74275,
+     "name": "Lifewalker's Pact Effect VI Caza"
+    },
+    {
+     "id": 74276,
+     "name": "Lifewalker's Soulstrike VI Azia"
+    },
+    {
+     "id": 74277,
+     "name": "Lifewalker's Soulstrike VI Beza"
+    },
+    {
+     "id": 74278,
+     "name": "Lifewalker's Soulstrike VI Caza"
+    },
+    {
+     "id": 74279,
+     "name": "Lifewalker's Fulmination VI Azia"
+    },
+    {
+     "id": 74280,
+     "name": "Lifewalker's Fulmination VI Beza"
+    },
+    {
+     "id": 74281,
+     "name": "Lifewalker's Fulmination VI Caza"
+    },
+    {
+     "id": 74282,
+     "name": "Lifewalker's Precision Strike"
+    },
+    {
+     "id": 74283,
+     "name": "Lifewalker's Precision Strike Rk. II"
+    },
+    {
+     "id": 74284,
+     "name": "Lifewalker's Precision Strike Rk. III"
+    },
+    {
+     "id": 74285,
+     "name": "Lifewalker's Precision Effect"
+    },
+    {
+     "id": 74286,
+     "name": "Lifewalker's Precision Effect II"
+    },
+    {
+     "id": 74287,
+     "name": "Lifewalker's Precision Effect III"
+    },
+    {
+     "id": 74288,
+     "name": "Dirge of the Dryads IX"
+    },
+    {
+     "id": 74289,
+     "name": "Dirge of the Dryads IX Rk. II"
+    },
+    {
+     "id": 74290,
+     "name": "Dirge of the Dryads IX Rk. III"
+    },
+    {
+     "id": 74291,
+     "name": "Requiem for the Lost III"
+    },
+    {
+     "id": 74292,
+     "name": "Requiem for the Lost III Rk. II"
+    },
+    {
+     "id": 74293,
+     "name": "Requiem for the Lost III Rk. III"
+    },
+    {
+     "id": 74294,
+     "name": "Requiem for the Lost Effect III Azia"
+    },
+    {
+     "id": 74295,
+     "name": "Requiem for the Lost Effect III Beza"
+    },
+    {
+     "id": 74296,
+     "name": "Requiem for the Lost Effect III Caza"
+    },
+    {
+     "id": 74297,
+     "name": "Cutting Disdain X"
+    },
+    {
+     "id": 74298,
+     "name": "Cutting Disdain X Rk. II"
+    },
+    {
+     "id": 74299,
+     "name": "Cutting Disdain X Rk. III"
+    },
+    {
+     "id": 74300,
+     "name": "Diametric Psalm"
+    },
+    {
+     "id": 74301,
+     "name": "Diametric Psalm of Potential 1"
+    },
+    {
+     "id": 74302,
+     "name": "Diametric Psalm of Potential 2"
+    },
+    {
+     "id": 74303,
+     "name": "Diametric Psalm of Potential 3"
+    },
+    {
+     "id": 74304,
+     "name": "Diametric Psalm of Potential 4"
+    },
+    {
+     "id": 74305,
+     "name": "Diametric Psalm of Potential 5"
+    },
+    {
+     "id": 74306,
+     "name": "Diametric Psalm of Potential 6"
+    },
+    {
+     "id": 74307,
+     "name": "Diametric Psalm of Empowerment 1"
+    },
+    {
+     "id": 74308,
+     "name": "Diametric Psalm of Empowerment 2"
+    },
+    {
+     "id": 74309,
+     "name": "Diametric Psalm of Empowerment 3"
+    },
+    {
+     "id": 74310,
+     "name": "Diametric Psalm of Empowerment 4"
+    },
+    {
+     "id": 74311,
+     "name": "Diametric Psalm of Empowerment 5"
+    },
+    {
+     "id": 74312,
+     "name": "Diametric Psalm of Empowerment 6"
+    },
+    {
+     "id": 74313,
+     "name": "Amalithea's Demand"
+    },
+    {
+     "id": 74314,
+     "name": "Amalithea's Demand Rk. II"
+    },
+    {
+     "id": 74315,
+     "name": "Amalithea's Demand Rk. III"
+    },
+    {
+     "id": 74316,
+     "name": "Pact of Sticks and Stones"
+    },
+    {
+     "id": 74317,
+     "name": "Pact of Sticks and Stones Rk. II"
+    },
+    {
+     "id": 74318,
+     "name": "Pact of Sticks and Stones Rk. III"
+    },
+    {
+     "id": 74319,
+     "name": "Fulmination of Broken Bones VI Azia"
+    },
+    {
+     "id": 74320,
+     "name": "Fulmination of Broken Bones VI Beza"
+    },
+    {
+     "id": 74321,
+     "name": "Fulmination of Broken Bones VI Caza"
+    },
+    {
+     "id": 74322,
+     "name": "Troubadour's Demeanor"
+    },
+    {
+     "id": 74323,
+     "name": "Troubadour's Demeanor Rk. II"
+    },
+    {
+     "id": 74324,
+     "name": "Troubadour's Demeanor Rk. III"
+    },
+    {
+     "id": 74325,
+     "name": "Troubadour's Demeanor Effect"
+    },
+    {
+     "id": 74326,
+     "name": "Troubadour's Demeanor Effect II"
+    },
+    {
+     "id": 74327,
+     "name": "Troubadour's Demeanor Effect III"
+    },
+    {
+     "id": 74328,
+     "name": "Troubadour's Demeanor Trigger"
+    },
+    {
+     "id": 74329,
+     "name": "Troubadour's Demeanor Trigger II"
+    },
+    {
+     "id": 74330,
+     "name": "Troubadour's Demeanor Trigger III"
+    },
+    {
+     "id": 74343,
+     "name": "Poison Spike Trap V"
+    },
+    {
+     "id": 74344,
+     "name": "Poison Spike Trap V Rk. II"
+    },
+    {
+     "id": 74345,
+     "name": "Poison Spike Trap V Rk. III"
+    },
+    {
+     "id": 74346,
+     "name": "Poison Spike Trap Effect V Azia"
+    },
+    {
+     "id": 74347,
+     "name": "Poison Spike Trap Effect V Beza"
+    },
+    {
+     "id": 74348,
+     "name": "Poison Spike Trap Effect V Caza"
+    },
+    {
+     "id": 74349,
+     "name": "Conditioned Reflexes III"
+    },
+    {
+     "id": 74350,
+     "name": "Conditioned Reflexes III Rk. II"
+    },
+    {
+     "id": 74351,
+     "name": "Conditioned Reflexes III Rk. III"
+    },
+    {
+     "id": 74352,
+     "name": "Conditioned Reflexes Trigger III Azia"
+    },
+    {
+     "id": 74353,
+     "name": "Conditioned Reflexes Trigger III Beza"
+    },
+    {
+     "id": 74354,
+     "name": "Conditioned Reflexes Trigger III Caza"
+    },
+    {
+     "id": 74355,
+     "name": "Diametric Weapons"
+    },
+    {
+     "id": 74356,
+     "name": "Diametric Weapon Trigger 1"
+    },
+    {
+     "id": 74357,
+     "name": "Diametric Weapon Trigger 2"
+    },
+    {
+     "id": 74358,
+     "name": "Diametric Weapon Trigger 3"
+    },
+    {
+     "id": 74359,
+     "name": "Diametric Weapon Trigger 4"
+    },
+    {
+     "id": 74360,
+     "name": "Diametric Weapon Trigger 5"
+    },
+    {
+     "id": 74361,
+     "name": "Diametric Weapon Trigger 6"
+    },
+    {
+     "id": 74362,
+     "name": "Diametric Weapon Effect 1"
+    },
+    {
+     "id": 74363,
+     "name": "Diametric Weapon Effect 2"
+    },
+    {
+     "id": 74364,
+     "name": "Diametric Weapon Effect 3"
+    },
+    {
+     "id": 74365,
+     "name": "Diametric Weapon Effect 4"
+    },
+    {
+     "id": 74366,
+     "name": "Diametric Weapon Effect 5"
+    },
+    {
+     "id": 74367,
+     "name": "Diametric Weapon Effect 6"
+    },
+    {
+     "id": 74368,
+     "name": "Poisonous Pact"
+    },
+    {
+     "id": 74369,
+     "name": "Poisonous Pact Rk. II"
+    },
+    {
+     "id": 74370,
+     "name": "Poisonous Pact Rk. III"
+    },
+    {
+     "id": 74371,
+     "name": "Poisonous Pact Effect VI Azia"
+    },
+    {
+     "id": 74372,
+     "name": "Poisonous Pact Effect VI Beza"
+    },
+    {
+     "id": 74373,
+     "name": "Poisonous Pact Effect VI Caza"
+    },
+    {
+     "id": 74374,
+     "name": "Poisonous Fulmination VI Azia"
+    },
+    {
+     "id": 74375,
+     "name": "Poisonous Fulmination VI Beza"
+    },
+    {
+     "id": 74376,
+     "name": "Poisonous Fulmination VI Caza"
+    },
+    {
+     "id": 74377,
+     "name": "Disassociative Puncture VI"
+    },
+    {
+     "id": 74378,
+     "name": "Disassociative Puncture VI Rk. II"
+    },
+    {
+     "id": 74379,
+     "name": "Disassociative Puncture VI Rk. III"
+    },
+    {
+     "id": 74380,
+     "name": "Twisted Chance Discipline II"
+    },
+    {
+     "id": 74381,
+     "name": "Twisted Chance Discipline II Rk. II"
+    },
+    {
+     "id": 74382,
+     "name": "Twisted Chance Discipline II Rk. III"
+    },
+    {
+     "id": 74383,
+     "name": "Spiritual Surge V"
+    },
+    {
+     "id": 74384,
+     "name": "Spiritual Surge V Rk. II"
+    },
+    {
+     "id": 74385,
+     "name": "Spiritual Surge V Rk. III"
+    },
+    {
+     "id": 74386,
+     "name": "Diametric Roar"
+    },
+    {
+     "id": 74387,
+     "name": "Diametric Roar 1"
+    },
+    {
+     "id": 74388,
+     "name": "Diametric Roar 2"
+    },
+    {
+     "id": 74389,
+     "name": "Diametric Roar 3"
+    },
+    {
+     "id": 74390,
+     "name": "Diametric Roar 4"
+    },
+    {
+     "id": 74391,
+     "name": "Diametric Roar 5"
+    },
+    {
+     "id": 74392,
+     "name": "Diametric Roar 6"
+    },
+    {
+     "id": 74393,
+     "name": "Diametric Roar Strike 1"
+    },
+    {
+     "id": 74394,
+     "name": "Diametric Roar Strike 2"
+    },
+    {
+     "id": 74395,
+     "name": "Diametric Roar Strike 3"
+    },
+    {
+     "id": 74396,
+     "name": "Diametric Roar Strike 4"
+    },
+    {
+     "id": 74397,
+     "name": "Diametric Roar Strike 5"
+    },
+    {
+     "id": 74398,
+     "name": "Diametric Roar Strike 6"
+    },
+    {
+     "id": 74399,
+     "name": "Pustim's Pandemic"
+    },
+    {
+     "id": 74400,
+     "name": "Responsive Spirit V"
+    },
+    {
+     "id": 74401,
+     "name": "Responsive Spirit V Rk. II"
+    },
+    {
+     "id": 74402,
+     "name": "Responsive Spirit V Rk. III"
+    },
+    {
+     "id": 74403,
+     "name": "Spiritual Restitution V Azia"
+    },
+    {
+     "id": 74404,
+     "name": "Spiritual Restitution V Beza"
+    },
+    {
+     "id": 74405,
+     "name": "Spiritual Restitution V Caza"
+    },
+    {
+     "id": 74406,
+     "name": "Chaotic Venom VI"
+    },
+    {
+     "id": 74407,
+     "name": "Chaotic Venom VI Rk. II"
+    },
+    {
+     "id": 74408,
+     "name": "Chaotic Venom VI Rk. III"
+    },
+    {
+     "id": 74409,
+     "name": "Tserik's Bite Chance"
+    },
+    {
+     "id": 74410,
+     "name": "Tserik's Spear of Venom Chance"
+    },
+    {
+     "id": 74421,
+     "name": "Remote Sphere of Decay X"
+    },
+    {
+     "id": 74422,
+     "name": "Remote Sphere of Decay X Rk. II"
+    },
+    {
+     "id": 74423,
+     "name": "Remote Sphere of Decay X Rk. III"
+    },
+    {
+     "id": 74424,
+     "name": "Decay Effect X Azia"
+    },
+    {
+     "id": 74425,
+     "name": "Decay Effect X Beza"
+    },
+    {
+     "id": 74426,
+     "name": "Decay Effect X Caza"
+    },
+    {
+     "id": 74427,
+     "name": "Flesh to Poison IV"
+    },
+    {
+     "id": 74428,
+     "name": "Flesh to Poison IV Rk. II"
+    },
+    {
+     "id": 74429,
+     "name": "Flesh to Poison IV Rk. III"
+    },
+    {
+     "id": 74430,
+     "name": "Burning Poison IV Azia"
+    },
+    {
+     "id": 74431,
+     "name": "Burning Poison IV Beza"
+    },
+    {
+     "id": 74432,
+     "name": "Burning Poison IV Caza"
+    },
+    {
+     "id": 74433,
+     "name": "Diametric Paroxysm"
+    },
+    {
+     "id": 74434,
+     "name": "Diametric Paroxysm 1"
+    },
+    {
+     "id": 74435,
+     "name": "Diametric Paroxysm 2"
+    },
+    {
+     "id": 74436,
+     "name": "Diametric Paroxysm 3"
+    },
+    {
+     "id": 74437,
+     "name": "Diametric Paroxysm 4"
+    },
+    {
+     "id": 74438,
+     "name": "Diametric Paroxysm 5"
+    },
+    {
+     "id": 74439,
+     "name": "Diametric Paroxysm 6"
+    },
+    {
+     "id": 74440,
+     "name": "Pustim's Grip of Decay"
+    },
+    {
+     "id": 74441,
+     "name": "Malevolent Pact"
+    },
+    {
+     "id": 74442,
+     "name": "Malevolent Pact Rk. II"
+    },
+    {
+     "id": 74443,
+     "name": "Malevolent Pact Rk. III"
+    },
+    {
+     "id": 74444,
+     "name": "Malevolent Fulmination VI Azia"
+    },
+    {
+     "id": 74445,
+     "name": "Malevolent Fulmination VI Beza"
+    },
+    {
+     "id": 74446,
+     "name": "Malevolent Fulmination VI Caza"
+    },
+    {
+     "id": 74447,
+     "name": "Mana Vortex IX"
+    },
+    {
+     "id": 74448,
+     "name": "Mana Vortex IX Rk. II"
+    },
+    {
+     "id": 74449,
+     "name": "Mana Vortex IX Rk. III"
+    },
+    {
+     "id": 74450,
+     "name": "Mana Vortex Effect IX"
+    },
+    {
+     "id": 74451,
+     "name": "Bucolic Gambit VII"
+    },
+    {
+     "id": 74452,
+     "name": "Bucolic Gambit VII Rk. II"
+    },
+    {
+     "id": 74453,
+     "name": "Bucolic Gambit VII Rk. III"
+    },
+    {
+     "id": 74454,
+     "name": "Bucolic Refreshment VII Azia"
+    },
+    {
+     "id": 74455,
+     "name": "Bucolic Refreshment VII Beza"
+    },
+    {
+     "id": 74456,
+     "name": "Bucolic Refreshment VII Caza"
+    },
+    {
+     "id": 74457,
+     "name": "Bucolic Reflection VII Azia"
+    },
+    {
+     "id": 74458,
+     "name": "Bucolic Reflection VII Beza"
+    },
+    {
+     "id": 74459,
+     "name": "Bucolic Reflection VII Caza"
+    },
+    {
+     "id": 74460,
+     "name": "Diametric Fire"
+    },
+    {
+     "id": 74461,
+     "name": "Diametric Fire 1"
+    },
+    {
+     "id": 74462,
+     "name": "Diametric Fire 2"
+    },
+    {
+     "id": 74463,
+     "name": "Diametric Fire 3"
+    },
+    {
+     "id": 74464,
+     "name": "Diametric Fire 4"
+    },
+    {
+     "id": 74465,
+     "name": "Diametric Fire 5"
+    },
+    {
+     "id": 74466,
+     "name": "Diametric Fire 6"
+    },
+    {
+     "id": 74467,
+     "name": "Frostbound Pact"
+    },
+    {
+     "id": 74468,
+     "name": "Frostbound Pact Rk. II"
+    },
+    {
+     "id": 74469,
+     "name": "Frostbound Pact Rk. III"
+    },
+    {
+     "id": 74470,
+     "name": "Frostbound Fulmination VI Azia"
+    },
+    {
+     "id": 74471,
+     "name": "Frostbound Fulmination VI Beza"
+    },
+    {
+     "id": 74472,
+     "name": "Frostbound Fulmination VI Caza"
+    },
+    {
+     "id": 74473,
+     "name": "Plane of Greed Gate"
+    },
+    {
+     "id": 74474,
+     "name": "Plane of Greed Portal"
+    },
+    {
+     "id": 74475,
+     "name": "Translocate: Plane of Greed"
+    },
+    {
+     "id": 74476,
+     "name": "Plane of Luck Gate"
+    },
+    {
+     "id": 74477,
+     "name": "Plane of Luck Portal"
+    },
+    {
+     "id": 74478,
+     "name": "Translocate: Plane of Luck"
+    },
+    {
+     "id": 74491,
+     "name": "Flame Arc XI"
+    },
+    {
+     "id": 74492,
+     "name": "Flame Arc XI Rk. II"
+    },
+    {
+     "id": 74493,
+     "name": "Flame Arc XI Rk. III"
+    },
+    {
+     "id": 74494,
+     "name": "Auspice of Shadows VII"
+    },
+    {
+     "id": 74495,
+     "name": "Auspice of Shadows VII Rk. II"
+    },
+    {
+     "id": 74496,
+     "name": "Auspice of Shadows VII Rk. III"
+    },
+    {
+     "id": 74497,
+     "name": "Fossilized Kismet Bolt"
+    },
+    {
+     "id": 74498,
+     "name": "Fossilized Kismet Bolt Rk. II"
+    },
+    {
+     "id": 74499,
+     "name": "Fossilized Kismet Bolt Rk. III"
+    },
+    {
+     "id": 74500,
+     "name": "Summon Cauldron of Xev"
+    },
+    {
+     "id": 74501,
+     "name": "Summon Cauldron of Xev Rk. II"
+    },
+    {
+     "id": 74502,
+     "name": "Summon Cauldron of Xev Rk. III"
+    },
+    {
+     "id": 74503,
+     "name": "Cauldron Summoning V Azia"
+    },
+    {
+     "id": 74504,
+     "name": "Cauldron Summoning V Beza"
+    },
+    {
+     "id": 74505,
+     "name": "Cauldron Summoning V Caza"
+    },
+    {
+     "id": 74506,
+     "name": "Summon Fortuitous Scapolite Gemstone"
+    },
+    {
+     "id": 74507,
+     "name": "Summon Mace of Misfortune"
+    },
+    {
+     "id": 74508,
+     "name": "Summon Opportune Hand Pie"
+    },
+    {
+     "id": 74509,
+     "name": "Summon Opportune Pod of Water"
+    },
+    {
+     "id": 74510,
+     "name": "Summon Lightning Rod"
+    },
+    {
+     "id": 74511,
+     "name": "Summon Nori's Tonic of Clarity"
+    },
+    {
+     "id": 74512,
+     "name": "Summon Dulse's Tonic of Refreshment"
+    },
+    {
+     "id": 74513,
+     "name": "Summon Fortuitous Staurolite Gemstone"
+    },
+    {
+     "id": 74514,
+     "name": "Summon Fortuitous Morganite Gemstone"
+    },
+    {
+     "id": 74515,
+     "name": "Summon Kaleine's Emblem of the Enhanced"
+    },
+    {
+     "id": 74516,
+     "name": "Summon Arame's Tonic of Healing"
+    },
+    {
+     "id": 74517,
+     "name": "Summon Fortuitous Andradite Gemstone"
+    },
+    {
+     "id": 74518,
+     "name": "Strike of Misfortune"
+    },
+    {
+     "id": 74519,
+     "name": "Lightning Strike"
+    },
+    {
+     "id": 74520,
+     "name": "Arame's Tonic of Healing"
+    },
+    {
+     "id": 74521,
+     "name": "Nori's Tonic of Clarity"
+    },
+    {
+     "id": 74522,
+     "name": "Dulse's Tonic of Refreshment"
+    },
+    {
+     "id": 74523,
+     "name": "Diametric Companion"
+    },
+    {
+     "id": 74524,
+     "name": "Diametric Companion 1"
+    },
+    {
+     "id": 74525,
+     "name": "Diametric Companion 2"
+    },
+    {
+     "id": 74526,
+     "name": "Diametric Companion 3"
+    },
+    {
+     "id": 74527,
+     "name": "Diametric Companion 4"
+    },
+    {
+     "id": 74528,
+     "name": "Diametric Companion 5"
+    },
+    {
+     "id": 74529,
+     "name": "Diametric Companion 6"
+    },
+    {
+     "id": 74530,
+     "name": "Diametric Companion Strike 1"
+    },
+    {
+     "id": 74531,
+     "name": "Diametric Companion Strike 2"
+    },
+    {
+     "id": 74532,
+     "name": "Diametric Companion Strike 3"
+    },
+    {
+     "id": 74533,
+     "name": "Diametric Companion Strike 4"
+    },
+    {
+     "id": 74534,
+     "name": "Diametric Companion Strike 5"
+    },
+    {
+     "id": 74535,
+     "name": "Diametric Companion Strike 6"
+    },
+    {
+     "id": 74536,
+     "name": "Firebound Pact"
+    },
+    {
+     "id": 74537,
+     "name": "Firebound Pact Rk. II"
+    },
+    {
+     "id": 74538,
+     "name": "Firebound Pact Rk. III"
+    },
+    {
+     "id": 74539,
+     "name": "Firebound Fulmination VI Azia"
+    },
+    {
+     "id": 74540,
+     "name": "Firebound Fulmination VI Beza"
+    },
+    {
+     "id": 74541,
+     "name": "Firebound Fulmination VI Caza"
+    },
+    {
+     "id": 74542,
+     "name": "Summon Orb of Flame XVIII"
+    },
+    {
+     "id": 74543,
+     "name": "Activate Orb of Flame XVIII"
+    },
+    {
+     "id": 74544,
+     "name": "Diametric Reinforcement"
+    },
+    {
+     "id": 74545,
+     "name": "Diametric Reinforcement 1"
+    },
+    {
+     "id": 74546,
+     "name": "Diametric Reinforcement 2"
+    },
+    {
+     "id": 74547,
+     "name": "Diametric Reinforcement 3"
+    },
+    {
+     "id": 74548,
+     "name": "Diametric Reinforcement 4"
+    },
+    {
+     "id": 74549,
+     "name": "Diametric Reinforcement 5"
+    },
+    {
+     "id": 74550,
+     "name": "Diametric Reinforcement 6"
+    },
+    {
+     "id": 74551,
+     "name": "Diametric Reinforced Strike 1"
+    },
+    {
+     "id": 74552,
+     "name": "Diametric Reinforced Strike 2"
+    },
+    {
+     "id": 74553,
+     "name": "Diametric Reinforced Strike 3"
+    },
+    {
+     "id": 74554,
+     "name": "Diametric Reinforced Strike 4"
+    },
+    {
+     "id": 74555,
+     "name": "Diametric Reinforced Strike 5"
+    },
+    {
+     "id": 74556,
+     "name": "Diametric Reinforced Strike 6"
+    },
+    {
+     "id": 74557,
+     "name": "Gravity Flux VI"
+    },
+    {
+     "id": 74558,
+     "name": "Gravity Flux VI Rk. II"
+    },
+    {
+     "id": 74559,
+     "name": "Gravity Flux VI Rk. III"
+    },
+    {
+     "id": 74560,
+     "name": "Chromatic Pact"
+    },
+    {
+     "id": 74561,
+     "name": "Chromatic Pact Rk. II"
+    },
+    {
+     "id": 74562,
+     "name": "Chromatic Pact Rk. III"
+    },
+    {
+     "id": 74563,
+     "name": "Chromatic Fulmination VI Azia"
+    },
+    {
+     "id": 74564,
+     "name": "Chromatic Fulmination VI Beza"
+    },
+    {
+     "id": 74565,
+     "name": "Chromatic Fulmination VI Caza"
+    },
+    {
+     "id": 74566,
+     "name": "Enticer's Auspice VI"
+    },
+    {
+     "id": 74567,
+     "name": "Enticer's Auspice VI Rk. II"
+    },
+    {
+     "id": 74568,
+     "name": "Enticer's Auspice VI Rk. III"
+    },
+    {
+     "id": 74569,
+     "name": "Enticer's Demand VI"
+    },
+    {
+     "id": 74570,
+     "name": "Enticer's Demand VI Rk. II"
+    },
+    {
+     "id": 74571,
+     "name": "Enticer's Demand VI Rk. III"
+    },
+    {
+     "id": 74572,
+     "name": "Illusion: Oakstead Citizen"
+    },
+    {
+     "id": 74585,
+     "name": "Diametric Fury"
+    },
+    {
+     "id": 74586,
+     "name": "Diametric Fury 1"
+    },
+    {
+     "id": 74587,
+     "name": "Diametric Fury 2"
+    },
+    {
+     "id": 74588,
+     "name": "Diametric Fury 3"
+    },
+    {
+     "id": 74589,
+     "name": "Diametric Fury 4"
+    },
+    {
+     "id": 74590,
+     "name": "Diametric Fury 5"
+    },
+    {
+     "id": 74591,
+     "name": "Diametric Fury 6"
+    },
+    {
+     "id": 74592,
+     "name": "Venomous Pact"
+    },
+    {
+     "id": 74593,
+     "name": "Venomous Pact Rk. II"
+    },
+    {
+     "id": 74594,
+     "name": "Venomous Pact Rk. III"
+    },
+    {
+     "id": 74595,
+     "name": "Venomous Fulmination VI Azia"
+    },
+    {
+     "id": 74596,
+     "name": "Venomous Fulmination VI Beza"
+    },
+    {
+     "id": 74597,
+     "name": "Venomous Fulmination VI Caza"
+    },
+    {
+     "id": 74598,
+     "name": "Al`ele's Vindication VI"
+    },
+    {
+     "id": 74599,
+     "name": "Al`ele's Vindication VI Rk. II"
+    },
+    {
+     "id": 74600,
+     "name": "Al`ele's Vindication VI Rk. III"
+    },
+    {
+     "id": 74601,
+     "name": "Al`ele's Vindication Effect VI Azia"
+    },
+    {
+     "id": 74602,
+     "name": "Al`ele's Vindication Effect VI Beza"
+    },
+    {
+     "id": 74603,
+     "name": "Al`ele's Vindication Effect VI Caza"
+    },
+    {
+     "id": 74604,
+     "name": "Al`ele's Vindictiveness VI Azia"
+    },
+    {
+     "id": 74605,
+     "name": "Al`ele's Vindictiveness VI Beza"
+    },
+    {
+     "id": 74606,
+     "name": "Al`ele's Vindictiveness VI Caza"
+    },
+    {
+     "id": 74607,
+     "name": "Apostetrios' Demeanor"
+    },
+    {
+     "id": 74608,
+     "name": "Apostetrios' Demeanor Rk. II"
+    },
+    {
+     "id": 74609,
+     "name": "Apostetrios' Demeanor Rk. III"
+    },
+    {
+     "id": 74610,
+     "name": "Apostetrios' Demeanor Effect"
+    },
+    {
+     "id": 74611,
+     "name": "Apostetrios' Demeanor Effect II"
+    },
+    {
+     "id": 74612,
+     "name": "Apostetrios' Demeanor Effect III"
+    },
+    {
+     "id": 74613,
+     "name": "Arcblade VII"
+    },
+    {
+     "id": 74614,
+     "name": "Arcblade VII Rk. II"
+    },
+    {
+     "id": 74615,
+     "name": "Arcblade VII Rk. III"
+    },
+    {
+     "id": 74616,
+     "name": "Diametric Rage"
+    },
+    {
+     "id": 74617,
+     "name": "Diametric Rage 1"
+    },
+    {
+     "id": 74618,
+     "name": "Diametric Rage 2"
+    },
+    {
+     "id": 74619,
+     "name": "Diametric Rage 3"
+    },
+    {
+     "id": 74620,
+     "name": "Diametric Rage 4"
+    },
+    {
+     "id": 74621,
+     "name": "Diametric Rage 5"
+    },
+    {
+     "id": 74622,
+     "name": "Diametric Rage 6"
+    },
+    {
+     "id": 74623,
+     "name": "Diametric Bloodsplash 1"
+    },
+    {
+     "id": 74624,
+     "name": "Diametric Bloodsplash 2"
+    },
+    {
+     "id": 74625,
+     "name": "Diametric Bloodsplash 3"
+    },
+    {
+     "id": 74626,
+     "name": "Diametric Bloodsplash 4"
+    },
+    {
+     "id": 74627,
+     "name": "Diametric Bloodsplash 5"
+    },
+    {
+     "id": 74628,
+     "name": "Diametric Bloodsplash 6"
+    },
+    {
+     "id": 74629,
+     "name": "Obliterator's Pact"
+    },
+    {
+     "id": 74630,
+     "name": "Obliterator's Pact Rk. II"
+    },
+    {
+     "id": 74631,
+     "name": "Obliterator's Pact Rk. III"
+    },
+    {
+     "id": 74632,
+     "name": "Obliterator's Pact Trigger VI Azia"
+    },
+    {
+     "id": 74633,
+     "name": "Obliterator's Pact Trigger VI Beza"
+    },
+    {
+     "id": 74634,
+     "name": "Obliterator's Pact Trigger VI Caza"
+    },
+    {
+     "id": 74635,
+     "name": "Obliterator's Pact Selection VI Azia"
+    },
+    {
+     "id": 74636,
+     "name": "Obliterator's Pact Selection VI Beza"
+    },
+    {
+     "id": 74637,
+     "name": "Obliterator's Pact Selection VI Caza"
+    },
+    {
+     "id": 74638,
+     "name": "Obliterator's Pact Effect VI Azia"
+    },
+    {
+     "id": 74639,
+     "name": "Obliterator's Pact Effect VI Beza"
+    },
+    {
+     "id": 74640,
+     "name": "Obliterator's Pact Effect VI Caza"
+    },
+    {
+     "id": 74641,
+     "name": "Obliterator's Bladestrike VI Azia"
+    },
+    {
+     "id": 74642,
+     "name": "Obliterator's Bladestrike VI Beza"
+    },
+    {
+     "id": 74643,
+     "name": "Obliterator's Bladestrike VI Caza"
+    },
+    {
+     "id": 74644,
+     "name": "Obliterator's Fulmination VI Azia"
+    },
+    {
+     "id": 74645,
+     "name": "Obliterator's Fulmination VI Beza"
+    },
+    {
+     "id": 74646,
+     "name": "Obliterator's Fulmination VI Caza"
+    },
+    {
+     "id": 74800,
+     "name": "Mend Companion XLI"
+    },
+    {
+     "id": 74801,
+     "name": "Mend Companion XLII"
+    },
+    {
+     "id": 74802,
+     "name": "Mend Companion XLIII"
+    },
+    {
+     "id": 74803,
+     "name": "Dimensional Shield XIII"
+    },
+    {
+     "id": 74804,
+     "name": "Fortify Companion LXXI"
+    },
+    {
+     "id": 74805,
+     "name": "Fortify Companion LXXII"
+    },
+    {
+     "id": 74806,
+     "name": "Fortify Companion LXXIII"
+    },
+    {
+     "id": 74807,
+     "name": "Companion's Fortification XL"
+    },
+    {
+     "id": 74808,
+     "name": "Companion's Fortification XLI"
+    },
+    {
+     "id": 74809,
+     "name": "Companion's Fortification XLII"
+    },
+    {
+     "id": 74810,
+     "name": "Companion's Blessing XLV"
+    },
+    {
+     "id": 74811,
+     "name": "Companion's Blessing XLVI"
+    },
+    {
+     "id": 74812,
+     "name": "Companion's Blessing XLVII"
+    },
+    {
+     "id": 74813,
+     "name": "Companion's Blessing (Azia) XLV"
+    },
+    {
+     "id": 74814,
+     "name": "Companion's Blessing (Azia) XLVI"
+    },
+    {
+     "id": 74815,
+     "name": "Companion's Blessing (Azia) XLVII"
+    },
+    {
+     "id": 74816,
+     "name": "Companion's Blessing (Beza) XLV"
+    },
+    {
+     "id": 74817,
+     "name": "Companion's Blessing (Beza) XLVI"
+    },
+    {
+     "id": 74818,
+     "name": "Companion's Blessing (Beza) XLVII"
+    },
+    {
+     "id": 74819,
+     "name": "Companion's Blessing (Caza) XLV"
+    },
+    {
+     "id": 74820,
+     "name": "Companion's Blessing (Caza) XLVI"
+    },
+    {
+     "id": 74821,
+     "name": "Companion's Blessing (Caza) XLVII"
+    },
+    {
+     "id": 74822,
+     "name": "Companion's Blessing (Dena) XLV"
+    },
+    {
+     "id": 74823,
+     "name": "Companion's Blessing (Dena) XLVI"
+    },
+    {
+     "id": 74824,
+     "name": "Companion's Blessing (Dena) XLVII"
+    },
+    {
+     "id": 74825,
+     "name": "Frenzied Burnout XXVII"
+    },
+    {
+     "id": 74826,
+     "name": "Frenzied Burnout XXVIII"
+    },
+    {
+     "id": 74827,
+     "name": "Frenzied Burnout XXIX"
+    },
+    {
+     "id": 74828,
+     "name": "Virulent Talon XVI"
+    },
+    {
+     "id": 74829,
+     "name": "Virulent Talon XVII"
+    },
+    {
+     "id": 74830,
+     "name": "Virulent Talon XVIII"
+    },
+    {
+     "id": 74831,
+     "name": "Virulent Talon Strike XVI"
+    },
+    {
+     "id": 74832,
+     "name": "Virulent Talon Strike XVII"
+    },
+    {
+     "id": 74833,
+     "name": "Virulent Talon Strike XVIII"
+    },
+    {
+     "id": 74834,
+     "name": "Frenzy of the Dead XXII"
+    },
+    {
+     "id": 74835,
+     "name": "Frenzy of the Dead XXIII"
+    },
+    {
+     "id": 74836,
+     "name": "Frenzy of the Dead XXIV"
+    },
+    {
+     "id": 74837,
+     "name": "Lingering Nightmares XVI"
+    },
+    {
+     "id": 74838,
+     "name": "Lingering Nightmares XVII"
+    },
+    {
+     "id": 74839,
+     "name": "Lingering Nightmares XVIII"
+    },
+    {
+     "id": 74840,
+     "name": "Nightmare Draw XV"
+    },
+    {
+     "id": 74841,
+     "name": "Nightmare Draw XVI"
+    },
+    {
+     "id": 74842,
+     "name": "Nightmare Draw XVII"
+    },
+    {
+     "id": 74846,
+     "name": "Abundant Healing LXX"
+    },
+    {
+     "id": 74847,
+     "name": "Abundant Healing LXXI"
+    },
+    {
+     "id": 74848,
+     "name": "Abundant Healing LXXII"
+    },
+    {
+     "id": 74849,
+     "name": "Cascade of Life XXX"
+    },
+    {
+     "id": 74850,
+     "name": "Cascade of Life XXXI"
+    },
+    {
+     "id": 74851,
+     "name": "Cascade of Life XXXII"
+    },
+    {
+     "id": 74876,
+     "name": "Uncontained Frenzy XXV"
+    },
+    {
+     "id": 74877,
+     "name": "Uncontained Frenzy XXVI"
+    },
+    {
+     "id": 74878,
+     "name": "Frenzied Volley XLII"
+    },
+    {
+     "id": 74879,
+     "name": "Frenzied Volley XLIII"
+    },
+    {
+     "id": 74880,
+     "name": "Frenzied Volley XLIV"
+    },
+    {
+     "id": 74881,
+     "name": "Distracting Strike XLIX"
+    },
+    {
+     "id": 74882,
+     "name": "Distracting Strike L"
+    },
+    {
+     "id": 74883,
+     "name": "Distracting Strike LI"
+    },
+    {
+     "id": 74884,
+     "name": "Frenzied Axe XXVI"
+    },
+    {
+     "id": 74885,
+     "name": "Frenzied Axe XXVII"
+    },
+    {
+     "id": 74886,
+     "name": "Frenzied Axe XXVIII"
+    },
+    {
+     "id": 74887,
+     "name": "Massive Strike XXXIII"
+    },
+    {
+     "id": 74888,
+     "name": "Massive Strike XXXIV"
+    },
+    {
+     "id": 74889,
+     "name": "Sleight of Hand Jolt XXXII"
+    },
+    {
+     "id": 74890,
+     "name": "Sleight of Hand Jolt XXXIII"
+    },
+    {
+     "id": 74891,
+     "name": "Sleight of Hand Jolt XXXIV"
+    },
+    {
+     "id": 74892,
+     "name": "Steel Vengeance XXVIII"
+    },
+    {
+     "id": 74893,
+     "name": "Steel Vengeance XXIX"
+    },
+    {
+     "id": 74894,
+     "name": "Theft of Essence XVIII"
+    },
+    {
+     "id": 74895,
+     "name": "Enhanced Theft of Essence Effect XVIII"
+    },
+    {
+     "id": 74896,
+     "name": "Theft of Essence Effect XVIII"
+    },
+    {
+     "id": 74897,
+     "name": "Flames of Power Azia XI"
+    },
+    {
+     "id": 74898,
+     "name": "Flames of Power Beza XI"
+    },
+    {
+     "id": 74899,
+     "name": "Flames of Power Caza XI"
+    },
+    {
+     "id": 74900,
+     "name": "Flames of Power Dena XI"
+    },
+    {
+     "id": 74901,
+     "name": "Reluctant Lifeshare XXXI"
+    },
+    {
+     "id": 74902,
+     "name": "Reluctant Lifeshare XXXII"
+    },
+    {
+     "id": 74903,
+     "name": "Mortifier's Unity XIV"
+    },
+    {
+     "id": 74904,
+     "name": "Arcane Fusion XII"
+    },
+    {
+     "id": 74905,
+     "name": "Evoker's Synergy X"
+    },
+    {
+     "id": 74906,
+     "name": "Evoker's Synergy Strike X"
+    },
+    {
+     "id": 74907,
+     "name": "Recourse of Life LII"
+    },
+    {
+     "id": 74908,
+     "name": "Recourse of Life LIII"
+    },
+    {
+     "id": 74909,
+     "name": "Tunare's Grace XVI"
+    },
+    {
+     "id": 74910,
+     "name": "Tunare's Grace XVII"
+    },
+    {
+     "id": 74911,
+     "name": "Promised Interposition XIV"
+    },
+    {
+     "id": 74912,
+     "name": "Promised Interposition Heal XIV"
+    },
+    {
+     "id": 74913,
+     "name": "Selo's Kick XLII"
+    },
+    {
+     "id": 74914,
+     "name": "Selo's Kick XLIII"
+    },
+    {
+     "id": 74915,
+     "name": "Selo's Kick XLIV"
+    },
+    {
+     "id": 74916,
+     "name": "Troubadour's Synergy X"
+    },
+    {
+     "id": 74917,
+     "name": "Troubadour's Synergy Effect X"
+    },
+    {
+     "id": 74918,
+     "name": "Gelid Claw XXVIII"
+    },
+    {
+     "id": 74919,
+     "name": "Gelid Claw XXIX"
+    },
+    {
+     "id": 74920,
+     "name": "Gelid Claw XXX"
+    },
+    {
+     "id": 74921,
+     "name": "Vicarious Blood Frenzy XVI"
+    },
+    {
+     "id": 74922,
+     "name": "Taste of Blood XVI"
+    },
+    {
+     "id": 74923,
+     "name": "Blood Frenzy XVI"
+    },
+    {
+     "id": 74924,
+     "name": "Phantasmic Reflex XXVI"
+    },
+    {
+     "id": 74925,
+     "name": "Phantasmic Reflex XXVII"
+    },
+    {
+     "id": 74926,
+     "name": "Healing Light XLV"
+    },
+    {
+     "id": 74927,
+     "name": "Healing Light XLVI"
+    },
+    {
+     "id": 74928,
+     "name": "Healing Light XLVII"
+    },
+    {
+     "id": 74929,
+     "name": "Blessing of Life XLV"
+    },
+    {
+     "id": 74930,
+     "name": "Blessing of Life XLVI"
+    },
+    {
+     "id": 74931,
+     "name": "Blessing of Life XLVII"
+    },
+    {
+     "id": 74932,
+     "name": "Heroic Leap XII"
+    },
+    {
+     "id": 74933,
+     "name": "Heroic Bound XII"
+    },
+    {
+     "id": 74934,
+     "name": "Inquisitor's Judgment XXXIX"
+    },
+    {
+     "id": 74935,
+     "name": "Inquisitor's Judgment XL"
+    },
+    {
+     "id": 74936,
+     "name": "Inquisitor's Judgment Strike XXXIX"
+    },
+    {
+     "id": 74937,
+     "name": "Inquisitor's Judgment Strike XL"
+    },
+    {
+     "id": 74938,
+     "name": "Cascading Theft of Defense XXXIII"
+    },
+    {
+     "id": 74939,
+     "name": "Cascading Theft of Defense XXXIV"
+    },
+    {
+     "id": 74940,
+     "name": "Touch of the Cursed LII"
+    },
+    {
+     "id": 74941,
+     "name": "Touch of the Cursed LIII"
+    },
+    {
+     "id": 74942,
+     "name": "Touch of the Cursed LIV"
+    },
+    {
+     "id": 74943,
+     "name": "Myrmidon's Synergy X"
+    },
+    {
+     "id": 74979,
+     "name": "Summon Mount: Sable Goose"
+    },
+    {
+     "id": 74980,
+     "name": "Summon Familiar: Little Scary Plant"
+    },
+    {
+     "id": 74981,
+     "name": "Familiar: Little Scary Plant"
+    },
+    {
+     "id": 74982,
+     "name": "Pet Illusion: Little Scary Plant"
+    },
+    {
+     "id": 74990,
+     "name": "Use Ability"
+    },
+    {
+     "id": 74991,
+     "name": "Use Ability"
+    },
+    {
+     "id": 75000,
+     "name": "Discordant Text"
+    },
+    {
+     "id": 75001,
+     "name": "Thousand Slashes"
+    },
+    {
+     "id": 75002,
+     "name": "Bolstering Writ"
+    },
+    {
+     "id": 75003,
+     "name": "Power of the Synarcana"
+    },
+    {
+     "id": 75004,
+     "name": "Lethal Lifetap"
+    },
+    {
+     "id": 75005,
+     "name": "Spreading Evil"
+    },
+    {
+     "id": 75006,
+     "name": "Hulking Bodyguard"
+    },
+    {
+     "id": 75007,
+     "name": "Splart"
+    },
+    {
+     "id": 75008,
+     "name": "Hypnotic Stare"
+    },
+    {
+     "id": 75009,
+     "name": "Self-Immolation"
+    },
+    {
+     "id": 75010,
+     "name": "Self-Immolation Effect"
+    },
+    {
+     "id": 75011,
+     "name": "Sturdy Stance"
+    },
+    {
+     "id": 75012,
+     "name": "Wild Arc"
+    },
+    {
+     "id": 75013,
+     "name": "Minotaur Gore"
+    },
+    {
+     "id": 75014,
+     "name": "Decapitating Chop"
+    },
+    {
+     "id": 75015,
+     "name": "Spite of Meldrath"
+    },
+    {
+     "id": 75016,
+     "name": "Spite of Meldrath Effect"
+    },
+    {
+     "id": 75017,
+     "name": "Tick-Tock Explosion I"
+    },
+    {
+     "id": 75018,
+     "name": "Tick-Tock Explosion II"
+    },
+    {
+     "id": 75019,
+     "name": "Tick-Tock Explosion III"
+    },
+    {
+     "id": 75020,
+     "name": "Ikaav's Venom"
+    },
+    {
+     "id": 75021,
+     "name": "Immobilizing Spikes"
+    },
+    {
+     "id": 75022,
+     "name": "ShieldSP"
+    },
+    {
+     "id": 75023,
+     "name": "Wave of Rage"
+    },
+    {
+     "id": 75024,
+     "name": "Spirit Cleaver"
+    },
+    {
+     "id": 75025,
+     "name": "Discord's Rebuke"
+    },
+    {
+     "id": 75026,
+     "name": "Haste of the Tunat`Muram"
+    },
+    {
+     "id": 75027,
+     "name": "Touch of the Tunat`Muram"
+    },
+    {
+     "id": 75028,
+     "name": "Gaze of the Tunat`Muram"
+    },
+    {
+     "id": 75029,
+     "name": "Bellow of Tunat`Muram"
+    },
+    {
+     "id": 75030,
+     "name": "Claustro Vitoris"
+    },
+    {
+     "id": 75031,
+     "name": "Vita Tardius"
+    },
+    {
+     "id": 75032,
+     "name": "Repenta Vitoris"
+    },
+    {
+     "id": 75033,
+     "name": "Vis Percussio"
+    },
+    {
+     "id": 75034,
+     "name": "Vita Anuimis"
+    },
+    {
+     "id": 75035,
+     "name": "Claustro Vitoris"
+    },
+    {
+     "id": 75036,
+     "name": "Claustro Facultis"
+    },
+    {
+     "id": 75037,
+     "name": "Ignas Maxio"
+    },
+    {
+     "id": 75038,
+     "name": "Humas Maxio"
+    },
+    {
+     "id": 75039,
+     "name": "Vita Tardius"
+    },
+    {
+     "id": 75040,
+     "name": "Gravitas Maxio"
+    },
+    {
+     "id": 75041,
+     "name": "Curse of the First Creation"
+    },
+    {
+     "id": 75042,
+     "name": "Repulsion of The First Creation"
+    },
+    {
+     "id": 75043,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75044,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75045,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75046,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75047,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75048,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75049,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75050,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75051,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75052,
+     "name": "Lava Elemental Protection"
+    },
+    {
+     "id": 75053,
+     "name": "Retribution of The First Creation"
+    },
+    {
+     "id": 75054,
+     "name": "Meldrath's Malaise"
+    },
+    {
+     "id": 75055,
+     "name": "Terror of Shadow"
+    },
+    {
+     "id": 75056,
+     "name": "Soul Consumption"
+    },
+    {
+     "id": 75057,
+     "name": "Spear of Discord"
+    },
+    {
+     "id": 75058,
+     "name": "Resonating Beam"
+    },
+    {
+     "id": 75059,
+     "name": "Resonating Pulse"
+    },
+    {
+     "id": 75060,
+     "name": "Cyclone Detonation"
+    },
+    {
+     "id": 75061,
+     "name": "Stinking Miasma"
+    },
+    {
+     "id": 75062,
+     "name": "Summon Bodyguard"
+    },
+    {
+     "id": 75063,
+     "name": "Roll the Dice: Befuddle"
+    },
+    {
+     "id": 75064,
+     "name": "Roll the Dice: Fear"
+    },
+    {
+     "id": 75065,
+     "name": "Roll the Dice: Resource Burn"
+    },
+    {
+     "id": 75066,
+     "name": "Roll the Dice: Wallop"
+    },
+    {
+     "id": 75067,
+     "name": "Heads Up: Fumble"
+    },
+    {
+     "id": 75068,
+     "name": "Heads Up: Impact"
+    },
+    {
+     "id": 75069,
+     "name": "Wagered Burst"
+    },
+    {
+     "id": 75070,
+     "name": "Wager Insurance"
+    },
+    {
+     "id": 75071,
+     "name": "Broker's Service: Asset Protection"
+    },
+    {
+     "id": 75072,
+     "name": "Broker's Service: Gains"
+    },
+    {
+     "id": 75073,
+     "name": "Stick Around"
+    },
+    {
+     "id": 75074,
+     "name": "Jackpot"
+    },
+    {
+     "id": 75075,
+     "name": "Wrong Place Wrong Time"
+    },
+    {
+     "id": 75076,
+     "name": "Wrong Place Really Wrong Time"
+    },
+    {
+     "id": 75077,
+     "name": "Forced Transfer"
+    },
+    {
+     "id": 75078,
+     "name": "Calling Your Debt"
+    },
+    {
+     "id": 75079,
+     "name": "Debt Collateral"
+    },
+    {
+     "id": 75080,
+     "name": "Lucksworn Empower"
+    },
+    {
+     "id": 75081,
+     "name": "Strangling Grasp"
+    },
+    {
+     "id": 75082,
+     "name": "Crushing Laxity"
+    },
+    {
+     "id": 75083,
+     "name": "Lucky Boon"
+    },
+    {
+     "id": 75084,
+     "name": "Unlucky Hindrance"
+    },
+    {
+     "id": 75085,
+     "name": "Choking Reprisal"
+    },
+    {
+     "id": 75086,
+     "name": "Unfavorable Probability I"
+    },
+    {
+     "id": 75087,
+     "name": "Unfavorable Probability II"
+    },
+    {
+     "id": 75088,
+     "name": "Unfavorable Probability III"
+    },
+    {
+     "id": 75089,
+     "name": "Unfavorable Probability IV"
+    },
+    {
+     "id": 75090,
+     "name": "Unfavorable Probability V"
+    },
+    {
+     "id": 75091,
+     "name": "Transfer In Progress"
+    },
+    {
+     "id": 75092,
+     "name": "Maddening Influence"
+    },
+    {
+     "id": 75093,
+     "name": "Corrupting Pulse"
+    },
+    {
+     "id": 75094,
+     "name": "Ensorcel Psyche"
+    },
+    {
+     "id": 75095,
+     "name": "Creeping Madness I"
+    },
+    {
+     "id": 75096,
+     "name": "Creeping Madness II"
+    },
+    {
+     "id": 75097,
+     "name": "Creeping Madness III"
+    },
+    {
+     "id": 75098,
+     "name": "Creeping Madness IV"
+    },
+    {
+     "id": 75099,
+     "name": "Creeping Madness V"
+    },
+    {
+     "id": 75100,
+     "name": "Fractured Psyche"
+    },
+    {
+     "id": 75101,
+     "name": "Silencing Mist"
+    },
+    {
+     "id": 75102,
+     "name": "Grasping Mist"
+    },
+    {
+     "id": 75103,
+     "name": "Psychic Shriek"
+    },
+    {
+     "id": 75104,
+     "name": "Psychic Blast"
+    },
+    {
+     "id": 75105,
+     "name": "Psychic Blast"
+    },
+    {
+     "id": 75106,
+     "name": "Shattered Madness"
+    },
+    {
+     "id": 75107,
+     "name": "Dread Judgment"
+    },
+    {
+     "id": 75108,
+     "name": "Dread Judgment"
+    },
+    {
+     "id": 75109,
+     "name": "Dread Judgment"
+    },
+    {
+     "id": 75110,
+     "name": "Tainted Affliction"
+    },
+    {
+     "id": 75111,
+     "name": "Arcing Slash"
+    },
+    {
+     "id": 75112,
+     "name": "Exsanguinating Slash"
+    },
+    {
+     "id": 75113,
+     "name": "Wither"
+    },
+    {
+     "id": 75114,
+     "name": "Decay"
+    },
+    {
+     "id": 75115,
+     "name": "Not on the List"
+    },
+    {
+     "id": 75116,
+     "name": "Sucking Wound I"
+    },
+    {
+     "id": 75117,
+     "name": "Sucking Wound II"
+    },
+    {
+     "id": 75118,
+     "name": "Sucking Wound III"
+    },
+    {
+     "id": 75119,
+     "name": "Bleed Out"
+    },
+    {
+     "id": 75120,
+     "name": "Piercing Toss"
+    },
+    {
+     "id": 75121,
+     "name": "Piercing Detonation"
+    },
+    {
+     "id": 75122,
+     "name": "Falling Debris"
+    },
+    {
+     "id": 75123,
+     "name": "Hold Fast"
+    },
+    {
+     "id": 75124,
+     "name": "Single Out Impact"
+    },
+    {
+     "id": 75125,
+     "name": "Emboldened"
+    },
+    {
+     "id": 75126,
+     "name": "Blacklisted"
+    },
+    {
+     "id": 75127,
+     "name": "Blacklisted"
+    },
+    {
+     "id": 75128,
+     "name": "Blacklisted"
+    },
+    {
+     "id": 75129,
+     "name": "Back of the Line"
+    },
+    {
+     "id": 75130,
+     "name": "Back of the Line"
+    },
+    {
+     "id": 75131,
+     "name": "Queasy"
+    },
+    {
+     "id": 75132,
+     "name": "Feral Toxin"
+    },
+    {
+     "id": 75133,
+     "name": "Manticore Barb Shot"
+    },
+    {
+     "id": 75134,
+     "name": "Rake"
+    },
+    {
+     "id": 75135,
+     "name": "Rake"
+    },
+    {
+     "id": 75136,
+     "name": "Sickening Glob"
+    },
+    {
+     "id": 75137,
+     "name": "Lockjaw Trap"
+    },
+    {
+     "id": 75138,
+     "name": "Slow Your Roll"
+    },
+    {
+     "id": 75139,
+     "name": "Sick 'Em"
+    },
+    {
+     "id": 75140,
+     "name": "Taking Your Stuff"
+    },
+    {
+     "id": 75141,
+     "name": "Stronger Together"
+    },
+    {
+     "id": 75142,
+     "name": "Damage Mitigation I"
+    },
+    {
+     "id": 75143,
+     "name": "Damage Mitigation II"
+    },
+    {
+     "id": 75144,
+     "name": "Damage Mitigation III"
+    },
+    {
+     "id": 75145,
+     "name": "Damage Mitigation IV"
+    },
+    {
+     "id": 75146,
+     "name": "Damage Mitigation V"
+    },
+    {
+     "id": 75147,
+     "name": "Aura of Greed"
+    },
+    {
+     "id": 75148,
+     "name": "Aura of Poverty"
+    },
+    {
+     "id": 75149,
+     "name": "Swirling Dust Cloud"
+    },
+    {
+     "id": 75150,
+     "name": "Takedown"
+    },
+    {
+     "id": 75151,
+     "name": "Rake"
+    },
+    {
+     "id": 75152,
+     "name": "Rake"
+    },
+    {
+     "id": 75153,
+     "name": "Piercing Shot"
+    },
+    {
+     "id": 75154,
+     "name": "Shatter Shot"
+    },
+    {
+     "id": 75155,
+     "name": "Shattered Fragment"
+    },
+    {
+     "id": 75156,
+     "name": "Scornful Touch"
+    },
+    {
+     "id": 75157,
+     "name": "Curse of the Broken Heart"
+    },
+    {
+     "id": 75158,
+     "name": "Unrequited Love"
+    },
+    {
+     "id": 75159,
+     "name": "Devastation"
+    },
+    {
+     "id": 75160,
+     "name": "Soothing Ballad"
+    },
+    {
+     "id": 75161,
+     "name": "Shrill Chorus I"
+    },
+    {
+     "id": 75162,
+     "name": "Shrill Chorus II"
+    },
+    {
+     "id": 75163,
+     "name": "Shrill Chorus III"
+    },
+    {
+     "id": 75164,
+     "name": "Shrill Chorus IV"
+    },
+    {
+     "id": 75165,
+     "name": "Lingering Hymn"
+    },
+    {
+     "id": 75166,
+     "name": "Empowering Rhetoric"
+    },
+    {
+     "id": 75167,
+     "name": "Cutting Verse I"
+    },
+    {
+     "id": 75168,
+     "name": "Cutting Verse II"
+    },
+    {
+     "id": 75169,
+     "name": "Cutting Verse III"
+    },
+    {
+     "id": 75170,
+     "name": "Cutting Verse IV"
+    },
+    {
+     "id": 75171,
+     "name": "Biting Sonnet"
+    },
+    {
+     "id": 75172,
+     "name": "Tranquil Rhythm"
+    },
+    {
+     "id": 75173,
+     "name": "Discordant Melody I"
+    },
+    {
+     "id": 75174,
+     "name": "Discordant Melody II"
+    },
+    {
+     "id": 75175,
+     "name": "Discordant Melody III"
+    },
+    {
+     "id": 75176,
+     "name": "Discordant Melody IV"
+    },
+    {
+     "id": 75177,
+     "name": "Cacophonous Note"
+    },
+    {
+     "id": 75178,
+     "name": "Rapid Fire"
+    },
+    {
+     "id": 75179,
+     "name": "Rapid Fire Burst"
+    },
+    {
+     "id": 75180,
+     "name": "Thorn Bindings"
+    },
+    {
+     "id": 75181,
+     "name": "Limerence"
+    },
+    {
+     "id": 75182,
+     "name": "Protective Embrace"
+    },
+    {
+     "id": 75183,
+     "name": "Gift of Giving"
+    },
+    {
+     "id": 75184,
+     "name": "Invigorating Essence"
+    },
+    {
+     "id": 75185,
+     "name": "Quickened Reflexes"
+    },
+    {
+     "id": 75186,
+     "name": "Draining Touch"
+    },
+    {
+     "id": 75187,
+     "name": "Sapping Buds"
+    },
+    {
+     "id": 75188,
+     "name": "Languorous Runes"
+    },
+    {
+     "id": 75189,
+     "name": "Briar Shackles"
+    },
+    {
+     "id": 75190,
+     "name": "Stolen Words"
+    },
+    {
+     "id": 75191,
+     "name": "Draining Affection"
+    },
+    {
+     "id": 75192,
+     "name": "Bramble Shield"
+    },
+    {
+     "id": 75193,
+     "name": "Lucky in Love"
+    },
+    {
+     "id": 75194,
+     "name": "Twisted Fate"
+    },
+    {
+     "id": 75195,
+     "name": "Lucky in Life"
+    },
+    {
+     "id": 75196,
+     "name": "Unlucky in Love"
+    },
+    {
+     "id": 75197,
+     "name": "Unlucky in Life"
+    },
+    {
+     "id": 75198,
+     "name": "Love's Scorn"
+    },
+    {
+     "id": 75199,
+     "name": "Envenomed Touch"
+    },
+    {
+     "id": 75200,
+     "name": "Coerced Loyalty"
+    },
+    {
+     "id": 75201,
+     "name": "Stolen Words"
+    },
+    {
+     "id": 75202,
+     "name": "Swift Shot"
+    },
+    {
+     "id": 75203,
+     "name": "Swift Shot Burst"
+    },
+    {
+     "id": 75204,
+     "name": "Constricting Thorns"
+    },
+    {
+     "id": 75205,
+     "name": "Defending Embrace"
+    },
+    {
+     "id": 75206,
+     "name": "Vitalizing Essence"
+    },
+    {
+     "id": 75207,
+     "name": "Briar Chains"
+    },
+    {
+     "id": 75208,
+     "name": "Tightened Throat"
+    },
+    {
+     "id": 75209,
+     "name": "Tightened Throat"
+    },
+    {
+     "id": 75210,
+     "name": "Happy in Love"
+    },
+    {
+     "id": 75211,
+     "name": "Distorted Fate"
+    },
+    {
+     "id": 75212,
+     "name": "Happy in Life"
+    },
+    {
+     "id": 75213,
+     "name": "Unhappy in Love"
+    },
+    {
+     "id": 75214,
+     "name": "Unhappy in Life"
+    },
+    {
+     "id": 75215,
+     "name": "Love's Disdain"
+    },
+    {
+     "id": 75216,
+     "name": "Poisoned Touch"
+    },
+    {
+     "id": 75217,
+     "name": "Unwilling Loyalty"
+    },
+    {
+     "id": 75218,
+     "name": "Deep Wound I"
+    },
+    {
+     "id": 75219,
+     "name": "Deep Wound II"
+    },
+    {
+     "id": 75220,
+     "name": "Deep Wound III"
+    },
+    {
+     "id": 75221,
+     "name": "Lancing Toss"
+    },
+    {
+     "id": 75222,
+     "name": "Lancing Detonation"
+    },
+    {
+     "id": 75223,
+     "name": "Falling Rubble"
+    },
+    {
+     "id": 75224,
+     "name": "Heavy Impact"
+    },
+    {
+     "id": 75225,
+     "name": "Encouraging Presence"
+    },
+    {
+     "id": 75226,
+     "name": "Banned"
+    },
+    {
+     "id": 75227,
+     "name": "Banned"
+    },
+    {
+     "id": 75228,
+     "name": "Roll the Dice: Panic"
+    },
+    {
+     "id": 75229,
+     "name": "Roll the Dice: Resource Drain"
+    },
+    {
+     "id": 75230,
+     "name": "Roll the Dice: Thud"
+    },
+    {
+     "id": 75231,
+     "name": "Roll the Dice: Outburst"
+    },
+    {
+     "id": 75232,
+     "name": "Heads Up: Blunder"
+    },
+    {
+     "id": 75233,
+     "name": "Heads Up: Thump"
+    },
+    {
+     "id": 75234,
+     "name": "Wagered Detonation"
+    },
+    {
+     "id": 75235,
+     "name": "Hang Around"
+    },
+    {
+     "id": 75236,
+     "name": "Windfall"
+    },
+    {
+     "id": 75237,
+     "name": "Wrong Side of Luck"
+    },
+    {
+     "id": 75238,
+     "name": "Really Wrong Side of Luck"
+    },
+    {
+     "id": 75239,
+     "name": "Coerced Procurement"
+    },
+    {
+     "id": 75240,
+     "name": "Debt is Due"
+    },
+    {
+     "id": 75241,
+     "name": "Caught in the Crossfire"
+    },
+    {
+     "id": 75242,
+     "name": "Lucksworn Boost"
+    },
+    {
+     "id": 75243,
+     "name": "Stifling Grip"
+    },
+    {
+     "id": 75244,
+     "name": "Lucky Blessings"
+    },
+    {
+     "id": 75245,
+     "name": "Unlucky Interference"
+    },
+    {
+     "id": 75246,
+     "name": "Transfer In Progress"
+    },
+    {
+     "id": 75247,
+     "name": "Acolyte's Defense of Unspoken Odds"
+    },
+    {
+     "id": 75248,
+     "name": "Acolyte's Attacker of Unspoken Odds"
+    },
+    {
+     "id": 75249,
+     "name": "Acolyte's Assaulting Ice of Unspoken Odds"
+    },
+    {
+     "id": 75250,
+     "name": "Acolyte's Defending Ice of Unspoken Odds"
+    },
+    {
+     "id": 75251,
+     "name": "Acolyte's Ventral Defense of Unspoken Odds"
+    },
+    {
+     "id": 75252,
+     "name": "Acolyte's Dorsal Defense of Unspoken Odds"
+    },
+    {
+     "id": 75253,
+     "name": "Acolyte's Casting Ice of Unspoken Odds"
+    },
+    {
+     "id": 75254,
+     "name": "Acolyte's Protecting Ice of Unspoken Odds"
+    },
+    {
+     "id": 75255,
+     "name": "Acolyte's Soothing of Unspoken Odds"
+    },
+    {
+     "id": 75256,
+     "name": "Acolyte's Warding Ice of Unspoken Odds"
+    },
+    {
+     "id": 75257,
+     "name": "Devotee's Defense of Unspoken Odds"
+    },
+    {
+     "id": 75258,
+     "name": "Devotee's Attacker of Unspoken Odds"
+    },
+    {
+     "id": 75259,
+     "name": "Devotee's Assaulting Ice of Unspoken Odds"
+    },
+    {
+     "id": 75260,
+     "name": "Devotee's Defending Ice of Unspoken Odds"
+    },
+    {
+     "id": 75261,
+     "name": "Devotee's Ventral Defense of Unspoken Odds"
+    },
+    {
+     "id": 75262,
+     "name": "Devotee's Dorsal Defense of Unspoken Odds"
+    },
+    {
+     "id": 75263,
+     "name": "Devotee's Casting Ice of Unspoken Odds"
+    },
+    {
+     "id": 75264,
+     "name": "Devotee's Protecting Ice of Unspoken Odds"
+    },
+    {
+     "id": 75265,
+     "name": "Devotee's Soothing of Unspoken Odds"
+    },
+    {
+     "id": 75266,
+     "name": "Devotee's Warding Ice of Unspoken Odds"
+    },
+    {
+     "id": 75267,
+     "name": "Love's Mark"
+    },
+    {
+     "id": 75268,
+     "name": "Artist's Fury I"
+    },
+    {
+     "id": 75269,
+     "name": "Artist's Fury II"
+    },
+    {
+     "id": 75270,
+     "name": "Artist's Fury III"
+    },
+    {
+     "id": 75271,
+     "name": "Artist's Fury IV"
+    },
+    {
+     "id": 75272,
+     "name": "Phrygian Arpeggio"
+    },
+    {
+     "id": 75273,
+     "name": "Phrygian Root"
+    },
+    {
+     "id": 75274,
+     "name": "Phrygian Third"
+    },
+    {
+     "id": 75275,
+     "name": "Phrygian Fifth"
+    },
+    {
+     "id": 75276,
+     "name": "Phrygian Octave"
+    },
+    {
+     "id": 75277,
+     "name": "Masterful Phrygian Root"
+    },
+    {
+     "id": 75278,
+     "name": "Masterful Phrygian Third"
+    },
+    {
+     "id": 75279,
+     "name": "Masterful Phrygian Fifth"
+    },
+    {
+     "id": 75280,
+     "name": "Masterful Phrygian Octave"
+    },
+    {
+     "id": 75281,
+     "name": "Mixolydian Arpeggio"
+    },
+    {
+     "id": 75282,
+     "name": "Mixolydian Root"
+    },
+    {
+     "id": 75283,
+     "name": "Mixolydian Third"
+    },
+    {
+     "id": 75284,
+     "name": "Mixolydian Fifth"
+    },
+    {
+     "id": 75285,
+     "name": "Mixolydian Octave"
+    },
+    {
+     "id": 75286,
+     "name": "Masterful Mixolydian Root"
+    },
+    {
+     "id": 75287,
+     "name": "Masterful Mixolydian Third"
+    },
+    {
+     "id": 75288,
+     "name": "Masterful Mixolydian Fifth"
+    },
+    {
+     "id": 75289,
+     "name": "Masterful Mixolydian Octave"
+    },
+    {
+     "id": 75290,
+     "name": "Shield of Blood"
+    },
+    {
+     "id": 75291,
+     "name": "Fury of the Beast"
+    },
+    {
+     "id": 75292,
+     "name": "Fury of the Warder"
+    },
+    {
+     "id": 75293,
+     "name": "Unleashed Fury"
+    },
+    {
+     "id": 75294,
+     "name": "Merciful Shield"
+    },
+    {
+     "id": 75295,
+     "name": "Recurrent Merciful Shield"
+    },
+    {
+     "id": 75296,
+     "name": "Nature's Will"
+    },
+    {
+     "id": 75297,
+     "name": "Path of Destruction"
+    },
+    {
+     "id": 75298,
+     "name": "Path of Regrowth"
+    },
+    {
+     "id": 75299,
+     "name": "Nature's Destruction"
+    },
+    {
+     "id": 75300,
+     "name": "Nature's Regrowth"
+    },
+    {
+     "id": 75301,
+     "name": "Nature's Will"
+    },
+    {
+     "id": 75302,
+     "name": "Path of Destruction"
+    },
+    {
+     "id": 75303,
+     "name": "Path of Regrowth"
+    },
+    {
+     "id": 75304,
+     "name": "Nature's Destruction"
+    },
+    {
+     "id": 75305,
+     "name": "Nature's Regrowth"
+    },
+    {
+     "id": 75306,
+     "name": "Cerebral Assault"
+    },
+    {
+     "id": 75307,
+     "name": "Cerebral Relief"
+    },
+    {
+     "id": 75308,
+     "name": "Zeal of the Elements XV"
+    },
+    {
+     "id": 75309,
+     "name": "Companion's Assault XXXVIII"
+    },
+    {
+     "id": 75310,
+     "name": "Seven Chakras Heel Technique"
+    },
+    {
+     "id": 75311,
+     "name": "Demon Crusher"
+    },
+    {
+     "id": 75312,
+     "name": "Consuming Magic"
+    },
+    {
+     "id": 75313,
+     "name": "Consuming Reclamation"
+    },
+    {
+     "id": 75314,
+     "name": "Rousing Zeal"
+    },
+    {
+     "id": 75315,
+     "name": "Soothing Zeal"
+    },
+    {
+     "id": 75316,
+     "name": "Natural Alignment"
+    },
+    {
+     "id": 75317,
+     "name": "Nature's Fury"
+    },
+    {
+     "id": 75318,
+     "name": "Poisoned Bladestorm"
+    },
+    {
+     "id": 75319,
+     "name": "Poisoned Bladestorm Attunement"
+    },
+    {
+     "id": 75320,
+     "name": "Rousing Consumption"
+    },
+    {
+     "id": 75321,
+     "name": "Consuming Zeal"
+    },
+    {
+     "id": 75322,
+     "name": "Rejuvenation of the Ancestors"
+    },
+    {
+     "id": 75323,
+     "name": "Roaring Shield"
+    },
+    {
+     "id": 75324,
+     "name": "Roaring Shield"
+    },
+    {
+     "id": 75325,
+     "name": "Weave of Reclamation"
+    },
+    {
+     "id": 75326,
+     "name": "Weave of Reclamation"
+    },
+    {
+     "id": 75327,
+     "name": "SHM Roar Duration 1"
+    },
+    {
+     "id": 75328,
+     "name": "SHM Roar Duration 2"
+    },
+    {
+     "id": 75329,
+     "name": "CLR Blessing Duration 1"
+    },
+    {
+     "id": 75330,
+     "name": "CLR Blessing Duration 2"
+    },
+    {
+     "id": 75331,
+     "name": "Summoning Sickness: Blaze"
+    },
+    {
+     "id": 75332,
+     "name": "Summoning Sickness: Frozen"
+    },
+    {
+     "id": 75333,
+     "name": "Summoning Sickness: Sickly"
+    }
+   ],
+   "spells_removed": [],
+   "spells_changed": [
+    {
+     "id": 28978,
+     "name": "Frost of the Natureward",
+     "changes": [
+      {
+       "field": "range",
+       "said": "200 → 300"
+      },
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 28979,
+     "name": "Frost of the Natureward II",
+     "changes": [
+      {
+       "field": "range",
+       "said": "200 → 300"
+      },
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 28980,
+     "name": "Frost of the Natureward III",
+     "changes": [
+      {
+       "field": "range",
+       "said": "200 → 300"
+      },
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29322,
+     "name": "Yubai's Malady",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29323,
+     "name": "Yubai's Malady II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29324,
+     "name": "Yubai's Malady III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29388,
+     "name": "Vengeance of Sholoth",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29389,
+     "name": "Vengeance of Sholoth II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29390,
+     "name": "Vengeance of Sholoth III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29633,
+     "name": "Violent Necrosis",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29634,
+     "name": "Violent Necrosis II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 29635,
+     "name": "Violent Necrosis III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 32398,
+     "name": "Heretic's Twincast I",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Allows you to twincast up to %L damage spells. → Allows you to twincast up to %L damage spells that cost at least #3 mana."
+      }
+     ]
+    },
+    {
+     "id": 32399,
+     "name": "Heretic's Twincast II",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Allows you to twincast up to %L damage spells. → Allows you to twincast up to %L damage spells that cost at least #3 mana."
+      }
+     ]
+    },
+    {
+     "id": 35007,
+     "name": "Frost of the Visionary",
+     "changes": [
+      {
+       "field": "range",
+       "said": "200 → 300"
+      },
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35008,
+     "name": "Frost of the Visionary II",
+     "changes": [
+      {
+       "field": "range",
+       "said": "200 → 300"
+      },
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35009,
+     "name": "Frost of the Visionary III",
+     "changes": [
+      {
+       "field": "range",
+       "said": "200 → 300"
+      },
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35385,
+     "name": "Falhotep's Malady",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35386,
+     "name": "Falhotep's Malady II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35387,
+     "name": "Falhotep's Malady III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35427,
+     "name": "Vengeance of Anguish",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35428,
+     "name": "Vengeance of Anguish II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35429,
+     "name": "Vengeance of Anguish III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35677,
+     "name": "Violent Proliferation",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35678,
+     "name": "Violent Proliferation II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 35679,
+     "name": "Violent Proliferation III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 41950,
+     "name": "Cleave VII - 38",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 12: base 38 → 280"
+      },
+      {
+       "field": "effects",
+       "said": "slot 12: base2 -1 → 21"
+      },
+      {
+       "field": "effects",
+       "said": "slot 12: spa 220 → 169"
+      },
+      {
+       "field": "effects",
+       "said": "slot 13 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 14 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 15 added"
+      }
+     ]
+    },
+    {
+     "id": 41953,
+     "name": "Cleave IX - 51",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 12: base 51 → 360"
+      },
+      {
+       "field": "effects",
+       "said": "slot 12: base2 -1 → 21"
+      },
+      {
+       "field": "effects",
+       "said": "slot 12: spa 220 → 169"
+      },
+      {
+       "field": "effects",
+       "said": "slot 13 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 14 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 15 added"
+      }
+     ]
+    },
+    {
+     "id": 43919,
+     "name": "Frost of the Copsetender",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 43920,
+     "name": "Frost of the Copsetender II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 43921,
+     "name": "Frost of the Copsetender III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44257,
+     "name": "Livio's Malady",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44258,
+     "name": "Livio's Malady II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44259,
+     "name": "Livio's Malady III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44306,
+     "name": "Vengeance of Woe",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44307,
+     "name": "Vengeance of Woe II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44308,
+     "name": "Vengeance of Woe III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44503,
+     "name": "Violent Proliferation",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44504,
+     "name": "Violent Proliferation II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 44505,
+     "name": "Violent Proliferation III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 49526,
+     "name": "Greater Scarlet Cheetah Fang II",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -100 → -75"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 -100 → -75"
+      }
+     ]
+    },
+    {
+     "id": 49527,
+     "name": "Greater Scarlet Cheetah Fang III",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -100 → -50"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 -100 → -50"
+      }
+     ]
+    },
+    {
+     "id": 49528,
+     "name": "Greater Scarlet Cheetah Fang IV",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -100 → -25"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base2 -100 → -25"
+      }
+     ]
+    },
+    {
+     "id": 51489,
+     "name": "Heretic's Twincast III",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Allows you to twincast up to %L damage spells. → Allows you to twincast up to %L damage spells that cost at least #3 mana."
+      }
+     ]
+    },
+    {
+     "id": 51490,
+     "name": "Heretic's Twincast IV",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Allows you to twincast up to %L damage spells. → Allows you to twincast up to %L damage spells that cost at least #3 mana."
+      }
+     ]
+    },
+    {
+     "id": 51491,
+     "name": "Heretic's Twincast V",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Allows you to twincast up to %L damage spells. → Allows you to twincast up to %L damage spells that cost at least #3 mana."
+      }
+     ]
+    },
+    {
+     "id": 53526,
+     "name": "Envenomed Blade XXV",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -17000 → -18000"
+      }
+     ]
+    },
+    {
+     "id": 53527,
+     "name": "Envenomed Blade XXVI",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -19000 → -21000"
+      }
+     ]
+    },
+    {
+     "id": 53528,
+     "name": "Envenomed Blade XXVII",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -21000 → -24000"
+      }
+     ]
+    },
+    {
+     "id": 53535,
+     "name": "Twisted Shank XXXV",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -60000 → -70000"
+      }
+     ]
+    },
+    {
+     "id": 53536,
+     "name": "Twisted Shank XXXVI",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -70000 → -90000"
+      }
+     ]
+    },
+    {
+     "id": 53537,
+     "name": "Twisted Shank XXXVII",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -80000 → -110000"
+      }
+     ]
+    },
+    {
+     "id": 53598,
+     "name": "Heretic's Twincast VI",
+     "changes": [
+      {
+       "field": "description",
+       "said": "Allows you to twincast up to %L damage spells. → Allows you to twincast up to %L damage spells that cost at least #3 mana."
+      }
+     ]
+    },
+    {
+     "id": 56022,
+     "name": "Frost of the Wildtender",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56023,
+     "name": "Frost of the Wildtender II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56024,
+     "name": "Frost of the Wildtender III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56418,
+     "name": "Rirwech's Malady",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56419,
+     "name": "Rirwech's Malady II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56420,
+     "name": "Rirwech's Malady III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56473,
+     "name": "Vengeance of Suffering",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56474,
+     "name": "Vengeance of Suffering II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56475,
+     "name": "Vengeance of Suffering III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56697,
+     "name": "Cytotoxic Proliferation",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56698,
+     "name": "Cytotoxic Proliferation II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 56699,
+     "name": "Cytotoxic Proliferation III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59415,
+     "name": "Frost of the Arbor Tender",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59416,
+     "name": "Frost of the Arbor Tender II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59417,
+     "name": "Frost of the Arbor Tender III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59746,
+     "name": "Svartmane's Malady",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59747,
+     "name": "Svartmane's Malady II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59748,
+     "name": "Svartmane's Malady III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59796,
+     "name": "Vengeance of Misery",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59797,
+     "name": "Vengeance of Misery II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59798,
+     "name": "Vengeance of Misery III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 59999,
+     "name": "Septic Proliferation",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 60000,
+     "name": "Septic Proliferation II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 60001,
+     "name": "Septic Proliferation III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 61983,
+     "name": "Twisted Shank XXXVIII",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -90000 → -130000"
+      }
+     ]
+    },
+    {
+     "id": 61984,
+     "name": "Twisted Shank XXXIX",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -100000 → -150000"
+      }
+     ]
+    },
+    {
+     "id": 61985,
+     "name": "Twisted Shank XL",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -110000 → -170000"
+      }
+     ]
+    },
+    {
+     "id": 62904,
+     "name": "Frost of the Dusksage Tender",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 62905,
+     "name": "Frost of the Dusksage Tender II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 62906,
+     "name": "Frost of the Dusksage Tender III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63236,
+     "name": "Brightfeld's Malady",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63237,
+     "name": "Brightfeld's Malady II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63238,
+     "name": "Brightfeld's Malady III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63277,
+     "name": "Vengeance of Destitution",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63278,
+     "name": "Vengeance of Destitution II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63279,
+     "name": "Vengeance of Destitution III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63479,
+     "name": "Infected Proliferation",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63480,
+     "name": "Infected Proliferation II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 63481,
+     "name": "Infected Proliferation III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 66845,
+     "name": "Frost of the Ferntender",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 66846,
+     "name": "Frost of the Ferntender II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 66847,
+     "name": "Frost of the Ferntender III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67176,
+     "name": "Vengeance of Obscurity",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67177,
+     "name": "Vengeance of Obscurity II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67178,
+     "name": "Vengeance of Obscurity III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67250,
+     "name": "Krizad's Malady",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67251,
+     "name": "Krizad's Malady II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67252,
+     "name": "Krizad's Malady III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67415,
+     "name": "Putrefying Proliferation",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67416,
+     "name": "Putrefying Proliferation II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 67417,
+     "name": "Putrefying Proliferation III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 68230,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base -205664 → -308496"
+      }
+     ]
+    },
+    {
+     "id": 68231,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base -274218 → -411327"
+      }
+     ]
+    },
+    {
+     "id": 68232,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base -365625 → -548438"
+      }
+     ]
+    },
+    {
+     "id": 68233,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base -487500 → -731250"
+      }
+     ]
+    },
+    {
+     "id": 68234,
+     "name": "Tactical Whirlwind Slash Immunity",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Protects you from one hit of a Tactical WHirlwind Slash."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash Immunity → Tactical Whirlwind Slash Immunity"
+      }
+     ]
+    },
+    {
+     "id": 68235,
+     "name": "Protection of Zek",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Protects the bearer from #21% damage from spells, damage shields, and melee abilities."
+      }
+     ]
+    },
+    {
+     "id": 68236,
+     "name": "Axe Sweep",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      }
+     ]
+    },
+    {
+     "id": 68237,
+     "name": "Blacksmith's Corrosion",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Significantly reduces your armor class."
+      }
+     ]
+    },
+    {
+     "id": 68238,
+     "name": "Aggressive Punch",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Punches for #1 damage and stuns for #2 seconds."
+      },
+      {
+       "field": "messages",
+       "said": "{'landed_self': 'A katar?backed punch rips through your guard.', 'landed_other': 'is punched with a Katar.'} → {'landed_self': 'A katar-backed punch rips through your guard.', 'landed_other': 'is punched with a katar.'}"
+      }
+     ]
+    },
+    {
+     "id": 68239,
+     "name": "Eriak's Fortification",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Significantly protects you from #21% of Melee, Spell, and DoT damage."
+      },
+      {
+       "field": "messages",
+       "said": "{'landed_other': 'is Fortified.'} → {'landed_other': 'is fortified.'}"
+      }
+     ]
+    },
+    {
+     "id": 68240,
+     "name": "Confining Bonds",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Confining bonds root you to the spot and damage you for #22 per tick for %Z."
+      }
+     ]
+    },
+    {
+     "id": 68241,
+     "name": "Spear of Zek",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Skewers you for #1 damage."
+      }
+     ]
+    },
+    {
+     "id": 68242,
+     "name": "Assassination of Zek",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Assassinates you."
+      }
+     ]
+    },
+    {
+     "id": 68243,
+     "name": "Rapid Shanks",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Stabs you for #1 damage then #2 per tick for %Z."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base -195000 → -295000"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: spa 0 → 79"
+      },
+      {
+       "field": "effects",
+       "said": "slot 2 added"
+      }
+     ]
+    },
+    {
+     "id": 68244,
+     "name": "Unimpeded Slam",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slams you for #1 damage."
+      }
+     ]
+    },
+    {
+     "id": 68245,
+     "name": "Muted Slam",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slams you for #1 damage."
+      }
+     ]
+    },
+    {
+     "id": 68246,
+     "name": "Suppressed Slam",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slams you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Suppressed  Slam → Suppressed Slam"
+      }
+     ]
+    },
+    {
+     "id": 68247,
+     "name": "Eriak's Doom",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Doom is coming."
+      }
+     ]
+    },
+    {
+     "id": 68248,
+     "name": "Greedy Repercussions",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Increases mana spent by #21% and slows your swings by #22%."
+      }
+     ]
+    },
+    {
+     "id": 68249,
+     "name": "Sacrifice to Eriak",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Explodes for #1 damage."
+      },
+      {
+       "field": "aoe_range",
+       "said": "200 → 250"
+      },
+      {
+       "field": "messages",
+       "said": "{'landed_self': 'A nearby add detonates violently, blasting you with raw magic.', 'landed_other': 'is blast with raw sacrificial magic.'} → {'landed_self': 'A nearby add detonates violently, blasting you with raw magic.', 'landed_other': 'is blasted with raw sacrificial magic.'}"
+      }
+     ]
+    },
+    {
+     "id": 68250,
+     "name": "Harassing Bane",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Hampers you for #21% spell and skill damage."
+      }
+     ]
+    },
+    {
+     "id": 68251,
+     "name": "Razor Armor",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Strikes out at those who hit the bearer."
+      }
+     ]
+    },
+    {
+     "id": 68252,
+     "name": "Bruised",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Reduces your armor class."
+      },
+      {
+       "field": "messages",
+       "said": "{'landed_self': 'You are struck hard, bruising you and weakening your defenses.', 'landed_other': 'is bruised, weakning their defenses.', 'gone': 'Your skin feels better.'} → {'landed_self': 'You are struck hard, bruising you and weakening your defenses.', 'landed_other': 'is bruised, weakening their defenses.', 'gone': 'Your skin feels better.'}"
+      }
+     ]
+    },
+    {
+     "id": 68253,
+     "name": "Drowning of Life",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slows your cast time by #21%."
+      },
+      {
+       "field": "effects",
+       "said": "slot 22 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 23 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 24 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 25 added"
+      }
+     ]
+    },
+    {
+     "id": 68254,
+     "name": "Drowning of Destruction",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slows your cast time by #21%."
+      },
+      {
+       "field": "effects",
+       "said": "slot 22 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 23 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 24 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 25 added"
+      }
+     ]
+    },
+    {
+     "id": 68255,
+     "name": "Drowning of Conflict",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slows your strikes."
+      }
+     ]
+    },
+    {
+     "id": 68256,
+     "name": "Knock Down",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Knocks you down."
+      }
+     ]
+    },
+    {
+     "id": 68257,
+     "name": "Tallon's Power",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Knocks you back and dispels spells."
+      }
+     ]
+    },
+    {
+     "id": 68258,
+     "name": "Barb of Tallon",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Does #21 damage, slows, and snares you."
+      }
+     ]
+    },
+    {
+     "id": 68259,
+     "name": "Barb of Tallon",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Does #21 damage and stuns you."
+      }
+     ]
+    },
+    {
+     "id": 68260,
+     "name": "Barb of Tallon",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Does #21 damage per tick, decreases armor, reduces hate, and adds disease counters."
+      }
+     ]
+    },
+    {
+     "id": 68261,
+     "name": "Barb of Tallon",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Silences you and makes you forget."
+      }
+     ]
+    },
+    {
+     "id": 68262,
+     "name": "Barb of Tallon",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Increases spell casting time and causes damage every tick."
+      }
+     ]
+    },
+    {
+     "id": 68263,
+     "name": "Sword Storm",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      }
+     ]
+    },
+    {
+     "id": 68264,
+     "name": "Razor Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "messages",
+       "said": "{'landed_self': \"Eriak Zek's Bladed armor lashes out, slicing you as you attack.\", 'landed_other': \"is struck by razors from Eriak Zek's armor.\"} → {'landed_self': \"Eriak Zek's bladed armor lashes out, slicing you as you attack.\", 'landed_other': \"is struck by razors from Eriak Zek's armor.\"}"
+      }
+     ]
+    },
+    {
+     "id": 68265,
+     "name": "Doom of the Blacksmith",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Ends you."
+      }
+     ]
+    },
+    {
+     "id": 71815,
+     "name": "Frost of the Grovetender",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 71816,
+     "name": "Frost of the Grovetender II",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 71817,
+     "name": "Frost of the Grovetender III",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72152,
+     "name": "Vengeance of Pain XIII Azia",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72153,
+     "name": "Vengeance of Pain XIII Beza",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72154,
+     "name": "Vengeance of Pain XIII Caza",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72227,
+     "name": "Torrentclaw's Malady Azia",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72228,
+     "name": "Torrentclaw's Malady Beza",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72229,
+     "name": "Torrentclaw's Malady Caza",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72383,
+     "name": "Necrotizing Proliferation VIII Azia",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72384,
+     "name": "Necrotizing Proliferation VIII Beza",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 72385,
+     "name": "Necrotizing Proliferation VIII Caza",
+     "changes": [
+      {
+       "field": "mana",
+       "said": "10 → 100"
+      }
+     ]
+    },
+    {
+     "id": 73215,
+     "name": "NEC Pyre & Swift Sickness 7",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: spa 413 → 302"
+      }
+     ]
+    },
+    {
+     "id": 73216,
+     "name": "NEC Pyre & Swift Sickness 9",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: spa 413 → 302"
+      }
+     ]
+    },
+    {
+     "id": 73419,
+     "name": "Envenomed Blade XXVIII",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -23000 → -33000"
+      }
+     ]
+    },
+    {
+     "id": 73420,
+     "name": "Envenomed Blade XXIX",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -25000 → -36000"
+      }
+     ]
+    },
+    {
+     "id": 73421,
+     "name": "Envenomed Blade XXX",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -27000 → -39000"
+      }
+     ]
+    },
+    {
+     "id": 73432,
+     "name": "Twisted Shank XLI",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -120000 → -190000"
+      }
+     ]
+    },
+    {
+     "id": 73433,
+     "name": "Twisted Shank XLII",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -130000 → -210000"
+      }
+     ]
+    },
+    {
+     "id": 73434,
+     "name": "Twisted Shank XLIII",
+     "changes": [
+      {
+       "field": "effects",
+       "said": "slot 1: base -140000 → -230000"
+      }
+     ]
+    },
+    {
+     "id": 74949,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      }
+     ]
+    },
+    {
+     "id": 74950,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      }
+     ]
+    },
+    {
+     "id": 74951,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      }
+     ]
+    },
+    {
+     "id": 74952,
+     "name": "Tactical Whirlwind Slash",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash → Tactical Whirlwind Slash"
+      }
+     ]
+    },
+    {
+     "id": 74953,
+     "name": "Tactical Whirlwind Slash Immunity",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Protects you from one hit of a Tactical WHirlwind Slash."
+      },
+      {
+       "field": "name",
+       "said": "Tactical Wirlwind Slash Immunity → Tactical Whirlwind Slash Immunity"
+      }
+     ]
+    },
+    {
+     "id": 74954,
+     "name": "Axe Sweep",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slashes you for #1 damage."
+      }
+     ]
+    },
+    {
+     "id": 74955,
+     "name": "Blacksmith's Corrosion",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Significantly reduces your armor class."
+      },
+      {
+       "field": "icon",
+       "said": "0 → 62"
+      }
+     ]
+    },
+    {
+     "id": 74956,
+     "name": "Aggressive Punch",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Punches for #1 damage and stuns for #2 seconds."
+      },
+      {
+       "field": "messages",
+       "said": "{'landed_self': 'A katar-backed punch rips through your guard.', 'landed_other': 'is punched with a Katar.'} → {'landed_self': 'A katar-backed punch rips through your guard.', 'landed_other': 'is punched with a katar.'}"
+      }
+     ]
+    },
+    {
+     "id": 74957,
+     "name": "Confining Bonds",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Confining bonds root you to the spot and damage you for #22 per tick for %Z."
+      },
+      {
+       "field": "icon",
+       "said": "0 → 145"
+      }
+     ]
+    },
+    {
+     "id": 74958,
+     "name": "Spear of Zek",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Skewers you for #1 damage."
+      }
+     ]
+    },
+    {
+     "id": 74959,
+     "name": "Assassination of Zek",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Assassinates you."
+      }
+     ]
+    },
+    {
+     "id": 74960,
+     "name": "Rapid Shanks",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Stabs you for #1 damage then #2 per tick for %Z."
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: base -85313 → -185313"
+      },
+      {
+       "field": "effects",
+       "said": "slot 1: spa 71 → 79"
+      },
+      {
+       "field": "duration_ticks",
+       "said": "0 → 5"
+      },
+      {
+       "field": "icon",
+       "said": "0 → 8"
+      },
+      {
+       "field": "duration_formula",
+       "said": "0 → 4"
+      }
+     ]
+    },
+    {
+     "id": 74961,
+     "name": "Unimpeded Slam",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slams you for #1 damage."
+      },
+      {
+       "field": "icon",
+       "said": "0 → 214"
+      }
+     ]
+    },
+    {
+     "id": 74962,
+     "name": "Muted Slam",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slams you for #1 damage."
+      },
+      {
+       "field": "icon",
+       "said": "0 → 214"
+      }
+     ]
+    },
+    {
+     "id": 74963,
+     "name": "Suppressed Slam",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slams you for #1 damage."
+      },
+      {
+       "field": "name",
+       "said": "Suppressed  Slam → Suppressed Slam"
+      },
+      {
+       "field": "icon",
+       "said": "0 → 214"
+      }
+     ]
+    },
+    {
+     "id": 74964,
+     "name": "Sacrifice to Eriak",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Explodes for #1 damage."
+      },
+      {
+       "field": "aoe_range",
+       "said": "200 → 250"
+      },
+      {
+       "field": "messages",
+       "said": "{'landed_self': 'A nearby add detonates violently, blasting you with raw magic.', 'landed_other': 'is blast with raw sacrificial magic.'} → {'landed_self': 'A nearby add detonates violently, blasting you with raw magic.', 'landed_other': 'is blasted with raw sacrificial magic.'}"
+      }
+     ]
+    },
+    {
+     "id": 74965,
+     "name": "Razor Armor",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Strikes out at those who hit the bearer."
+      }
+     ]
+    },
+    {
+     "id": 74966,
+     "name": "Bruised",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Reduces your armor class."
+      }
+     ]
+    },
+    {
+     "id": 74967,
+     "name": "Drowning of Life",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slows your cast time by #21%."
+      },
+      {
+       "field": "effects",
+       "said": "slot 22 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 23 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 24 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 25 added"
+      }
+     ]
+    },
+    {
+     "id": 74968,
+     "name": "Drowning of Destruction",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slows your cast time by #21%."
+      },
+      {
+       "field": "effects",
+       "said": "slot 22 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 23 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 24 added"
+      },
+      {
+       "field": "effects",
+       "said": "slot 25 added"
+      }
+     ]
+    },
+    {
+     "id": 74969,
+     "name": "Drowning of Conflict",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Slows your strikes."
+      }
+     ]
+    },
+    {
+     "id": 74970,
+     "name": "Knock Down",
+     "changes": [
+      {
+       "field": "description",
+       "said": " → Knocks you down."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

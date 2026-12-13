@@ -1,0 +1,47 @@
+# Add to /etc/caddy/Caddyfile beside the other site blocks, then
+# `sudo systemctl reload caddy`. Caddy gets the certificate itself on the
+# first request; eqdb.hammackj.com already points at this host.
+#
+# Written to match the blocks already in that file: same header set, same
+# log destination, same encode line.
+
+eqdb.hammackj.com {
+  encode gzip zstd
+
+  # The icon sheets never change without the binary changing, and the binary
+  # is replaced on deploy. The stylesheet is served from memory and sets its
+  # own age.
+  @static path /static/*
+  header @static Cache-Control "public, max-age=86400"
+
+  header {
+    Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    X-Content-Type-Options "nosniff"
+    Referrer-Policy "strict-origin-when-cross-origin"
+    Permissions-Policy "interest-cohort=()"
+    # The app sets no frame headers of its own, so everything is framable
+    # until something here says otherwise.
+    X-Frame-Options "DENY"
+    # Belt and braces with /robots.txt, because the two cover different
+    # failures: robots.txt stops the crawl, which is the load; this stops
+    # the indexing of a URL a crawler saw linked and fetched anyway.
+    X-Robots-Tag "noindex, nofollow"
+    -Server
+  }
+
+  # The spell tooltips are meant to be embedded in the blog, and nothing else
+  # is. X-Frame-Options cannot name more than one origin, so it comes off
+  # under /embed and CSP does the naming — both blog hostnames, since
+  # hammackj.com and www.hammackj.com both serve it and a page loaded from
+  # the one not listed would have its iframe blocked.
+  @embed path /embed/*
+  header @embed -X-Frame-Options
+  header @embed Content-Security-Policy "frame-ancestors 'self' https://hammackj.com https://www.hammackj.com"
+
+  reverse_proxy 127.0.0.1:8778
+
+  log {
+    output file /var/log/caddy/eqdb.hammackj.com.log
+    format console
+  }
+}

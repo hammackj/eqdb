@@ -1,0 +1,46 @@
+{
+ "contributor": "your-name",
+ "game": "everquest",
+ "note": "live server only; beta excluded",
+ "exclude_servers": [
+  "test"
+ ],
+ "inventory_dump": "/path/to/EverQuest/Yourname_yourserver-Inventory.txt",
+ "daemon_port": 8779,
+ "work_dir": "build",
+ "database": "eqdb.sqlite",
+ "out": "build/bundle.json",
+ "history": "~/.config/norrlog/history.db",
+ "recipes": "build/recipes.json",
+ "quests": "assets/quests.json",
+ "item_facts": "assets/item-facts.json",
+ "faction": "build/faction.json",
+ "consider": "build/consider.json",
+ "inventory": "build/inventory.json",
+ "tradeskills": "build/tradeskills.json",
+ "sky": "build/sky.json",
+ "tasks": "build/tasks.json",
+ "game_dir": "/path/to/EverQuest",
+ "parser": "../eqlparser/target/release/norrlogd",
+ "spells": "build/spells.json",
+ "patches": "assets/patches.json",
+ "aa_dump": "build/aa-dump.json",
+ "achievements": "build/achievements.json",
+ "achievement_dump": "/path/to/EverQuest/Yourname_yourserver-Achievements.txt",
+ "players": "build/players.json",
+ "servers": "assets/servers.json",
+ "logs": [
+  {
+   "path": "/path/to/EverQuest/Logs/eqlog_Yourname_yourserver.txt",
+   "game": "everquest",
+   "class": "Necromancer"
+  }
+ ],
+ "expansions": "assets/expansions.json",
+ "inventory_dumps": [
+  {
+   "path": "/path/to/EverQuest/Yourname_yourserver-Inventory.txt",
+   "game": "everquest"
+  }
+ ]
+}

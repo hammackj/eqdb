@@ -1,0 +1,40 @@
+# /etc/fail2ban/jail.d/eqdb.local
+#
+# A ceiling on how fast one address may pull from eqdb. Not a security
+# control — everything served here is public reference data and there is
+# nothing to authenticate — but the site runs on one SQLite connection behind
+# one mutex, so a client going flat out is felt by everybody else.
+#
+# The threshold is set from measurement rather than taste. Browsing costs
+# tens of requests a minute: a page, the stylesheet, and a handful of 40x40
+# icon sheets. The expensive route is the spell-list search, which scans
+# 71,000 rows at about 49ms and tops out near 22 requests a second on this
+# box. 600 a minute is ten a second — far above anybody reading, well below
+# anybody mirroring, and slow enough that the box stays responsive while an
+# offender is still inside the limit.
+#
+# Fifteen minutes is deliberately short. The likeliest thing to trip this is
+# a badly written scraper or one of our own scripts, not an attack, and an
+# hour-long ban on a reader who did nothing wrong is a worse outcome than a
+# few more minutes of load.
+
+[eqdb-flood]
+enabled  = true
+filter   = eqdb-flood
+logpath  = /var/log/caddy/eqdb.hammackj.com.log
+backend  = auto
+
+maxretry = 600
+findtime = 60
+bantime  = 900
+
+port     = http,https
+action   = iptables-multiport[name=eqdb, port="http,https"]
+
+# The blog builds its spell tooltips by fetching this API a few hundred times
+# in a run, which is exactly the shape this jail is looking for. Add the
+# address that build runs from — otherwise the first full seeding run bans
+# the person who owns the site.
+#
+# 127.0.0.1/8 and ::1 cover anything running on the droplet itself.
+ignoreip = 127.0.0.1/8 ::1
