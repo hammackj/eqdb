@@ -16,6 +16,10 @@ site's to publish:
   the site never served either;
 - upload bookkeeping (bundles).
 
+It also refuses to write a dump that contains anything shaped like a key, a
+token or a password (private keys, GitHub/AWS/Slack/Google/Anthropic keys,
+bearer tokens, JWTs, "password=" and the like).
+
 Usage:
     sqlite3 eqdb.sqlite ".backup snap.sqlite"
     tools/make-archive-dump.py snap.sqlite [--out data]
@@ -26,11 +30,36 @@ Restore:
 import argparse
 import gzip
 import os
+import re
 import shutil
 import sqlite3
 import subprocess
 import sys
 import tempfile
+
+# Keys, tokens and passwords. The dump is refused if any of these appear; game
+# text ("Secrets of Faydwer", a "Token" item) does not match them.
+SECRET_PATTERNS = re.compile(
+    rb"BEGIN [A-Z ]*PRIVATE KEY"
+    rb"|ssh-(?:rsa|ed25519|dss) AAAA"
+    rb"|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_"
+    rb"|AKIA[0-9A-Z]{16}"
+    rb"|sk-ant-|sk-[A-Za-z0-9_-]{32,}"
+    rb"|xox[abprs]-[A-Za-z0-9-]{10,}"
+    rb"|AIza[0-9A-Za-z_-]{35}"
+    rb"|Bearer [A-Za-z0-9._-]{20,}"
+    rb"|eyJ[A-Za-z0-9_-]{10,}\.eyJ"
+    rb"|(?i:api[_-]?key|apikey|secret[_-]?key|access[_-]?token|auth[_-]?token|passw(?:or)?d|pwd)[\"' ]*[:=]")
+
+
+def check_secrets(path):
+    hits = []
+    with open(path, "rb") as fh:
+        for n, line in enumerate(fh, 1):
+            for m in SECRET_PATTERNS.finditer(line):
+                hits.append(f"line {n}: {line[max(0, m.start() - 30):m.end() + 30]!r}")
+    return hits
+
 
 LEGENDS_SERVERS = ("freeport", "erudin", "halas", "test")
 PLAYER_SUFFIXES = ("`s pet", "`s mount", "`s warder", "`s familiar", "`s ward")
@@ -118,13 +147,19 @@ def main():
                                 capture_output=True, text=True).stdout
         with open(os.path.join(args.out, "schema.sql"), "w", encoding="utf-8") as fh:
             fh.write(schema)
-        dump = subprocess.Popen(["sqlite3", work, ".dump"], stdout=subprocess.PIPE)
+        plain = os.path.join(tmp, "dump.sql")
+        with open(plain, "wb") as fh:
+            subprocess.run(["sqlite3", work, ".dump"], check=True, stdout=fh)
+        hits = check_secrets(plain)
+        if hits:
+            sys.exit("make-archive-dump: refusing to write; looks like keys or passwords:\n  "
+                     + "\n  ".join(hits[:20]))
+        done.append(("key/password scan: matches", 0))
         out = os.path.join(args.out, "eqdb.sql.gz")
         # mtime=0: the same database makes the same bytes.
-        with open(out, "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", compresslevel=9, mtime=0) as gz:
-            shutil.copyfileobj(dump.stdout, gz)
-        if dump.wait():
-            sys.exit("make-archive-dump: sqlite3 .dump failed")
+        with open(plain, "rb") as src_fh, open(out, "wb") as raw, \
+                gzip.GzipFile(fileobj=raw, mode="wb", compresslevel=9, mtime=0) as gz:
+            shutil.copyfileobj(src_fh, gz)
         print(f"  wrote {out} ({os.path.getsize(out) / 1e6:.1f} MB) and {args.out}/schema.sql")
 
 
