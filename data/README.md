@@ -1,6 +1,6 @@
 # data
 
-The eqdb database as it stood when the site was retired.
+The eqdb database as it stood when the site went offline on January 1, 2027.
 
     gunzip -c eqdb.sql.gz | sqlite3 eqdb.sqlite
 

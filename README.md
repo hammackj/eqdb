@@ -23,9 +23,10 @@ Public read, private write: there is no upload form and no account system, so
 the only way in is `eqdb-ingest` running on the host.
 
 
-> **Archive.** eqdb.hammackj.com has been retired. This repository is what is
-> left: the code, and the site's whole database as a SQL dump in `data/`.
-> It is not maintained.
+> **Archive.** eqdb.hammackj.com went offline on January 1, 2027. This
+> repository is what is left: the code, and the site's whole database as a SQL
+> dump in `data/`. It is not maintained. Contact: Jacob Hammack
+> <jacob.hammack@hammackj.com>.
 
 ## The archive
 
